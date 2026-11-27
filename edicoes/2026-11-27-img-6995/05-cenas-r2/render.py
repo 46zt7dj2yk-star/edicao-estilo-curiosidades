@@ -188,7 +188,7 @@ def quadro(f, rosto):
         out = dividida(rosto, CL[n][r]); legenda(out, f, SEAM)
         credito(out, 'Imagens: @kennedy__mendess' if n == 21 else 'Imagens: XCMG')
     elif n == 6:                                                              # tela dividida com a foto do grupo, em pan
-        x0 = int((1600 - 596) * ease(p)); cima = cv2.resize(FOTO6[150:690, x0:x0 + 596], (W, SEAM), interpolation=cv2.INTER_CUBIC)
+        x0 = int((1600 - 563) * ease(p)); cima = cv2.resize(FOTO6[190:700, x0:x0 + 563], (W, SEAM), interpolation=cv2.INTER_CUBIC)
         out = dividida(rosto, cima); legenda(out, f, SEAM); credito(out, 'Foto: SICEPOT-MG')
     elif n in (5, 20):                                                        # P&B com o amarelo em cor
         out = so_amarelo(zoom(CL[n][r], 1.0 + 0.05 * p)); legenda(out, f, 0.64 * H)
@@ -250,7 +250,7 @@ def quadro(f, rosto):
         cola(out, texto('O primeiro ano', SERIF_B, 92, GRAFITE), W / 2, 300, entra(f, Q(185)))
         cola(out, texto('na história da XCMG', SERIF_I, 70, GRAFITE), W / 2, 400, entra(f, Q(188)))
         base = 1340
-        for x, alt, cor, rot, val, i in ((300, 612, (0, 196, 242), 'EXPORTAÇÃO', '51%', 196), (600, 588, (120, 122, 126), 'MERCADO INTERNO', '49%', 201)):
+        for x, alt, cor, rot, val, i in ((220, 612, (0, 196, 242), 'EXPORTAÇÃO', '51%', 196), (680, 588, (120, 122, 126), 'MERCADO INTERNO', '49%', 201)):
             if f < Q(i): continue
             h = int(alt * ease((f - Q(i)) / 12.0))
             cv2.rectangle(out, (x, base - h), (x + 180, base), cor, -1)
@@ -282,7 +282,7 @@ def main():
     if not a.folha:
         os.makedirs(os.path.dirname(a.saida), exist_ok=True)
         sai = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', f'{FPS_N}/{FPS_D}', '-i', '-',
-                                '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.saida], stdin=subprocess.PIPE)
+                                '-c:v', 'libx264', '-crf', '22', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.saida], stdin=subprocess.PIPE)
     tiras = []
     for f in range(NQ):
         buf = ent.stdout.read(W * H * 3)
