@@ -104,3 +104,15 @@ for a, b in rep:
     h = h.replace(a, b)
 open(os.path.join(AQUI, 'painel-publicado.html'), 'w', encoding='utf-8').write(h)
 print('ok', len(h), len(beats))
+
+# As miniaturas vão EMBUTIDAS na página (data URI) e sem carregamento preguiçoso: no artefato publicado os arquivos soltos não apareciam.
+import base64, re
+p = os.path.join(AQUI, 'painel-publicado.html')
+h = open(p, encoding='utf-8').read()
+def emb(mo):
+    b = base64.b64encode(open(os.path.join(AQUI, 'thumbs', mo.group(1) + '.jpg'), 'rb').read()).decode()
+    return '"still": "data:image/jpeg;base64,' + b + '"'
+h, n = re.subn(r'"still": "thumbs/([A-Za-z0-9-]+)\.jpg"', emb, h)
+h = h.replace('<img loading="lazy" ', '<img ')
+open(p, 'w', encoding='utf-8').write(h)
+print('miniaturas embutidas:', n, '· tamanho', len(h))
