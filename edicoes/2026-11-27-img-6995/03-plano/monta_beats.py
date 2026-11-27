@@ -241,7 +241,7 @@ for n, (i0, tipo, visto, ops, nota) in enumerate(B, 1):
 out = {
     'titulo': 'Bauma China e a XCMG de olho no Brasil',
     'clipe': '../02-corte/clipe-limpo.mp4',
-    'fonte': f'IMG_6995.MOV (2160x3840, 60 fps, HDR, 127,3 s) → corte limpo 1080x1920, {DUR/1000:.1f} s, 23,976 fps'.replace('.', ',', 1),
+    'fonte': 'IMG_6995.MOV (2160x3840, 60 fps, HDR, 127,3 s) → corte limpo 1080x1920, ' + f'{DUR/1000:.1f}'.replace('.', ',') + ' s, 23,976 fps',
     'estilo': 'Estilo Curiosidades (referência @fineasjackson)',
     'duracao_ms': DUR,
     'referencia': {'rosto_pct': [14, 21], 'cortes_10s': [2.1, 2.6]},

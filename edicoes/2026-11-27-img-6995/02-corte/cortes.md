@@ -1,7 +1,79 @@
 # Corte limpo
 
-Bruto: 7634 quadros (127.23 s) → corte: 7631 quadros (127.18 s). Tirado: 50 ms em 1 cortes.
+Bruto: 3051 quadros (127.25 s) → corte: 2640 quadros (110.11 s). Tirado: 17150 ms em 73 cortes.
 
 | # | no bruto (s) | silêncio medido (ms) | tirou (ms · quadros) | sobrou (ms) | tipo | entre |
 |---|---|---|---|---|---|---|
-| 1 | 82.62–82.67 | 150 | 50 · 3 | 100 | meio de frase | faturado | equipamentos |
+| 1 | 2.34–2.38 | 140 | 42 · 1 | 98 | meio de frase | sabe, | essa |
+| 2 | 3.25–3.50 | 350 | 250 · 6 | 100 | meio de frase | sabe, | essa |
+| 3 | 6.34–6.51 | 290 | 167 · 4 | 123 | meio de frase | máquinas | do |
+| 4 | 6.63–7.05 | 520 | 417 · 10 | 103 | meio de frase | máquinas | do |
+| 5 | 9.30–9.38 | 190 | 83 · 2 | 107 | meio de frase | Bauma, | ela |
+| 6 | 9.72–9.88 | 260 | 167 · 4 | 93 | meio de frase | Bauma, | ela |
+| 7 | 12.68–12.72 | 160 | 42 · 1 | 118 | meio de frase | Alemanha, | e |
+| 8 | 17.27–17.60 | 430 | 334 · 8 | 96 | meio de frase | uma | feira |
+| 9 | 18.68–18.89 | 320 | 209 · 5 | 111 | meio de frase | feira | com |
+| 10 | 19.77–19.81 | 140 | 42 · 1 | 98 | meio de frase | tanta | presença |
+| 11 | 21.65–22.19 | 690 | 542 · 13 | 148 | fim de frase | brasileiros. | Isso |
+| 12 | 23.86–24.73 | 990 | 876 · 21 | 114 | meio de frase | nós | e |
+| 13 | 25.65–25.82 | 290 | 167 · 4 | 123 | meio de frase | eu | tenho |
+| 14 | 29.03–29.45 | 540 | 417 · 10 | 123 | meio de frase | reuniões | que |
+| 15 | 30.03–30.20 | 270 | 167 · 4 | 103 | meio de frase | fiz | com |
+| 16 | 30.45–30.49 | 160 | 42 · 1 | 118 | meio de frase | fiz | com |
+| 17 | 32.07–32.37 | 410 | 292 · 7 | 118 | meio de frase | da | XCMG |
+| 18 | 36.66–36.70 | 150 | 42 · 1 | 108 | meio de frase | importante | da |
+| 19 | 36.87–37.16 | 420 | 292 · 7 | 128 | meio de frase | importante | da |
+| 20 | 39.91–39.96 | 150 | 42 · 1 | 108 | meio de frase | China, | que |
+| 21 | 40.46–40.50 | 160 | 42 · 1 | 118 | meio de frase | China, | que |
+| 22 | 40.62–40.67 | 140 | 42 · 1 | 98 | meio de frase | China, | que |
+| 23 | 43.46–43.63 | 280 | 167 · 4 | 113 | meio de frase | os | chineses |
+| 24 | 46.30–46.34 | 150 | 42 · 1 | 108 | meio de frase | específico | está |
+| 25 | 46.63–46.67 | 140 | 42 · 1 | 98 | meio de frase | específico | está |
+| 26 | 47.13–47.30 | 260 | 167 · 4 | 93 | meio de frase | específico | está |
+| 27 | 49.01–49.09 | 230 | 83 · 2 | 147 | fim de frase | brasileiro. | A |
+| 28 | 49.38–49.42 | 160 | 42 · 1 | 118 | fim de frase | brasileiro. | A |
+| 29 | 53.34–53.39 | 160 | 42 · 1 | 118 | meio de frase | apenas | atendendo |
+| 30 | 56.10–56.22 | 220 | 125 · 3 | 95 | meio de frase | interno | e |
+| 31 | 56.60–56.81 | 320 | 209 · 5 | 111 | meio de frase | interno | e |
+| 32 | 57.77–58.06 | 400 | 292 · 7 | 108 | meio de frase | e | de |
+| 33 | 61.27–61.44 | 280 | 167 · 4 | 113 | meio de frase | mais | na |
+| 34 | 63.69–63.81 | 240 | 125 · 3 | 115 | meio de frase | em | exportações |
+| 35 | 65.82–66.23 | 530 | 417 · 10 | 113 | meio de frase | equipamentos | e |
+| 36 | 70.53–72.03 | 1640 | 1501 · 36 | 139 | fim de frase | mundo. | E |
+| 37 | 72.57–72.78 | 320 | 209 · 5 | 111 | meio de frase | sabe | o |
+| 38 | 74.28–75.03 | 870 | 751 · 18 | 119 | fim de frase | sabendo? | Que |
+| 39 | 75.78–76.08 | 400 | 292 · 7 | 108 | meio de frase | hoje | a |
+| 40 | 77.12–77.20 | 210 | 83 · 2 | 127 | meio de frase | já | representa |
+| 41 | 77.33–77.37 | 140 | 42 · 1 | 98 | meio de frase | já | representa |
+| 42 | 77.45–77.83 | 480 | 375 · 9 | 105 | meio de frase | já | representa |
+| 43 | 82.54–82.92 | 470 | 375 · 9 | 95 | meio de frase | faturado | equipamentos |
+| 44 | 83.88–84.08 | 340 | 209 · 5 | 131 | meio de frase | equipamentos | de |
+| 45 | 85.58–86.34 | 870 | 751 · 18 | 119 | meio de frase | exportação, | ou |
+| 46 | 86.96–87.50 | 670 | 542 · 13 | 128 | meio de frase | seja, | esse |
+| 47 | 88.05–88.21 | 270 | 167 · 4 | 103 | meio de frase | talvez | seja |
+| 48 | 89.80–89.84 | 170 | 42 · 1 | 128 | meio de frase | em | toda |
+| 49 | 91.51–92.09 | 680 | 584 · 14 | 96 | meio de frase | que | a |
+| 50 | 92.43–92.63 | 310 | 209 · 5 | 101 | meio de frase | a | exportação |
+| 51 | 93.80–94.14 | 440 | 334 · 8 | 106 | meio de frase | é | mais |
+| 52 | 94.89–95.09 | 310 | 209 · 5 | 101 | meio de frase | mais | importante |
+| 53 | 95.97–96.10 | 240 | 125 · 3 | 115 | meio de frase | importante | que |
+| 54 | 97.06–97.31 | 370 | 250 · 6 | 120 | fim de frase | interno. | E |
+| 55 | 97.47–97.76 | 420 | 292 · 7 | 128 | fim de frase | interno. | E |
+| 56 | 98.22–98.43 | 320 | 209 · 5 | 111 | meio de frase | essa | visão |
+| 57 | 100.31–100.77 | 580 | 459 · 11 | 121 | meio de frase | XCMG, | tem |
+| 58 | 102.94–103.69 | 860 | 751 · 18 | 109 | meio de frase | esse | mesmo |
+| 59 | 105.31–105.90 | 700 | 584 · 14 | 116 | meio de frase | e | isso |
+| 60 | 108.90–108.98 | 190 | 83 · 2 | 107 | meio de frase | que | esses |
+| 61 | 110.74–110.78 | 150 | 42 · 1 | 108 | meio de frase | em | desenvolver |
+| 62 | 113.24–113.28 | 180 | 42 · 1 | 138 | fim de frase | país. | O |
+| 63 | 113.49–113.57 | 180 | 83 · 2 | 97 | meio de frase | O | quanto |
+| 64 | 114.32–114.41 | 180 | 83 · 2 | 97 | meio de frase | de | mercado |
+| 65 | 116.16–116.41 | 370 | 250 · 6 | 120 | meio de frase | entendem | que |
+| 66 | 116.70–116.74 | 140 | 42 · 1 | 98 | meio de frase | aqui | nós |
+| 67 | 116.99–117.03 | 140 | 42 · 1 | 98 | meio de frase | nós | podemos |
+| 68 | 119.49–119.70 | 350 | 209 · 5 | 141 | fim de frase | deles. | Aí |
+| 69 | 119.83–119.87 | 170 | 42 · 1 | 128 | fim de frase | deles. | Aí |
+| 70 | 120.66–120.70 | 150 | 42 · 1 | 108 | meio de frase | saber | o |
+| 71 | 123.29–123.33 | 140 | 42 · 1 | 98 | meio de frase | e | o |
+| 72 | 123.42–123.46 | 140 | 42 · 1 | 98 | meio de frase | e | o |
+| 73 | 126.46–126.58 | 240 | 125 · 3 | 115 | fim de frase | eles. |  |
