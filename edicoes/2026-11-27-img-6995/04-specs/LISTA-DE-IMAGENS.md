@@ -19,3 +19,13 @@ Nada foi baixado ainda. Só entra imagem real; nenhum quadro, fonte ou marca dos
 Sem imagem externa (texto e desenho meus): trechos 1, 3, 12, 13, 14, 15, 16, 17. Só rosto: 7, 8, 18, 22.
 
 Números da fala a conferir antes de escrever na tela: 6ª maior (trecho 12), 3ª maior (14), 51 % de exportação (16 e 17). Fonte dita: reunião; não conferidos.
+
+## Material recebido do usuário em 2026-11-27 (pasta 6-referencia do Drive)
+
+| arquivo local (05-imagens/originais/) | origem | o que mostra | serve para | uso |
+|---|---|---|---|---|
+| `xcmg-reel-bauma.mp4` (14,2 s, 720x1280, 25 fps) | reel oficial da XCMG no Instagram | tomadas aéreas da Bauma China 2026 lotada, estande e máquinas da XCMG; 6,5–8,3 s público no nível do chão; 10–14,2 s com marca d'água XCMG + bauma | itens 1 e 2 (trechos 2, 4, 5) | material da marca; crédito "Imagens: XCMG"; usuário ficou de pedir o ok ao contato |
+| `kennedy-reel.mp4` (80,5 s, 720x1280, 30 fps) | reel do perfil kennedy__mendess | pá-carregadeira amarela carregando caminhão em terreno de terra vermelha | itens 6 e 8 (trechos 11, 20, 21) | usuário declarou ter autorização do criador; crédito na tela |
+| `xcmg-whatsapp.jpeg` (1600x900) | imagem recebida por WhatsApp | grupo com bandeira do Brasil diante de painel da bauma China 2026; arte pronta com título e logos de SICEPOT-MG e FIEMG | item 4 (trecho 6) | pessoas identificáveis e arte de terceiro: confirmar autorização antes de usar |
+
+Ainda faltam: item 3 (Bauma da Alemanha), item 5 (fábrica de Pouso Alegre), item 7 (quais outros fabricantes).
