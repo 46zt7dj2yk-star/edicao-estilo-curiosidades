@@ -275,7 +275,7 @@ def main():
     else: alvo = None
     sel = set(BE) if not alvo else {next(k for k, (x, y) in BE.items() if x <= f < y) for f in alvo}
     if not a.folha: sel = {k for k, (x, y) in BE.items() if y > a.de and x < a.ate}
-    prepara(sel)
+    if a.folha: prepara(sel)
     ent = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', os.path.join(E, '02-corte', 'clipe-limpo.mp4'), '-an', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'],
                            stdout=subprocess.PIPE, bufsize=W * H * 3 * 4)
     sai = None
@@ -291,6 +291,9 @@ def main():
         if alvo is not None:
             if f not in alvo: continue
         elif f < a.de: continue
+        if not a.folha:                                                  # carrega o b-roll de um trecho por vez (memória)
+            na = next(k for k, (x, y) in BE.items() if x <= f < y)
+            if na in (2, 4, 5, 9, 11, 20, 21) and na not in CL: CL.clear(); prepara({na})
         out = quadro(f, np.frombuffer(buf, np.uint8).reshape(H, W, 3))
         if sai: sai.stdin.write(out.tobytes())
         else:
