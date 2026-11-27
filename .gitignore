@@ -1,3 +1,11 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# edições: mídia pesada fica fora do repositório (bruto, clipes, áudio, renders)
+edicoes/**/*.MOV
+edicoes/**/*.mov
+edicoes/**/*.mp4
+edicoes/**/*.wav
+edicoes/**/envelope.csv
+edicoes/**/whisper.json

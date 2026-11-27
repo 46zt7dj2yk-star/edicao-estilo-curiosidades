@@ -1,0 +1,47 @@
+{
+ "video": "01-bruto/bruto.MOV",
+ "fps": 60.0,
+ "fps_fracao": "60/1",
+ "quadros_bruto": 7634,
+ "quadros_corte": 7631,
+ "duracao_corte_ms": 127183,
+ "crop": {
+  "x0": 0,
+  "y0": 0,
+  "w": 2160,
+  "h": 3840
+ },
+ "saida": "1080x1920",
+ "parametros": {
+  "limiar_db": -45.0,
+  "silencio_minimo_ms": 140,
+  "alvo_fim_de_frase_ms": 110,
+  "alvo_meio_ms": 90
+ },
+ "cortes": [
+  {
+   "f0": 4957,
+   "n": 3,
+   "de_ms": 82617,
+   "ate_ms": 82667,
+   "tirou_ms": 50,
+   "silencio_ms": [
+    82570,
+    82720
+   ],
+   "sobrou_ms": 100,
+   "tipo": "meio de frase",
+   "entre": "faturado | equipamentos"
+  }
+ ],
+ "segmentos_quadros": [
+  [
+   0,
+   4957
+  ],
+  [
+   4960,
+   7634
+  ]
+ ]
+}
