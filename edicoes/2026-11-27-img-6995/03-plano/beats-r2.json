@@ -1,0 +1,1704 @@
+{
+ "titulo": "Bauma China e a XCMG de olho no Brasil",
+ "clipe": "clipe-painel.mp4",
+ "fonte": "IMG_6995.MOV (2160x3840, 60 fps, HDR, 127,3 s) → corte limpo 1080x1920, 110,1 s, 23,976 fps",
+ "estilo": "Estilo próprio, a partir das suas 6 referências do Pinterest",
+ "duracao_ms": 110110,
+ "referencia": {
+  "rosto_pct": [
+   14,
+   21
+  ],
+  "cortes_10s": [
+   2.1,
+   2.6
+  ]
+ },
+ "perfil_padrao": "R2",
+ "rodada": 2,
+ "beats": [
+  {
+   "n": 1,
+   "ini": 0,
+   "fim": 3228,
+   "tipo": "GO · gancho",
+   "fala": "Quem é do ramo de máquinas sabe,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto, com palavra de destaque",
+     "cat": "forma R1-a · sobre o rosto",
+     "refs": [
+      "R1-a"
+     ],
+     "desc": "“RAMO DE MÁQUINAS” em texto grande sobre o rosto, com “MÁQUINAS” em destaque.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-a",
+       "still": "thumbs/R1-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande passando por trás da pessoa",
+     "cat": "forma R6-b · sobre o rosto",
+     "refs": [
+      "R6-b"
+     ],
+     "desc": "“MÁQUINAS” grande passando por trás de você.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-b",
+       "still": "thumbs/R6-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ini": 3228,
+   "fim": 6902,
+   "tipo": "CT · contexto / CO · superlativo",
+   "fala": "essa semana está acontecendo a maior feira de máquinas do mundo",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Foto aérea real da feira em preto e branco, com as máquinas pintadas de amarelo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Foto da feira em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Ilustração ou foto em tela cheia",
+     "cat": "forma R3-b · cena de tela cheia",
+     "refs": [
+      "R3-b"
+     ],
+     "desc": "Foto real da feira em tela cheia, em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-b",
+       "still": "thumbs/R3-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ini": 6902,
+   "fim": 8743,
+   "tipo": "DO · batismo (nome)",
+   "fala": "e essa feira chama Bauma,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título serifado sobre fundo texturizado",
+     "cat": "forma R3-c · cena de tela cheia",
+     "refs": [
+      "R3-c"
+     ],
+     "desc": "“BAUMA” como título sobre fundo texturizado.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-c",
+       "still": "thumbs/R3-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto, com palavra de destaque",
+     "cat": "forma R1-a · sobre o rosto",
+     "refs": [
+      "R1-a"
+     ],
+     "desc": "“BAUMA” em texto grande sobre o rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-a",
+       "still": "thumbs/R1-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ini": 8743,
+   "fim": 11753,
+   "tipo": "LU · lugar",
+   "fala": "ela acontece uma vez na China e uma vez na Alemanha,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Em cima, a foto da edição China e depois a da Alemanha, trocando na palavra de cada país; você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Mapa em preto e branco com China e Alemanha em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Disco colorido com recorte em cima, rosto em cartão embaixo",
+     "cat": "forma R6-a · sobre o rosto",
+     "refs": [
+      "R6-a"
+     ],
+     "desc": "Dois discos com as bandeiras em cima, você em cartão embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-a",
+       "still": "thumbs/R6-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ini": 11753,
+   "fim": 13910,
+   "tipo": "DA · fato com data (este ano)",
+   "fala": "e esse ano está acontecendo a edição China",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Foto da entrada da Bauma China em preto e branco, com a placa da feira em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Etiqueta colorida sobre o rosto",
+     "cat": "forma R6-d · sobre o rosto",
+     "refs": [
+      "R6-d"
+     ],
+     "desc": "Etiqueta “EDIÇÃO CHINA” sobre o rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-d",
+       "still": "thumbs/R6-d.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ini": 13910,
+   "fim": 19888,
+   "tipo": "EX · prova (presença de brasileiros)",
+   "fala": "e eu nunca vi uma feira com tanta presença de brasileiros.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Fotos SUAS de brasileiros na feira em cima, você embaixo. Depende de você me passar as fotos.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "Frase grande “TANTA PRESENÇA DE BRASILEIROS” sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Disco colorido com recorte em cima, rosto em cartão embaixo",
+     "cat": "forma R6-a · sobre o rosto",
+     "refs": [
+      "R6-a"
+     ],
+     "desc": "Disco com a bandeira do Brasil em cima, você em cartão embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-a",
+       "still": "thumbs/R6-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ini": 19888,
+   "fim": 21618,
+   "tipo": "OP · comentário",
+   "fala": "Isso é muito importante para nós",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "Frase grande “MUITO IMPORTANTE PARA NÓS” sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande passando por trás da pessoa",
+     "cat": "forma R6-b · sobre o rosto",
+     "refs": [
+      "R6-b"
+     ],
+     "desc": "“IMPORTANTE” grande por trás de você.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-b",
+       "still": "thumbs/R6-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ini": 21618,
+   "fim": 26488,
+   "tipo": "AN · anúncio",
+   "fala": "e eu tenho uma referência, algumas informações de reuniões que fiz",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Foto real da reunião em cima (se você tiver e puder mostrar), você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Palavra única + print sobre fundo branco",
+     "cat": "forma R5-a · cena de tela cheia",
+     "refs": [
+      "R5-a"
+     ],
+     "desc": "Palavra “reuniões” + print de agenda sobre fundo branco. Depende de você me passar o print.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R5-a",
+       "still": "thumbs/R5-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1dQfAODvK"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ini": 26488,
+   "fim": 30598,
+   "tipo": "PS · pessoa",
+   "fala": "com um dos heads da XCMG aqui no Brasil,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Disco colorido com recorte em cima, rosto em cartão embaixo",
+     "cat": "forma R6-a · sobre o rosto",
+     "refs": [
+      "R6-a"
+     ],
+     "desc": "Disco com o logo oficial da XCMG em cima, você em cartão embaixo. Não mostra a pessoa citada.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-a",
+       "still": "thumbs/R6-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara em papel quadriculado: objeto no centro e título palavra a palavra",
+     "cat": "forma R1-b · cena de tela cheia",
+     "refs": [
+      "R1-b"
+     ],
+     "desc": "Cena clara com o logo da XCMG no centro e o título “XCMG no Brasil” palavra a palavra.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-b",
+       "still": "thumbs/R1-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Foto da fábrica da XCMG em Pouso Alegre em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ini": 30598,
+   "fim": 36023,
+   "tipo": "PS · pessoa (aposto) / LU",
+   "fala": "talvez a pessoa mais importante da XCMG que esteja fora da China,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Mapa em preto e branco com o Brasil em cor, em “fora da China”.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Rosto em preto e branco com palavra escrita por cima",
+     "cat": "forma R3-d · sobre o rosto",
+     "refs": [
+      "R3-d"
+     ],
+     "desc": "Rosto em preto e branco com “FORA DA CHINA” escrito por cima.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-d",
+       "still": "thumbs/R3-d.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "ini": 36023,
+   "fim": 44288,
+   "tipo": "AN · anúncio do conteúdo",
+   "fala": "que me passou algumas percepções de como os chineses e como a XCMG em específico está enxergando o mercado brasileiro.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Foto real de máquinas XCMG em obra no Brasil em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "Frase grande “MERCADO BRASILEIRO” sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "ini": 44288,
+   "fim": 51033,
+   "tipo": "NU · número (ranking)",
+   "fala": "A XCMG conseguiu ser a sexta maior fabricante do mundo apenas atendendo o seu mercado interno",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Contador de passos + número grande ao lado do rosto",
+     "cat": "forma R4-a · sobre o rosto",
+     "refs": [
+      "R4-a"
+     ],
+     "desc": "Contador “6 · 5 · 4 · 3” no topo e “6ª” grande ao lado do rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R4-a",
+       "still": "thumbs/R4-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1DKDxf7bm"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Palavra única + print sobre fundo branco",
+     "cat": "forma R5-a · cena de tela cheia",
+     "refs": [
+      "R5-a"
+     ],
+     "desc": "Palavra “sexta” + print do ranking real de fabricantes. Se o documento não confirmar o 6º lugar, eu aviso antes.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R5-a",
+       "still": "thumbs/R5-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1dQfAODvK"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Foto da sede da XCMG na China em preto e branco, com o logo em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "ini": 51033,
+   "fim": 59503,
+   "tipo": "DA · fato com data",
+   "fala": "e de 2014 ela começou a investir cada vez mais na sua expansão em exportações de equipamentos",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título serifado sobre fundo texturizado",
+     "cat": "forma R3-c · cena de tela cheia",
+     "refs": [
+      "R3-c"
+     ],
+     "desc": "“2014” como título sobre fundo texturizado, seguido de “exportação”.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-c",
+       "still": "thumbs/R3-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Foto de porto em preto e branco com as máquinas no navio em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Etiqueta colorida sobre o rosto",
+     "cat": "forma R6-d · sobre o rosto",
+     "refs": [
+      "R6-d"
+     ],
+     "desc": "Etiqueta “2014” sobre o rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-d",
+       "still": "thumbs/R6-d.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "ini": 59503,
+   "fim": 63913,
+   "tipo": "NU · número (ranking hoje)",
+   "fala": "e hoje ela já ocupa a posição de terceira maior fabricante do mundo.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Contador de passos + número grande ao lado do rosto",
+     "cat": "forma R4-a · sobre o rosto",
+     "refs": [
+      "R4-a"
+     ],
+     "desc": "O contador anda do 6 para o 3 e “3ª” fica grande ao lado do rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R4-a",
+       "still": "thumbs/R4-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1DKDxf7bm"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Palavra única + print sobre fundo branco",
+     "cat": "forma R5-a · cena de tela cheia",
+     "refs": [
+      "R5-a"
+     ],
+     "desc": "Palavra “terceira” + print do ranking mais recente. Mesmo aviso sobre a fonte.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R5-a",
+       "still": "thumbs/R5-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1dQfAODvK"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto, com palavra de destaque",
+     "cat": "forma R1-a · sobre o rosto",
+     "refs": [
+      "R1-a"
+     ],
+     "desc": "“3ª MAIOR DO MUNDO” em texto grande sobre o rosto.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-a",
+       "still": "thumbs/R1-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "ini": 63913,
+   "fim": 65888,
+   "tipo": "PE · pergunta curta do meio",
+   "fala": "E sabe o que eu fiquei sabendo?",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "A pergunta inteira em frase grande sobre o rosto escurecido: é a virada do vídeo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Palavra única sozinha sobre fundo branco",
+     "cat": "forma R5-b · cena de tela cheia",
+     "refs": [
+      "R5-b"
+     ],
+     "desc": "“Sabe?” sozinho sobre fundo branco.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R5-b",
+       "still": "thumbs/R5-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1dQfAODvK"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "ini": 65888,
+   "fim": 75173,
+   "tipo": "NU · número (51 %)",
+   "fala": "Que hoje a XCMG já representa 51% de todo o seu volume faturado equipamentos de exportação,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande passando por trás da pessoa",
+     "cat": "forma R6-b · sobre o rosto",
+     "refs": [
+      "R6-b"
+     ],
+     "desc": "“51%” grande passando por trás de você, com “exportação” embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-b",
+       "still": "thumbs/R6-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara em papel quadriculado: objeto no centro e título palavra a palavra",
+     "cat": "forma R1-b · cena de tela cheia",
+     "refs": [
+      "R1-b"
+     ],
+     "desc": "Cena clara com uma barra de gráfico e o título “51% exportação” palavra a palavra.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-b",
+       "still": "thumbs/R1-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Palavra única sozinha sobre fundo branco",
+     "cat": "forma R5-b · cena de tela cheia",
+     "refs": [
+      "R5-b"
+     ],
+     "desc": "“51%” sozinho sobre fundo branco.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R5-b",
+       "still": "thumbs/R5-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/1dQfAODvK"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "ini": 75173,
+   "fim": 83793,
+   "tipo": "CQ · consequência / CO · comparação",
+   "fala": "ou seja, esse talvez seja o primeiro ano em toda a história da XCMG que a exportação é mais importante que o mercado interno.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara em papel quadriculado: objeto no centro e título palavra a palavra",
+     "cat": "forma R1-b · cena de tela cheia",
+     "refs": [
+      "R1-b"
+     ],
+     "desc": "Cena clara com duas barras (“exportação” maior que “mercado interno”) e o título palavra a palavra.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-b",
+       "still": "thumbs/R1-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Navio carregado de máquinas em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "ini": 83793,
+   "fim": 86018,
+   "tipo": "VI · virada",
+   "fala": "E essa visão não é só da XCMG,",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "Frase grande “NÃO É SÓ DA XCMG” sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Rosto em preto e branco com palavra escrita por cima",
+     "cat": "forma R3-d · sobre o rosto",
+     "refs": [
+      "R3-d"
+     ],
+     "desc": "Rosto em preto e branco com “NÃO É SÓ” por cima.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-d",
+       "still": "thumbs/R3-d.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "ini": 86018,
+   "fim": 89373,
+   "tipo": "LI · lista (outros fabricantes)",
+   "fala": "tem outros fabricantes também que buscam esse mesmo resultado",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Disco colorido com recorte em cima, rosto em cartão embaixo",
+     "cat": "forma R6-a · sobre o rosto",
+     "refs": [
+      "R6-a"
+     ],
+     "desc": "Discos com os logos de outros fabricantes chineses em cima (você confirma quais), você em cartão embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-a",
+       "still": "thumbs/R6-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara em papel quadriculado: objeto no centro e título palavra a palavra",
+     "cat": "forma R1-b · cena de tela cheia",
+     "refs": [
+      "R1-b"
+     ],
+     "desc": "Cena clara com os logos no centro e o título palavra a palavra.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R1-b",
+       "still": "thumbs/R1-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6oTwUYKax"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Fotos de máquinas de outras marcas em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "ini": 89373,
+   "fim": 97063,
+   "tipo": "CQ · consequência / LU",
+   "fala": "e isso tudo mostra a oportunidade que esses caras estão vendo em desenvolver o nosso país.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem de arquivo em preto e branco com detalhe em cor",
+     "cat": "forma R2-b · cena de tela cheia",
+     "refs": [
+      "R2-b"
+     ],
+     "desc": "Foto de grande obra brasileira em preto e branco, com as máquinas em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-b",
+       "still": "thumbs/R2-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Ilustração ou foto em tela cheia",
+     "cat": "forma R3-b · cena de tela cheia",
+     "refs": [
+      "R3-b"
+     ],
+     "desc": "Foto de obra brasileira em tela cheia, em cor.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-b",
+       "still": "thumbs/R3-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Obras brasileiras em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "ini": 97063,
+   "fim": 102993,
+   "tipo": "OP · comentário",
+   "fala": "O quanto de mercado eles entendem que aqui nós podemos agregar para um negócio deles.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, rosto embaixo",
+     "cat": "forma R3-a · sobre o rosto",
+     "refs": [
+      "R3-a"
+     ],
+     "desc": "Mapa do Brasil ou fotos de obras em cima, você embaixo.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-a",
+       "still": "thumbs/R3-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande passando por trás da pessoa",
+     "cat": "forma R6-b · sobre o rosto",
+     "refs": [
+      "R6-b"
+     ],
+     "desc": "“MERCADO” grande por trás de você.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R6-b",
+       "still": "thumbs/R6-b.jpg",
+       "clip": "",
+       "nota": "https://pin.it/3niVT00pV"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "ini": 102993,
+   "fim": 110110,
+   "tipo": "CL · conclusão",
+   "fala": "Aí é saber o quanto disso é positivo para você e o quanto disso é positivo para eles.",
+   "visto": "Opções tiradas dos vídeos que você mandou. O código (ex.: R3-a) diz de qual vídeo e de qual forma dele a opção vem.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda branca pequena",
+     "cat": "forma R2-a · rosto",
+     "refs": [
+      "R2-a"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-a",
+       "still": "thumbs/R2-a.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "forma R2-c · sobre o rosto",
+     "refs": [
+      "R2-c"
+     ],
+     "desc": "A frase final em texto grande sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R2-c",
+       "still": "thumbs/R2-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/7IcGlVBl4"
+      }
+     ],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título serifado sobre fundo texturizado",
+     "cat": "forma R3-c · cena de tela cheia",
+     "refs": [
+      "R3-c"
+     ],
+     "desc": "Título de fecho sobre fundo texturizado: “positivo para você. E para eles?”",
+     "camera": "",
+     "midia": [
+      {
+       "id": "R3-c",
+       "still": "thumbs/R3-c.jpg",
+       "clip": "",
+       "nota": "https://pin.it/6DNIFoSBD"
+      }
+     ],
+     "k": "C"
+    }
+   ]
+  }
+ ],
+ "perfis": [
+  {
+   "k": "R2",
+   "nome": "R2 · estúdio + arquivo em preto e branco com cor",
+   "resumo": "",
+   "pontos": [
+    "Legenda branca pequena, sem tarja.",
+    "Imagem de arquivo em preto e branco com UM detalhe em cor (no seu vídeo: amarelo, a cor das máquinas).",
+    "Frase grande sobre o rosto escurecido nas viradas.",
+    "Troca de plano com transição curta, não só corte seco."
+   ],
+   "midia": [
+    {
+     "id": "R2-a",
+     "still": "thumbs/R2-a.jpg",
+     "clip": "",
+     "nota": "https://pin.it/7IcGlVBl4"
+    },
+    {
+     "id": "R2-b",
+     "still": "thumbs/R2-b.jpg",
+     "clip": "",
+     "nota": "https://pin.it/7IcGlVBl4"
+    }
+   ]
+  },
+  {
+   "k": "R3",
+   "nome": "R3 · documentário serifado",
+   "resumo": "",
+   "pontos": [
+    "Legenda serifada pequena, branca.",
+    "Tela dividida: imagem em cima, rosto embaixo.",
+    "Títulos serifados sobre fundo texturizado.",
+    "Troca de plano com clarão de luz."
+   ],
+   "midia": [
+    {
+     "id": "R3-a",
+     "still": "thumbs/R3-a.jpg",
+     "clip": "",
+     "nota": "https://pin.it/6DNIFoSBD"
+    },
+    {
+     "id": "R3-c",
+     "still": "thumbs/R3-c.jpg",
+     "clip": "",
+     "nota": "https://pin.it/6DNIFoSBD"
+    }
+   ]
+  },
+  {
+   "k": "R1",
+   "nome": "R1 · texto grande + cenas claras",
+   "resumo": "",
+   "pontos": [
+    "Sem legenda corrida: texto grande sobre o rosto, 1 a 3 palavras, uma em destaque.",
+    "Cenas em fundo cinza-claro quadriculado com um objeto no centro.",
+    "Título da cena aparece palavra a palavra.",
+    "Rosto em fundo escuro (o seu bruto tem fundo claro: fica diferente)."
+   ],
+   "midia": [
+    {
+     "id": "R1-a",
+     "still": "thumbs/R1-a.jpg",
+     "clip": "",
+     "nota": "https://pin.it/6oTwUYKax"
+    },
+    {
+     "id": "R1-b",
+     "still": "thumbs/R1-b.jpg",
+     "clip": "",
+     "nota": "https://pin.it/6oTwUYKax"
+    }
+   ]
+  }
+ ]
+}

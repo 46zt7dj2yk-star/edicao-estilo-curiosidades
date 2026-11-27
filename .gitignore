@@ -9,3 +9,5 @@ edicoes/**/*.mp4
 edicoes/**/*.wav
 edicoes/**/envelope.csv
 edicoes/**/whisper.json
+edicoes/**/thumbs/
+edicoes/**/00-referencias/
