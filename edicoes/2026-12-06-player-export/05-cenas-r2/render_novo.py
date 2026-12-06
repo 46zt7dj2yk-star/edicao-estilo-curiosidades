@@ -52,16 +52,16 @@ ORIG = os.path.join(E, '05-imagens', 'originais')
 RASTRO = np.array(json.load(open(os.path.join(E, '02-corte', 'rastro.json')))['alvo'], np.float32)
 
 # ---------- roteiro (índices de palavra da legenda) ----------
-# cenas de objeto: (1ª palavra, palavra seguinte ao fim, imagem, [(texto, tamanho, cor, y, palavra em que entra)])
+# cenas de apoio em vídeo: (1ª palavra, palavra seguinte ao fim, clipe, início dentro do clipe em s, [(texto, tamanho, cor, y, palavra em que entra)])
 OBJ = [
- (37, 42, 'hf-1-cadeado.png', [('a nossa decisão', 76, ESC, 300, 37), ('OPEN SOURCE', 150, VERDE_ESC, 430, 40)]),
- (56, 67, 'hf-2-torre.png', [('a estrutura é', 80, ESC, 300, 57), ('DELES', 190, VERDE_ESC, 440, 60)]),
- (78, 86, 'hf-3-servidor.png', [('estrutura interna', 80, ESC, 300, 78), ('NOSSA', 190, VERDE_ESC, 440, 80), ('VPS', 150, ESC, 1600, 85)]),
- (107, 115, 'hf-4-pastas.png', [('o que importa é o', 80, ESC, 300, 107), ('CONTEXTO', 170, VERDE_ESC, 440, 113)]),
- (127, 138, 'hf-5-globo.png', [('todas usam a', 80, ESC, 300, 127), ('MESMA BASE', 150, VERDE_ESC, 430, 129), ('a internet', 90, ESC, 1600, 136)]),
- (138, 147, 'hf-6-chave.png', [('o contexto da sua empresa', 62, ESC, 300, 139), ('SÓ VOCÊ TEM', 150, VERDE_ESC, 430, 144)]),
- (162, 167, 'hf-7-cofre.png', [('informações', 96, ESC, 300, 162), ('IMPORTANTES', 140, VERDE_ESC, 430, 165)]),
- (192, 210, 'hf-8-engrenagens.png', [('CONFIGURAR', 150, VERDE_ESC, 400, 192), ('a forma de agir', 86, ESC, 1560, 198), ('a forma de pensar', 86, ESC, 1680, 203)]),
+ (37, 42, 'hf-v1-cadeado.mp4', 0.78, [('a nossa decisão', 76, BRANCO, 300, 37), ('OPEN SOURCE', 150, VERDE, 430, 40)]),
+ (56, 67, 'hf-v2-torre.mp4', 0.0, [('a estrutura é', 80, BRANCO, 300, 57), ('DELES', 190, VERDE, 440, 60)]),
+ (78, 86, 'hf-v3-servidor.mp4', 0.7, [('estrutura interna', 80, BRANCO, 300, 78), ('NOSSA', 190, VERDE, 440, 80), ('VPS', 150, BRANCO, 1600, 85)]),
+ (107, 115, 'hf-v4-pastas.mp4', 0.3, [('o que importa é o', 80, BRANCO, 300, 107), ('CONTEXTO', 170, VERDE, 440, 113)]),
+ (127, 138, 'hf-v5-globo.mp4', 1.0, [('todas usam a', 80, BRANCO, 300, 127), ('MESMA BASE', 150, VERDE, 430, 129), ('a internet', 90, BRANCO, 1600, 136)]),
+ (138, 147, 'hf-v6-chave.mp4', 0.3, [('o contexto da sua empresa', 62, BRANCO, 300, 139), ('SÓ VOCÊ TEM', 150, VERDE, 430, 144)]),
+ (162, 167, 'hf-v7-cofre.mp4', 0.2, [('informações', 96, BRANCO, 300, 162), ('IMPORTANTES', 140, VERDE, 430, 165)]),
+ (192, 210, 'hf-v8-engrenagens.mp4', 0.1, [('CONFIGURAR', 150, VERDE, 400, 192), ('a forma de agir', 86, BRANCO, 1560, 198), ('a forma de pensar', 86, BRANCO, 1680, 203)]),
 ]
 CARTAO = [(178, 180, 'OPEN', 'SOURCE')]                                            # palavra-chave em tela cheia
 BROLL = [(74, 78)]                                                                 # corredor de servidores em tela cheia
@@ -115,15 +115,24 @@ FUNDO = np.clip(np.array([10, 16, 10], np.float32) + np.array([40, 105, 30], np.
 VINH = np.clip(1.08 - 0.5 * (((xx - 540) / 900) ** 2 + ((yy - 960) / 1500) ** 2), 0.55, 1.0)[..., None]
 VINH_CLARA = np.clip(1.04 - 0.22 * (((xx - 540) / 900) ** 2 + ((yy - 960) / 1500) ** 2), 0.8, 1.0)[..., None]
 
-_im = {}
-def objeto(nome):
-    """Imagem do objeto (gerada no Higgsfield), a cor do fundo dela e uma máscara de borda suave para fundir no fundo da cena."""
-    if nome not in _im:
-        a = cv2.imread(os.path.join(ORIG, nome)); a = cv2.resize(a, (960, 960), interpolation=cv2.INTER_AREA)
-        borda = np.concatenate([a[:16].reshape(-1, 3), a[-16:].reshape(-1, 3), a[:, :16].reshape(-1, 3), a[:, -16:].reshape(-1, 3)])
-        m = np.zeros((960, 960), np.float32); m[70:-70, 70:-70] = 1; m = cv2.GaussianBlur(m, (0, 0), 34)
-        _im[nome] = (a, np.median(borda, 0), np.dstack([a[..., ::-1], (m * 255).astype(np.uint8)]).copy())
-    return _im[nome]
+ESC_TOPO = (1 - 0.58 * np.clip((640 - yy) / 640, 0, 1))[..., None]                       # escurece o alto do quadro para o título ler bem
+ESC_BASE = (1 - 0.55 * np.clip((yy - 1330) / 560, 0, 1))[..., None]                     # idem embaixo, quando a cena tem linha de texto lá
+_cl = {}
+def clipe_obj(c):
+    """Quadros 1080x1920 do clipe da cena, a partir de `ss`. Roda na velocidade natural; só desacelera (com mescla de quadros)
+    se a cena durar mais do que o que sobra do clipe."""
+    a0, a1, nome, ss, _ = c
+    if nome not in _cl:
+        _cl.clear(); n = Qf(a1) - Qf(a0); cam = os.path.join(ORIG, nome)
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', cam], capture_output=True, text=True).stdout) - ss - 0.05
+        k = (n * QMS / 1000.0) / dur
+        vf = (f"setpts={k:.5f}*(PTS-STARTPTS),minterpolate=fps={FPS_N}/{FPS_D}:mi_mode=blend," if k > 1.02 else f"fps={FPS_N}/{FPS_D},") + f"scale={W}:{H}:flags=lanczos"
+        pr = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{ss:.3f}', '-i', cam, '-an', '-vf', vf, '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True)
+        a = np.frombuffer(pr.stdout, np.uint8); m = len(a) // (W * H * 3); _cl[nome] = a[:m * W * H * 3].reshape(m, H, W, 3)
+    return _cl[nome]
+def zoom_centro(im, s):
+    if s <= 1.001: return im
+    return cv2.warpAffine(im, np.float32([[s, 0, W / 2 * (1 - s)], [0, s, H / 2 * (1 - s)]]), (W, H), flags=cv2.INTER_LINEAR)
 _br = {}
 def broll(f, b):
     if b not in _br:
@@ -140,13 +149,14 @@ def cabe(rgba, larg=960):
 def quadro(f, rosto):
     tipo, c = cena(f)
     if tipo == 'obj':
-        a0, a1, nome, linhas = c; f0, f1 = Qf(a0), Qf(a1); p = (f - f0) / max(1, f1 - f0 - 1)
-        _, cor, rgba = objeto(nome); out = (np.ones((H, W, 3), np.float32) * cor * VINH_CLARA).astype(np.uint8)
-        x = float(np.clip((f - f0 + 1) / 6.0, 0, 1)); esc = (0.86 + 0.14 * (1 - (1 - x) ** 3)) * (1.0 + 0.05 * p)
-        cola(out, rgba, W / 2, 1010 + 10 * np.sin(2 * np.pi * (f - f0) / 60.0), x, esc)
+        a0, a1, nome, ss, linhas = c; f0, f1 = Qf(a0), Qf(a1); p = (f - f0) / max(1, f1 - f0 - 1)
+        q = clipe_obj(c); x = float(np.clip((f - f0 + 1) / 5.0, 0, 1))
+        out = zoom_centro(q[min(len(q) - 1, f - f0)], 1.0 + 0.07 * (1 - x) ** 2 + 0.03 * p).astype(np.float32) * ESC_TOPO   # entra com um pequeno salto e segue aproximando
+        if any(l[3] > 1200 for l in linhas): out = out * ESC_BASE
+        out = out.astype(np.uint8)
         for t, tam, corT, y, w in linhas:
             if f >= Q(w, -42):
-                a, e = pop(f, Q(w, -42), 4); tx = texto(t, tam, corT, 0, 2 if tam > 100 else 0); cola(out, tx, W / 2, y, a, e * cabe(tx))
+                a, e = pop(f, Q(w, -42), 4); tx = texto(t, tam, corT, 12 if tam > 100 else 8, 2 if tam > 100 else 0); cola(out, tx, W / 2, y, a, e * cabe(tx))
         return out
     if tipo == 'cartao':
         out = FUNDO.copy(); a, e = pop(f, Qf(c[0]), 4); cola(out, texto(c[2], 250, VERDE, 14, 4), W / 2, 850, a, e)
@@ -162,7 +172,7 @@ def quadro(f, rosto):
             tx = texto(gra, tam, VERDE, 12, 4); cola(out, tx, W / 2, 1330, a, e * cabe(tx)); return out
     legenda(out, f); return out
 
-# ---------- som: voz limpa + efeitos gerados aqui + trilha original gerada no Higgsfield ----------
+# ---------- som: voz limpa + efeitos gerados aqui + trilha original gerada no Higgsfield (os clipes de apoio entram sem áudio) ----------
 def som(saida):
     sr = 48000; voz = saida + '.voz.wav'; tri = saida + '.tri.wav'; dur = NQ * QMS / 1000
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(E, '02-corte', 'audio-corte.wav'), '-af',
@@ -185,9 +195,10 @@ def som(saida):
         if 0 < f < NQ: poe(passagem(), f - 2, 0.05)
     for w in CHAVE: poe(estalo(), Qf(w), 0.14)
     for o in OBJ:
-        for l in o[3]:
+        for l in o[4]:
             if l[1] > 100: poe(estalo(), Q(l[4], -42), 0.12)
-    x = np.clip(x, -0.98, 0.98); o = wave.open(saida, 'w'); o.setnchannels(2); o.setsampwidth(2); o.setframerate(sr); o.writeframes((x * 32767).astype(np.int16).tobytes()); o.close()
+    ab = np.abs(x); x = np.where(ab > 0.7, np.sign(x) * (0.7 + 0.15 * np.tanh((ab - 0.7) / 0.3)), x)   # limitador suave: nenhum pico passa de -1,4 dBFS
+    o = wave.open(saida, 'w'); o.setnchannels(2); o.setsampwidth(2); o.setframerate(sr); o.writeframes((x * 32767).astype(np.int16).tobytes()); o.close()
     os.remove(voz); os.remove(tri); return len(trocas)
 
 def main():
