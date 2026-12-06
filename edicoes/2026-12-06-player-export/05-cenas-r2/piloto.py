@@ -50,19 +50,22 @@ def pop(f, f0, n=4):
     x = float(np.clip((f - f0 + 1) / n, 0, 1)); return x, 1.0 + 0.18 * (1 - x) ** 2
 
 # ---------- roteiro do piloto ----------
-PUNCH = [(34, 1.00), (42, 1.14), (46, 1.00), (49, 1.07), (56, 1.12), (61, 1.05), (67, 1.00), (70, 1.08), (81, 1.14)]   # (palavra, escala do rosto)
+PUNCH = [(34, 1.10), (42, 1.28), (46, 1.12), (49, 1.20), (56, 1.26), (61, 1.16), (67, 1.10), (70, 1.20), (81, 1.28)]   # (palavra, escala do rosto)
 CARTAO = (40, 42, 'OPEN', 'SOURCE')                                                # palavra-chave em tela cheia
 BROLL = (74, 81)                                                                   # corredor de servidores em tela cheia
 CHAVE = {42: ('O QUE É', 'ISSO?', 46), 85: ('POR ISSO A', 'VPS', 86)}              # palavra-chave grande sobre o rosto: (linha pequena, grande, até a palavra)
 def escala_rosto(f):
-    alvo, ant, f_ini = 1.0, 1.0, F0
+    alvo, ant, f_ini = 1.10, 1.10, F0
     for i, s in PUNCH:
         if f >= Q(i, -42): ant, alvo, f_ini = alvo, s, Q(i, -42)
     k = float(np.clip((f - f_ini + 1) / 3.0, 0, 1)); k = 1 - (1 - k) ** 2          # degrau em 3 quadros, freando
     return ant + (alvo - ant) * k
-def aproxima(im, s):
-    if s <= 1.001: return im
-    cx, cy = ROSTO_C; M = np.float32([[s, 0, cx - s * cx], [0, s, cy - s * cy]])
+RASTRO = np.array(json.load(open(os.path.join(E, '02-corte', 'rastro.json')))['alvo'], np.float32)   # ponto entre o rosto e as mãos, por quadro
+def aproxima(im, s, f):
+    """Aproxima seguindo o alvo rastreado: a janela de corte acompanha o rosto e desce para as mãos quando elas se mexem."""
+    cx, cy = RASTRO[min(f, len(RASTRO) - 1)]; cy -= 60                       # deixa o rosto um pouco acima do centro da tela
+    cx = float(np.clip(cx, W / (2 * s), W - W / (2 * s))); cy = float(np.clip(cy, H / (2 * s), H - H / (2 * s)))
+    M = np.float32([[s, 0, W / 2 - s * cx], [0, s, H / 2 - s * cy]])
     return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR)
 def blocos():
     out, cur = [], []
@@ -105,7 +108,7 @@ def quadro(f, rosto):
         return out
     if Q(BROLL[0], -42) <= f < Q(BROLL[1], -42):                                    # imagem de apoio em tela cheia
         out = (broll(f) * VINH).astype(np.uint8); legenda(out, f, 1250); return out
-    out = (aproxima(rosto, escala_rosto(f)) * VINH).astype(np.uint8)
+    out = (aproxima(rosto, escala_rosto(f), f) * VINH).astype(np.uint8)
     for w, (peq, gra, ate) in CHAVE.items():
         if Q(w, -42) <= f < Q(ate, -42):
             a, e = pop(f, Q(w, -42), 4); cola(out, texto(peq, 64, BRANCO, 7, 2), W / 2, 1180, a)
@@ -136,7 +139,7 @@ def som(saida):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--folha'); a = ap.parse_args()
     ent = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', os.path.join(E, '02-corte', 'clipe-limpo.mp4'), '-an', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE, bufsize=W * H * 3 * 4)
-    dest = os.path.join(E, '06-render', 'piloto-01.mp4'); os.makedirs(os.path.dirname(dest), exist_ok=True)
+    dest = os.path.join(E, '06-render', 'piloto-02.mp4'); os.makedirs(os.path.dirname(dest), exist_ok=True)
     sai = None if a.folha else subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', f'{FPS_N}/{FPS_D}', '-i', '-',
                                                  '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', dest + '.v.mp4'], stdin=subprocess.PIPE)
     tiras = []
