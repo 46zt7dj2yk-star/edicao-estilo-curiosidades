@@ -1,0 +1,939 @@
+{
+ "titulo": "O funcionário de IA que mora numa casa que nunca fecha",
+ "clipe": "clipe-painel.mp4",
+ "fonte": "GX010952.MP4 (1080x1920, 60 fps, 99,5 s) → corte limpo 1080x1920, 91,0 s, 23,976 fps",
+ "estilo": "Estilo próprio, o mesmo do IMG_6995",
+ "duracao_ms": 91008,
+ "referencia": {
+  "rosto_pct": [
+   0,
+   100
+  ],
+  "cortes_10s": [
+   0,
+   99
+  ]
+ },
+ "perfil_padrao": "amarelo",
+ "rodada": 1,
+ "beats": [
+  {
+   "n": 1,
+   "ini": 0,
+   "fim": 5351,
+   "tipo": "gancho",
+   "fala": "Eu comecei a estartar um novo projeto",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“COMECEI UM” em branco e “NOVO PROJETO” em destaque, embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “um novo projeto” em tela cheia.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ini": 5351,
+   "fim": 10793,
+   "tipo": "anúncio do tema",
+   "fala": "e estou desenvolvendo um funcionário de inteligência artificial para a Triângulo.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“IA” gigante por trás de você, com “FUNCIONÁRIO DE” em cima.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “UM FUNCIONÁRIO DE INTELIGÊNCIA ARTIFICIAL”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, uma gravação da tela do agente funcionando (se você me mandar); você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ini": 10793,
+   "fim": 13343,
+   "tipo": "ponte",
+   "fala": "E a primeira coisa que nos veio à cabeça foi",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “A PRIMEIRA COISA QUE VEIO À CABEÇA”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“A PRIMEIRA COISA” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ini": 13343,
+   "fim": 18873,
+   "tipo": "número",
+   "fala": "como deixar esse funcionário trabalhando para a gente 24 horas por dia, 7 dias por semana.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Número grande acima da cabeça",
+     "cat": "sobre o rosto",
+     "refs": [
+      "numero"
+     ],
+     "desc": "“24h” grande acima da cabeça e, ao lado, “7 dias por semana”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “24 HORAS” e depois “7 DIAS POR SEMANA”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“24/7” gigante por trás de você.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ini": 18873,
+   "fim": 24068,
+   "tipo": "ponte",
+   "fala": "Então, de forma mais simples o entendimento,",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“DE FORMA SIMPLES” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “de forma simples”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ini": 24068,
+   "fim": 27632,
+   "tipo": "ideia central",
+   "fala": "primeira coisa, esse funcionário deveria morar em algum lugar.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “ESSE FUNCIONÁRIO PRECISA MORAR EM ALGUM LUGAR”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, a imagem de uma casa; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ini": 27632,
+   "fim": 33643,
+   "tipo": "metáfora da casa",
+   "fala": "E a nossa primeira decisão foi fazer com que ele ficasse em uma casa que nunca fechasse.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, uma casa à noite com a luz acesa; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem em preto e branco com um detalhe em cor",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "pb"
+     ],
+     "desc": "Casa em preto e branco com só a janela acesa em amarelo, em tela cheia.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “uma casa que nunca fecha”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ini": 33643,
+   "fim": 34513,
+   "tipo": "pergunta curta",
+   "fala": "O que isso quer dizer?",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "A pergunta em frase grande: “O QUE ISSO QUER DIZER?”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "A pergunta em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ini": 34513,
+   "fim": 40341,
+   "tipo": "cenário alternativo",
+   "fala": "Se a gente tivesse instalado ele num servidor ou em um computador interno dentro da empresa,",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, um computador de escritório ou servidor interno; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com o desenho de um computador e o título “dentro da empresa”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ini": 40341,
+   "fim": 46668,
+   "tipo": "consequência",
+   "fala": "assim que o funcionário desligasse o computador físico, basicamente que a ferramenta também pararia de trabalhar.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com uma barra “LIGADO” que cai a zero em “desligasse” e o título “a ferramenta para de trabalhar”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem em preto e branco com um detalhe em cor",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "pb"
+     ],
+     "desc": "Escritório vazio em preto e branco, com a tela do computador em cor apagando.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “DESLIGOU O COMPUTADOR, PAROU O FUNCIONÁRIO”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "ini": 46668,
+   "fim": 52093,
+   "tipo": "decisão (termo novo)",
+   "fala": "E foi por esse motivo, então, que nós tomamos a decisão de contratar um serviço de VPS.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“a decisão:” pequeno e “VPS” grande; a sigla entra na palavra.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“VPS” gigante por trás de você.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "ini": 52093,
+   "fim": 56011,
+   "tipo": "explicação (prédio)",
+   "fala": "VPS é como se fosse um prédio alugando várias casas,",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com o desenho de um prédio de várias casas; o título aparece por etapas: “um prédio” e depois “alugando várias casas”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, a foto de um prédio de apartamentos; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem em preto e branco com um detalhe em cor",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "pb"
+     ],
+     "desc": "Prédio em preto e branco com as janelas em amarelo, em tela cheia.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "ini": 56011,
+   "fim": 61548,
+   "tipo": "explicação (sempre ligado)",
+   "fala": "onde essas casas ficam abertas e ligadas 24 horas por dia, 7 dias por semana.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem em preto e branco com um detalhe em cor",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "pb"
+     ],
+     "desc": "Prédio à noite em preto e branco com as janelas acesas em amarelo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Número grande acima da cabeça",
+     "cat": "sobre o rosto",
+     "refs": [
+      "numero"
+     ],
+     "desc": "“24h” grande acima da cabeça, com “7 dias por semana”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "O desenho do prédio continua e as janelas acendem uma a uma.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "ini": 61548,
+   "fim": 68353,
+   "tipo": "definição técnica",
+   "fala": "É um serviço que empresas alugam computadores na nuvem, ligados à internet, que não desligam.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, corredor de um data center com servidores; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “computadores na nuvem” e depois “que não desligam”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "ini": 68353,
+   "fim": 74498,
+   "tipo": "conclusão parcial",
+   "fala": "E isso foi a nossa primeira decisão para poder fazer com que o projeto iniciasse.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “NOSSA PRIMEIRA DECISÃO”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “a primeira decisão”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "ini": 74498,
+   "fim": 83473,
+   "tipo": "lista de 3 itens",
+   "fala": "E agora, nós estamos pautando as regras, modelos mentais e contexto que nós estamos dando para essa ferramenta.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com três linhas entrando uma a uma, na palavra de cada item: “REGRAS”, “MODELOS MENTAIS”, “CONTEXTO”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Os três itens como título em fundo escuro, um por vez.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, gravação da tela com as instruções do agente (se você me mandar); você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "ini": 83473,
+   "fim": 91008,
+   "tipo": "fecho com chamada",
+   "fala": "E vou mostrar num próximo vídeo para vocês o que nós estamos preparando de comportamento para esses agentes da Triângulo Norte.",
+   "visto": "A miniatura é um quadro do seu vídeo anterior (IMG_6995) feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“NO PRÓXIMO VÍDEO” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “OS AGENTES DA TRIÂNGULO NORTE”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  }
+ ],
+ "perfis": [
+  {
+   "k": "amarelo",
+   "nome": "Grafite + amarelo",
+   "resumo": "",
+   "pontos": [
+    "Igual ao IMG_6995: destaque em amarelo, texto creme, fundo grafite.",
+    "Mantém a identidade entre os seus vídeos."
+   ],
+   "midia": []
+  },
+  {
+   "k": "verde",
+   "nome": "Grafite + verde",
+   "resumo": "",
+   "pontos": [
+    "Mesmas formas, com o destaque em verde.",
+    "Combina com as luzes verdes do seu cenário e com o tema de tecnologia.",
+    "Sem exemplo pronto: eu mostro um quadro de prova antes do render."
+   ],
+   "midia": []
+  },
+  {
+   "k": "azul",
+   "nome": "Grafite + azul",
+   "resumo": "",
+   "pontos": [
+    "Mesmas formas, com o destaque em azul.",
+    "Mais frio, cara de produto de tecnologia.",
+    "Sem exemplo pronto: eu mostro um quadro de prova antes do render."
+   ],
+   "midia": []
+  }
+ ]
+}

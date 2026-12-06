@@ -1,0 +1,411 @@
+{
+ "video": "01-bruto/bruto-24.mp4",
+ "fps": 23.976023976023978,
+ "fps_fracao": "24000/1001",
+ "quadros_bruto": 2387,
+ "quadros_corte": 2182,
+ "duracao_corte_ms": 91008,
+ "crop": {
+  "x0": 0,
+  "y0": 0,
+  "w": 1080,
+  "h": 1920
+ },
+ "saida": "1080x1920",
+ "parametros": {
+  "limiar_db": -90.0,
+  "silencio_minimo_ms": 140,
+  "alvo_fim_de_frase_ms": 110,
+  "alvo_meio_ms": 90
+ },
+ "cortes": [
+  {
+   "f0": 126,
+   "n": 10,
+   "de_ms": 5255,
+   "ate_ms": 5672,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    5210,
+    5730
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "projeto | e"
+  },
+  {
+   "f0": 267,
+   "n": 12,
+   "de_ms": 11136,
+   "ate_ms": 11637,
+   "tirou_ms": 500,
+   "silencio_ms": [
+    11050,
+    11690
+   ],
+   "sobrou_ms": 140,
+   "tipo": "fim de frase",
+   "entre": "Triângulo. | E"
+  },
+  {
+   "f0": 341,
+   "n": 5,
+   "de_ms": 14223,
+   "ate_ms": 14431,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    14160,
+    14460
+   ],
+   "sobrou_ms": 91,
+   "tipo": "meio de frase",
+   "entre": "foi | como"
+  },
+  {
+   "f0": 432,
+   "n": 10,
+   "de_ms": 18018,
+   "ate_ms": 18435,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    17970,
+    18480
+   ],
+   "sobrou_ms": 93,
+   "tipo": "meio de frase",
+   "entre": "horas | por"
+  },
+  {
+   "f0": 484,
+   "n": 17,
+   "de_ms": 20187,
+   "ate_ms": 20896,
+   "tirou_ms": 709,
+   "silencio_ms": [
+    20130,
+    20970
+   ],
+   "sobrou_ms": 131,
+   "tipo": "fim de frase",
+   "entre": "semana. | Então,"
+  },
+  {
+   "f0": 539,
+   "n": 10,
+   "de_ms": 22481,
+   "ate_ms": 22898,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    22440,
+    22970
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "Então, | de"
+  },
+  {
+   "f0": 639,
+   "n": 6,
+   "de_ms": 26652,
+   "ate_ms": 26902,
+   "tirou_ms": 250,
+   "silencio_ms": [
+    26620,
+    26970
+   ],
+   "sobrou_ms": 100,
+   "tipo": "meio de frase",
+   "entre": "entendimento, | primeira"
+  },
+  {
+   "f0": 668,
+   "n": 4,
+   "de_ms": 27861,
+   "ate_ms": 28028,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    27810,
+    28090
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "coisa, | esse"
+  },
+  {
+   "f0": 871,
+   "n": 4,
+   "de_ms": 36328,
+   "ate_ms": 36495,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    36280,
+    36570
+   ],
+   "sobrou_ms": 123,
+   "tipo": "fim de frase",
+   "entre": "fechasse. | O"
+  },
+  {
+   "f0": 904,
+   "n": 10,
+   "de_ms": 37704,
+   "ate_ms": 38121,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    37650,
+    38180
+   ],
+   "sobrou_ms": 113,
+   "tipo": "fim de frase",
+   "entre": "dizer? | Se"
+  },
+  {
+   "f0": 1046,
+   "n": 4,
+   "de_ms": 43627,
+   "ate_ms": 43794,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    43570,
+    43840
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "empresa, | assim"
+  },
+  {
+   "f0": 1120,
+   "n": 3,
+   "de_ms": 46713,
+   "ate_ms": 46838,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    46650,
+    46900
+   ],
+   "sobrou_ms": 125,
+   "tipo": "meio de frase",
+   "entre": "físico, | basicamente"
+  },
+  {
+   "f0": 1204,
+   "n": 4,
+   "de_ms": 50217,
+   "ate_ms": 50384,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    50160,
+    50450
+   ],
+   "sobrou_ms": 123,
+   "tipo": "fim de frase",
+   "entre": "trabalhar. | E"
+  },
+  {
+   "f0": 1347,
+   "n": 8,
+   "de_ms": 56181,
+   "ate_ms": 56515,
+   "tirou_ms": 334,
+   "silencio_ms": [
+    56120,
+    56580
+   ],
+   "sobrou_ms": 126,
+   "tipo": "fim de frase",
+   "entre": "VPS. | VPS"
+  },
+  {
+   "f0": 1405,
+   "n": 18,
+   "de_ms": 58600,
+   "ate_ms": 59351,
+   "tirou_ms": 751,
+   "silencio_ms": [
+    58530,
+    59400
+   ],
+   "sobrou_ms": 119,
+   "tipo": "meio de frase",
+   "entre": "prédio | alugando"
+  },
+  {
+   "f0": 1465,
+   "n": 8,
+   "de_ms": 61103,
+   "ate_ms": 61436,
+   "tirou_ms": 334,
+   "silencio_ms": [
+    61070,
+    61510
+   ],
+   "sobrou_ms": 106,
+   "tipo": "meio de frase",
+   "entre": "casas, | onde"
+  },
+  {
+   "f0": 1771,
+   "n": 6,
+   "de_ms": 73865,
+   "ate_ms": 74116,
+   "tirou_ms": 250,
+   "silencio_ms": [
+    73790,
+    74160
+   ],
+   "sobrou_ms": 120,
+   "tipo": "fim de frase",
+   "entre": "desligam. | E"
+  },
+  {
+   "f0": 1925,
+   "n": 17,
+   "de_ms": 80289,
+   "ate_ms": 80998,
+   "tirou_ms": 709,
+   "silencio_ms": [
+    80230,
+    81050
+   ],
+   "sobrou_ms": 111,
+   "tipo": "fim de frase",
+   "entre": "iniciasse. | E"
+  },
+  {
+   "f0": 1964,
+   "n": 8,
+   "de_ms": 81915,
+   "ate_ms": 82249,
+   "tirou_ms": 334,
+   "silencio_ms": [
+    81860,
+    82320
+   ],
+   "sobrou_ms": 126,
+   "tipo": "meio de frase",
+   "entre": "agora, | nós"
+  },
+  {
+   "f0": 2165,
+   "n": 11,
+   "de_ms": 90299,
+   "ate_ms": 90757,
+   "tirou_ms": 459,
+   "silencio_ms": [
+    90220,
+    90830
+   ],
+   "sobrou_ms": 151,
+   "tipo": "fim de frase",
+   "entre": "ferramenta. | E"
+  },
+  {
+   "f0": 2311,
+   "n": 7,
+   "de_ms": 96388,
+   "ate_ms": 96680,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    96340,
+    96730
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "comportamento | para"
+  }
+ ],
+ "segmentos_quadros": [
+  [
+   0,
+   126
+  ],
+  [
+   136,
+   267
+  ],
+  [
+   279,
+   341
+  ],
+  [
+   346,
+   432
+  ],
+  [
+   442,
+   484
+  ],
+  [
+   501,
+   539
+  ],
+  [
+   549,
+   639
+  ],
+  [
+   645,
+   668
+  ],
+  [
+   672,
+   871
+  ],
+  [
+   875,
+   904
+  ],
+  [
+   914,
+   1046
+  ],
+  [
+   1050,
+   1120
+  ],
+  [
+   1123,
+   1204
+  ],
+  [
+   1208,
+   1347
+  ],
+  [
+   1355,
+   1405
+  ],
+  [
+   1423,
+   1465
+  ],
+  [
+   1473,
+   1771
+  ],
+  [
+   1777,
+   1925
+  ],
+  [
+   1942,
+   1964
+  ],
+  [
+   1972,
+   2165
+  ],
+  [
+   2176,
+   2311
+  ],
+  [
+   2318,
+   2387
+  ]
+ ],
+ "cauda_tirada": {
+  "a_partir_ms": 91008,
+  "motivo": "“E aí” solto depois da última frase"
+ }
+}
