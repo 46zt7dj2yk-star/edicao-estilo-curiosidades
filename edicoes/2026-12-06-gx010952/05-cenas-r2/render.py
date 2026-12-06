@@ -220,6 +220,32 @@ def predio(out, nvis, nlit):
         cv2.rectangle(out, (x, y + 30), (x + 95, y + 100), cor, -1); cv2.fillPoly(out, [np.array([(x - 8, y + 30), (x + 47, y), (x + 103, y + 30)], np.int32)], GRAF_BGR)
         cv2.rectangle(out, (x + 36, y + 60), (x + 59, y + 100), GRAF_BGR, -1)
 
+# ---------- b-roll gerado (Higgsfield), em 05-imagens/originais ----------
+def clipe(arq, n, alto=H, oy=0):
+    """n quadros 1080 x alto do vídeo inteiro, esticado no tempo para caber em n quadros."""
+    cam = os.path.join(ORIG, arq)
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', cam], capture_output=True, text=True).stdout)
+    k = (n * QMS / 1000.0) / dur
+    vf = f"setpts={k:.5f}*(PTS-STARTPTS),minterpolate=fps={FPS_N}/{FPS_D}:mi_mode=blend,scale={W}:{H}:flags=bicubic,crop={W}:{alto}:0:{oy}"
+    pr = subprocess.run(['ffmpeg', '-v', 'error', '-i', cam, '-an', '-vf', vf, '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True)
+    a = np.frombuffer(pr.stdout, np.uint8); m = len(a) // (W * alto * 3); a = a[:m * W * alto * 3].reshape(m, alto, W, 3)
+    if m < n: a = np.concatenate([a, np.repeat(a[-1:], n - m, 0)])
+    return a
+def so_luz(im):
+    """Preto e branco, deixando em cor só a luz quente das janelas."""
+    hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)
+    m = ((hsv[..., 0] >= 8) & (hsv[..., 0] <= 36) & (hsv[..., 1] > 60) & (hsv[..., 2] > 120)).astype(np.float32)
+    m = cv2.GaussianBlur(m, (0, 0), 4)[..., None]
+    g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32)[..., None] * np.array([1.03, 1.0, 0.97], np.float32)
+    return np.clip(im * m + g * (1 - m), 0, 255).astype(np.uint8)
+CL = {}
+def broll(n):
+    if n not in CL:
+        CL.clear(); nq = BE[n][1] - BE[n][0]
+        CL[n] = clipe({6: 'hf-casa-entardecer.mp4', 7: 'hf-casa-noite.mp4', 14: 'hf-datacenter.mp4'}[n], nq, H if n == 7 else SEAM, OY.get(n, 0))
+    return CL[n]
+OY = {6: 640, 14: 320}
+
 def quadro(f, rosto):
     n = next(k for k, (a, b) in BE.items() if a <= f < b) if f < NQ else len(BE)
     f0, f1 = BE[n]; r = f - f0; p = r / max(1, f1 - f0 - 1); Q = lambda i, d=0: q(wt(i) + d)
@@ -249,10 +275,9 @@ def quadro(f, rosto):
         cola(out, texto('por semana', SERIF_I, 62, CREME), W / 2, 1230, 0.8 * entra(f, Q(42)))
         legenda(out, f, 0.78 * H)
     elif n == 6:                                                               # tela dividida: casa
-        out = dividida(rosto, zoom(CASA6, 1.0 + 0.06 * p)); legenda(out, f, SEAM)
+        out = dividida(rosto, broll(6)[r]); legenda(out, f, SEAM)
     elif n == 7:                                                               # casa à noite, janelas acendem em “casa”
-        k = ease((f - Q(73)) / 10.0)
-        out = zoom(np.clip(CASA7A * (1 - k) + CASA7B * k, 0, 255).astype(np.uint8), 1.0 + 0.07 * p); legenda(out, f, 0.86 * H)
+        out = so_luz(broll(7)[r]); legenda(out, f, 0.885 * H)
     elif n in (9, 10):                                                         # computador da empresa: ligado → desligado
         out = FC.copy()
         if n == 9:
@@ -278,7 +303,7 @@ def quadro(f, rosto):
             predio(out, 20, int(np.clip((f - Q(144)) / 2.0 + 1, 0, 20)))
         legenda(out, f, 0.82 * H, escura=True)
     elif n == 14:                                                              # tela dividida: data center
-        out = dividida(rosto, datacenter(f)); legenda(out, f, SEAM)
+        out = dividida(rosto, broll(14)[r]); legenda(out, f, SEAM)
     elif n == 16:                                                              # lista de três itens
         out = FC.copy()
         cola(out, texto('Agora estamos definindo', SERIF_I, 70, GRAFITE), W / 2, 330, entra(f, Q(188)))
