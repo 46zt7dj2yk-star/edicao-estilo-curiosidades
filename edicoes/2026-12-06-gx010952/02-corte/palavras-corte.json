@@ -172,14 +172,15 @@
 "fim_bruto_ms": 10740
 },
 {
-"palavra": "Triângulo.",
+"palavra": "Triama.",
 "ini_ms": 10343,
 "fim_ms": 10493,
 "ini_whisper_ms": 10550,
 "p": 0.405,
 "aparado_ms": 20,
 "ini_bruto_ms": 10760,
-"fim_bruto_ms": 10910
+"fim_bruto_ms": 10910,
+"palavra_whisper": "Triângulo."
 },
 {
 "palavra": "E",
@@ -2232,14 +2233,15 @@
 "fim_bruto_ms": 97810
 },
 {
-"palavra": "Triângulo",
+"palavra": "Triama",
 "ini_ms": 90289,
 "fim_ms": 90509,
 "ini_whisper_ms": 97410,
 "p": 0.308,
 "aparado_ms": 60,
 "ini_bruto_ms": 97880,
-"fim_bruto_ms": 98100
+"fim_bruto_ms": 98100,
+"palavra_whisper": "Triângulo"
 },
 {
 "palavra": "Norte.",

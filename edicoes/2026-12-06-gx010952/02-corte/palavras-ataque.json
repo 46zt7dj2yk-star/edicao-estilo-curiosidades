@@ -223,7 +223,7 @@
 "silencio_antes_ms": 135
 },
 {
-"palavra": "Triângulo.",
+"palavra": "Triama.",
 "ini_ms": 10343,
 "fim_ms": 10493,
 "ini_whisper_ms": 10550,
@@ -233,7 +233,8 @@
 "fim_bruto_ms": 10910,
 "ataque_ms": 10345,
 "ataque_fonte": "áudio (fim do silêncio)",
-"silencio_antes_ms": 95
+"silencio_antes_ms": 95,
+"palavra_whisper": "Triângulo."
 },
 {
 "palavra": "E",
@@ -2901,7 +2902,7 @@
 "silencio_antes_ms": 0
 },
 {
-"palavra": "Triângulo",
+"palavra": "Triama",
 "ini_ms": 90289,
 "fim_ms": 90509,
 "ini_whisper_ms": 97410,
@@ -2911,7 +2912,8 @@
 "fim_bruto_ms": 98100,
 "ataque_ms": 90289,
 "ataque_fonte": "whisper",
-"silencio_antes_ms": 0
+"silencio_antes_ms": 0,
+"palavra_whisper": "Triângulo"
 },
 {
 "palavra": "Norte.",
