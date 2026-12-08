@@ -964,7 +964,7 @@
 "silencio_antes_ms": 0
 },
 {
-"palavra": "meios",
+"palavra": "e-mails",
 "ini_ms": 35767,
 "fim_ms": 36237,
 "ini_whisper_ms": 37160,
@@ -974,7 +974,8 @@
 "fim_bruto_ms": 37530,
 "ataque_ms": 35885,
 "ataque_fonte": "áudio (fim do silêncio)",
-"silencio_antes_ms": 400
+"silencio_antes_ms": 400,
+"palavra_whisper": "meios"
 },
 {
 "palavra": "Ele",
