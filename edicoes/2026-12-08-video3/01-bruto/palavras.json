@@ -133,7 +133,7 @@
 },
 {
 "palavra": "Quando",
-"ini_ms": 7140,
+"ini_ms": 11130,
 "fim_ms": 11230,
 "ini_whisper_ms": 7220,
 "p": 0.997,
@@ -421,7 +421,7 @@
 },
 {
 "palavra": "O",
-"ini_ms": 26290,
+"ini_ms": 29470,
 "fim_ms": 29540,
 "ini_whisper_ms": 25420,
 "p": 0.998,
@@ -925,7 +925,7 @@
 },
 {
 "palavra": "O",
-"ini_ms": 54610,
+"ini_ms": 57050,
 "fim_ms": 57120,
 "ini_whisper_ms": 54660,
 "p": 0.968,
@@ -2301,7 +2301,7 @@
 },
 {
 "palavra": "No",
-"ini_ms": 130580,
+"ini_ms": 131880,
 "fim_ms": 131960,
 "ini_whisper_ms": 129820,
 "p": 0.999,
@@ -2704,5 +2704,5 @@
 "texto": "Vai fazer com que ele se transforme na memória da nossa empresa"
 }
 ],
-"nota_correcao": "palavras 237–244 (frase duplicada pela transcrição) removidas; 229 reposicionada em 105,84 s"
+"nota_correcao": "palavras 237–244 (frase duplicada pela transcrição) removidas; 229 reposicionada em 105,84 s · início das palavras 16, 52, 115 e 287 (1ª de cada tomada) corrigido pelo envelope"
 }

@@ -50,6 +50,7 @@ NW = len(ws); DUR = json.load(open(os.path.join(E, '02-corte', 'cortes.json'), e
 ESC, VERDE_ESC = (40, 41, 44), (16, 150, 84)
 ORIG = os.path.join(E, '05-imagens', 'originais')
 RASTRO = np.array(json.load(open(os.path.join(E, '02-corte', 'rastro.json')))['alvo'], np.float32)
+ROSTO = np.array(json.load(open(os.path.join(E, '02-corte', 'rastro.json')))['rosto'], np.float32)   # centro do rosto, para o foco de luz
 
 # ---------- roteiro (índices de palavra da legenda) ----------
 # cenas de apoio em vídeo: (1ª palavra, palavra seguinte ao fim, clipe, início dentro do clipe em s, [(texto, tamanho, cor, y, palavra em que entra)])
@@ -64,14 +65,16 @@ OBJ = [
  (165, 171, 'hf3-6-maquina.mp4', 0.4, [('e faz a', 80, BRANCO, 300, 165), ('TRANSCRIÇÃO', 150, VERDE, 430, 168)]),
  (304, NW, 'hf3-7-memoria.mp4', 0.0, [('ele vira a', 80, BRANCO, 250, 308), ('MEMÓRIA', 190, VERDE, 385, 312), ('da nossa empresa', 90, BRANCO, 1600, 313)]),
 ]
-CARTAO = []                                                                        # palavra-chave em tela cheia (não usado neste vídeo)
+# cartão em tela cheia: (palavra inicial, palavra final, linha verde, linha branca, palavra em que a linha branca entra).
+# Aqui ele esconde o trecho em que o apresentador diz “na empresa” já estendendo o braço para parar a gravação.
+CARTAO = [(225, 229, 'SEJA PERDIDA', 'na empresa', 227)]
 BROLL = [(100, 106)]                                                               # corredor de servidores em “nossa estrutura de inteligência”
 # lista em tela cheia: (1ª palavra, palavra seguinte ao fim, [(texto, palavra em que entra, é continuação da linha anterior?)])
 LISTA = [(259, 272, [('mexer em dinheiro', 259, False), ('editar informações', 263, False), ('mandar mensagens', 266, False), ('sem se identificar', 269, True)])]
 CHAVE = {20: ('NINGUÉM FAZ NADA', 'SOZINHO', 24), 25: ('UM CUIDA DA', 'AGENDA', 30), 32: ('OUTRO CUIDA DO', 'PAGAMENTO', 37), 39: ('E OUTRO DA', 'VENDA', 42),
          49: ('A GENTE FAZ DA', 'MESMA FORMA', 52), 52: ('', 'JARVIS', 54), 72: ('CUIDA DOS MEUS', 'E-MAILS', 75), 106: ('EU SOLICITO', 'PRA ELE', 110),
          111: ('ELE SÓ TRABALHA', 'COMIGO', 115), 115: ('O SEGUNDO', 'AGENTE', 120), 160: ('PARTICIPA DE TODAS AS', 'REUNIÕES', 165),
-         178: ('ELENCA AS', 'RESPONSABILIDADES', 183), 187: ('ELE', 'ACOMPANHA', 192), 217: ('NENHUMA', 'DECISÃO', 220), 225: ('SEJA', 'PERDIDA', 229),
+         178: ('ELENCA AS', 'RESPONSABILIDADES', 183), 187: ('ELE', 'ACOMPANHA', 192), 217: ('NENHUMA', 'DECISÃO', 220), 
          232: ('MUITO', 'IMPORTANTE', 237), 242: ('NADA QUE NÃO É', 'SOLICITADO', 249), 252: ('REGRAS MUITO CLARAS', 'NÃO FAZER', 259),
          284: ('O QUE', 'NÃO FAZER', 287), 287: ('NO', 'PRÓXIMO VÍDEO', 290)}
 tem_clipe = lambda o: os.path.exists(os.path.join(ORIG, o[2]))
@@ -126,6 +129,28 @@ VINH_CLARA = np.clip(1.04 - 0.22 * (((xx - 540) / 900) ** 2 + ((yy - 960) / 1500
 
 ESC_TOPO = (1 - 0.58 * np.clip((640 - yy) / 640, 0, 1))[..., None]                       # escurece o alto do quadro para o título ler bem
 ESC_BASE = (1 - 0.55 * np.clip((yy - 1330) / 560, 0, 1))[..., None]                     # idem embaixo, quando a cena tem linha de texto lá
+# ---------- tratamento de cor do rosto: "escuro profissional" (pedido do apresentador em 08/12/2026) ----------
+# pretos fundos, meios-tons mais baixos, altas seguradas, um pouco menos de cor e um foco de luz que acompanha o rosto: o fundo cai
+# e o rosto continua fácil de ver. Os clipes gerados e os cartões já são escuros e não passam por aqui.
+NIVEIS_COR = {1: (0.040, 1.14, 0.95, 0.60, 0.10), 2: (0.050, 1.18, 0.95, 0.44, 0.14)}      # preto, gama, teto, piso do foco, dessaturação
+def prepara_cor(nivel):
+    global LUT_COR, FOCO, DESSAT
+    if not nivel: LUT_COR = None; return
+    preto, gama, teto, piso, DESSAT = NIVEIS_COR[nivel]; x = np.arange(256, dtype=np.float32) / 255
+    def curva(pr, g):
+        y = np.clip((x - pr) / (1 - pr), 0, 1) ** g; return (y * y * (3 - 2 * y) * 0.35 + y * 0.65) * teto      # leve S: mais contraste
+    lut = np.stack([curva(preto, gama) + 0.012 * (1 - x) ** 3, curva(preto, gama), curva(preto + 0.005, gama + 0.02)], -1)   # sombra um nada fria
+    LUT_COR = (np.clip(lut, 0, 1) * 255).astype(np.uint8).reshape(256, 1, 3)
+    gy, gx = np.mgrid[-H:H, -W:W].astype(np.float32)
+    foco = piso + (1 - piso) * np.exp(-((gx / 540) ** 2 + (gy / 780) ** 2) ** 1.1)
+    FOCO = np.repeat((foco * 255).astype(np.uint8)[..., None], 3, -1)
+prepara_cor(int(os.environ.get('COR', '2')))
+def grada(im, f):
+    if LUT_COR is None: return im
+    cx, cy = ROSTO[min(f, len(ROSTO) - 1)]; cx = int(np.clip(cx, 0, W)); cy = int(np.clip(cy + 170, 0, H))     # centro do foco: entre o rosto e o peito
+    im = cv2.LUT(im, LUT_COR); cinza = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
+    im = cv2.addWeighted(im, 1 - DESSAT, cinza, DESSAT, 0)
+    return cv2.multiply(im, FOCO[H - cy:2 * H - cy, W - cx:2 * W - cx], scale=1 / 255)
 _cl = {}
 def clipe_obj(c):
     """Quadros 1080x1920 do clipe da cena, a partir de `ss`. Roda na velocidade natural; só desacelera (com mescla de quadros)
@@ -157,6 +182,7 @@ def cabe(rgba, larg=960):
 
 def quadro(f, rosto):
     tipo, c = cena(f)
+    if tipo == 'rosto' or (tipo == 'obj' and not tem_clipe(c)): rosto = grada(rosto, f)
     if tipo == 'obj':
         a0, a1, nome, ss, linhas = c; f0, f1 = Qf(a0), Qf(a1); p = (f - f0) / max(1, f1 - f0 - 1)
         if tem_clipe(c):
@@ -184,8 +210,9 @@ def quadro(f, rosto):
             tx = texto(t, 76, BRANCO, 8); cola(out, tx, 250 + tx.shape[1] / 2 - 40, y, a)
         return out
     if tipo == 'cartao':
-        out = FUNDO.copy(); a, e = pop(f, Qf(c[0]), 4); cola(out, texto(c[2], 250, VERDE, 14, 4), W / 2, 850, a, e)
-        a2, e2 = pop(f, Q(c[0] + 1), 4); cola(out, texto(c[3], 250, VERDE, 14, 4), W / 2, 1090, a2, e2); return out
+        out = (FUNDO.astype(np.float32) * 0.55).astype(np.uint8); a, e = pop(f, Qf(c[0]), 4); tx = texto(c[2], 190, VERDE, 12, 4); cola(out, tx, W / 2, 880, a, e * cabe(tx))
+        if f >= Q(c[4], -42): a2, e2 = pop(f, Q(c[4], -42), 4); cola(out, texto(c[3], 100, BRANCO, 8), W / 2, 1040, a2)
+        return out
     if tipo == 'broll':
         out = (broll(f, c) * VINH).astype(np.uint8); legenda(out, f, 1250); return out
     out = (aproxima(rosto, escala_rosto(f), f) * VINH).astype(np.uint8)
@@ -233,7 +260,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--folha'); ap.add_argument('--saida', default=os.path.join(E, '06-render', 'corte-01.mp4')); a = ap.parse_args()
     alvo = None
     if a.folha:
-        marcos = [Qf(o[0]) + int(0.8 * (Qf(o[1]) - Qf(o[0]))) for o in OBJ] + [Qf(w) + 8 for w in CHAVE] + [Qf(c[0]) + 14 for c in CARTAO] + [Qf(l[1]) - 12 for l in LISTA] + [Qf(b[0]) + 20 for b in BROLL] + [20, 700, 2350, 2900]
+        marcos = [Qf(o[0]) + int(0.8 * (Qf(o[1]) - Qf(o[0]))) for o in OBJ] + [Qf(w) + 8 for w in CHAVE] + [Qf(c[0]) + 14 for c in CARTAO] + [Qf(l[1]) - 12 for l in LISTA] + [Qf(b[0]) + 20 for b in BROLL] + [0, 20, 133, 139, 453, 459, 700, 1027, 1033, 2554, 2560, NQ - 1]
         alvo = sorted(set(min(NQ - 1, m) for m in marcos))
     ent = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', os.path.join(E, '02-corte', 'clipe-limpo.mp4'), '-an', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE, bufsize=W * H * 3 * 4)
     os.makedirs(os.path.dirname(a.saida), exist_ok=True)

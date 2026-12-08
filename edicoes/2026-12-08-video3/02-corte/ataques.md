@@ -2,319 +2,319 @@
 
 | i | palavra | whisper (ms) | ataque (ms) | diferença | silêncio antes (ms) | fonte |
 |---|---|---|---|---|---|---|
-| 0 | Na | 42 | 42 | +0 | 0 | whisper |
-| 1 | Triama | 490 | 535 | +45 | 40 | áudio (fim do silêncio) |
-| 2 | agora, | 810 | 925 | +115 | 75 | áudio (fim do silêncio) |
-| 3 | são | 1430 | 1440 | +10 | 270 | áudio (fim do silêncio) |
-| 4 | dois | 1530 | 1530 | +0 | 0 | whisper |
-| 5 | funcionários | 1870 | 2010 | +140 | 140 | áudio (fim do silêncio) |
-| 6 | de | 2590 | 2590 | +0 | 0 | whisper |
-| 7 | inteligência | 2750 | 2890 | +140 | 270 | áudio (fim do silêncio) |
-| 8 | artificial | 3420 | 3420 | +0 | 125 | áudio (fim do silêncio) |
-| 9 | E | 3810 | 3810 | +0 | 310 | áudio (fim do silêncio) |
-| 10 | cada | 4660 | 4665 | +5 | 135 | áudio (fim do silêncio) |
-| 11 | um | 4890 | 4885 | -5 | 50 | áudio (fim do silêncio) |
-| 12 | tem | 5110 | 5110 | +0 | 0 | whisper |
-| 13 | a | 5330 | 5240 | -90 | 95 | áudio (fim do silêncio) |
-| 14 | sua | 5410 | 5465 | +55 | 65 | áudio (fim do silêncio) |
-| 15 | função | 5570 | 5515 | -55 | 30 | áudio (fim do silêncio) |
-| 16 | Quando | 5930 | 5900 | -30 | 145 | áudio (fim do silêncio) |
-| 17 | a | 10030 | 10065 | +35 | 50 | áudio (fim do silêncio) |
-| 18 | empresa | 10150 | 10310 | +160 | 115 | áudio (fim do silêncio) |
-| 19 | cresce, | 10500 | 10515 | +15 | 65 | áudio (fim do silêncio) |
-| 20 | ninguém | 11130 | 11180 | +50 | 320 | áudio (fim do silêncio) |
-| 21 | faz | 11390 | 11370 | -20 | 115 | áudio (fim do silêncio) |
-| 22 | nada | 11870 | 11710 | -160 | 130 | áudio (fim do silêncio) |
-| 23 | sozinho | 12190 | 12175 | -15 | 320 | áudio (fim do silêncio) |
-| 24 | Um | 12820 | 12820 | +0 | 0 | whisper |
-| 25 | cuida | 13630 | 13540 | -90 | 1160 | áudio (fim do silêncio) |
-| 26 | da | 13990 | 13945 | -45 | 65 | áudio (fim do silêncio) |
-| 27 | agenda | 14190 | 14190 | +0 | 0 | whisper |
-| 28 | do | 14510 | 14520 | +10 | 30 | áudio (fim do silêncio) |
-| 29 | dono, | 14710 | 14760 | +50 | 180 | áudio (fim do silêncio) |
-| 30 | o | 15800 | 15865 | +65 | 770 | áudio (fim do silêncio) |
-| 31 | outro | 15930 | 15930 | +0 | 0 | whisper |
-| 32 | cuida | 16150 | 16150 | +0 | 110 | áudio (fim do silêncio) |
-| 33 | do | 16510 | 16465 | -45 | 45 | áudio (fim do silêncio) |
-| 34 | processo | 16750 | 16755 | +5 | 190 | áudio (fim do silêncio) |
-| 35 | de | 17110 | 17010 | -100 | 115 | áudio (fim do silêncio) |
-| 36 | pagamento | 17380 | 17390 | +10 | 280 | áudio (fim do silêncio) |
-| 37 | O | 18170 | 18195 | +25 | 240 | áudio (fim do silêncio) |
-| 38 | outro | 18830 | 18730 | -100 | 510 | áudio (fim do silêncio) |
-| 39 | cuidam | 18990 | 18950 | -40 | 40 | áudio (fim do silêncio) |
-| 40 | da | 19410 | 19315 | -95 | 60 | áudio (fim do silêncio) |
-| 41 | venda | 19570 | 19570 | +0 | 0 | whisper |
-| 42 | Com | 20070 | 20055 | -15 | 90 | áudio (fim do silêncio) |
-| 43 | a | 20770 | 20730 | -40 | 655 | áudio (fim do silêncio) |
-| 44 | inteligência | 20830 | 20830 | +0 | 0 | whisper |
-| 45 | artificial, | 21730 | 21735 | +5 | 120 | áudio (fim do silêncio) |
-| 46 | a | 22450 | 22450 | +0 | 0 | whisper |
-| 47 | gente | 22530 | 22580 | +50 | 85 | áudio (fim do silêncio) |
-| 48 | faz | 22660 | 22815 | +155 | 225 | áudio (fim do silêncio) |
-| 49 | da | 22990 | 22990 | +0 | 0 | whisper |
-| 50 | mesma | 23150 | 23085 | -65 | 70 | áudio (fim do silêncio) |
-| 51 | forma | 23670 | 23660 | -10 | 85 | áudio (fim do silêncio) |
-| 52 | O | 24997 | 24997 | +0 | 0 | whisper |
-| 53 | Jarvis, | 28247 | 28160 | -87 | 4125 | áudio (fim do silêncio) |
-| 54 | que | 28867 | 28867 | +0 | 0 | whisper |
-| 55 | foi | 28947 | 28947 | +0 | 0 | whisper |
-| 56 | meu | 29087 | 29030 | -57 | 375 | áudio (fim do silêncio) |
-| 57 | primeiro | 29247 | 29305 | +58 | 85 | áudio (fim do silêncio) |
-| 58 | agente | 29627 | 29480 | -147 | 125 | áudio (fim do silêncio) |
-| 59 | de | 30397 | 30397 | +0 | 0 | whisper |
-| 60 | inteligência | 30527 | 30655 | +128 | 380 | áudio (fim do silêncio) |
-| 61 | artificial | 31137 | 31135 | -2 | 380 | áudio (fim do silêncio) |
-| 62 | Ele | 31607 | 31585 | -22 | 395 | áudio (fim do silêncio) |
-| 63 | é | 32467 | 32467 | +0 | 0 | whisper |
-| 64 | basicamente | 32967 | 33020 | +53 | 55 | áudio (fim do silêncio) |
-| 65 | com | 33497 | 33370 | -127 | 35 | áudio (fim do silêncio) |
-| 66 | meu | 33607 | 33600 | -7 | 155 | áudio (fim do silêncio) |
-| 67 | braço | 33727 | 33765 | +38 | 35 | áudio (fim do silêncio) |
-| 68 | direito | 33997 | 34080 | +83 | 155 | áudio (fim do silêncio) |
-| 69 | Hoje | 34267 | 34267 | +0 | 0 | whisper |
-| 70 | ele | 35107 | 35100 | -7 | 55 | áudio (fim do silêncio) |
-| 71 | cuida | 35227 | 35185 | -42 | 45 | áudio (fim do silêncio) |
-| 72 | dos | 35467 | 35425 | -42 | 40 | áudio (fim do silêncio) |
-| 73 | meus | 35577 | 35577 | +0 | 0 | whisper |
-| 74 | meios | 35767 | 35885 | +118 | 400 | áudio (fim do silêncio) |
-| 75 | Ele | 36247 | 36130 | -117 | 45 | áudio (fim do silêncio) |
-| 76 | cuida | 37107 | 36975 | -132 | 820 | áudio (fim do silêncio) |
-| 77 | dos | 37467 | 37390 | -77 | 50 | áudio (fim do silêncio) |
-| 78 | meus | 37887 | 37970 | +83 | 125 | áudio (fim do silêncio) |
-| 79 | grupos | 38107 | 38235 | +128 | 155 | áudio (fim do silêncio) |
-| 80 | mais | 38427 | 38545 | +118 | 220 | áudio (fim do silêncio) |
-| 81 | importantes | 38667 | 38670 | +3 | 30 | áudio (fim do silêncio) |
-| 82 | no | 39267 | 39267 | +0 | 0 | whisper |
-| 83 | WhatsApp | 39557 | 39557 | +0 | 0 | whisper |
-| 84 | Ele | 39867 | 39790 | -77 | 805 | áudio (fim do silêncio) |
-| 85 | vai | 40827 | 40925 | +98 | 85 | áudio (fim do silêncio) |
-| 86 | editar | 41027 | 41185 | +158 | 80 | áudio (fim do silêncio) |
-| 87 | esse | 41407 | 41340 | -67 | 130 | áudio (fim do silêncio) |
-| 88 | vídeo | 41647 | 41647 | +0 | 0 | whisper |
-| 89 | que | 41927 | 41927 | +0 | 0 | whisper |
-| 90 | vocês | 42077 | 42120 | +43 | 590 | áudio (fim do silêncio) |
-| 91 | estão | 42347 | 42270 | -77 | 95 | áudio (fim do silêncio) |
-| 92 | assistindo | 42567 | 42560 | -7 | 185 | áudio (fim do silêncio) |
-| 93 | Então, | 43187 | 43187 | +0 | 0 | whisper |
-| 94 | toda | 44147 | 44147 | +0 | 0 | whisper |
-| 95 | demanda | 44507 | 44385 | -122 | 470 | áudio (fim do silêncio) |
-| 96 | que | 45127 | 45025 | -102 | 45 | áudio (fim do silêncio) |
-| 97 | eu | 45707 | 45660 | -47 | 575 | áudio (fim do silêncio) |
-| 98 | necessito | 45967 | 45967 | +0 | 0 | whisper |
-| 99 | hoje | 46887 | 46880 | -7 | 145 | áudio (fim do silêncio) |
-| 100 | Através | 47267 | 47267 | +0 | 0 | whisper |
-| 101 | da | 48267 | 48145 | -122 | 135 | áudio (fim do silêncio) |
-| 102 | nossa | 48427 | 48370 | -57 | 75 | áudio (fim do silêncio) |
-| 103 | estrutura | 48957 | 48945 | -12 | 70 | áudio (fim do silêncio) |
-| 104 | de | 49447 | 49300 | -147 | 120 | áudio (fim do silêncio) |
-| 105 | inteligência, | 49607 | 49740 | +133 | 255 | áudio (fim do silêncio) |
-| 106 | eu | 50517 | 50510 | -7 | 125 | áudio (fim do silêncio) |
-| 107 | solicito | 50607 | 50685 | +78 | 110 | áudio (fim do silêncio) |
-| 108 | pra | 51167 | 51165 | -2 | 165 | áudio (fim do silêncio) |
-| 109 | ele | 51247 | 51247 | +0 | 0 | whisper |
-| 110 | Porém, | 51807 | 51807 | +0 | 0 | whisper |
-| 111 | ele | 52287 | 52315 | +28 | 30 | áudio (fim do silêncio) |
-| 112 | só | 52347 | 52347 | +0 | 0 | whisper |
-| 113 | trabalha | 52507 | 52450 | -57 | 100 | áudio (fim do silêncio) |
-| 114 | comigo | 53007 | 53105 | +98 | 85 | áudio (fim do silêncio) |
-| 115 | O | 53317 | 53317 | +0 | 0 | whisper |
-| 116 | segundo | 55827 | 55755 | -72 | 2635 | áudio (fim do silêncio) |
-| 117 | agente | 56127 | 56040 | -87 | 95 | áudio (fim do silêncio) |
-| 118 | já | 56737 | 56737 | +0 | 0 | whisper |
-| 119 | é | 56947 | 56855 | -92 | 325 | áudio (fim do silêncio) |
-| 120 | o | 57147 | 57147 | +0 | 0 | whisper |
-| 121 | Alexandre | 57267 | 57267 | +0 | 0 | whisper |
-| 122 | o | 57867 | 57845 | -22 | 30 | áudio (fim do silêncio) |
-| 123 | Grande | 57987 | 57980 | -7 | 75 | áudio (fim do silêncio) |
-| 124 | E | 58357 | 58357 | +0 | 0 | whisper |
-| 125 | ele | 58927 | 58865 | -62 | 635 | áudio (fim do silêncio) |
-| 126 | é | 59207 | 59080 | -127 | 70 | áudio (fim do silêncio) |
-| 127 | um | 59267 | 59267 | +0 | 0 | whisper |
-| 128 | agente | 59347 | 59347 | +0 | 0 | whisper |
-| 129 | exclusivo | 59777 | 59770 | -7 | 105 | áudio (fim do silêncio) |
-| 130 | pra | 60997 | 60995 | -2 | 160 | áudio (fim do silêncio) |
-| 131 | nossa | 61067 | 61067 | +0 | 0 | whisper |
-| 132 | liderança | 61337 | 61335 | -2 | 100 | áudio (fim do silêncio) |
-| 133 | Hoje, | 61957 | 61957 | +0 | 0 | whisper |
-| 134 | a | 63707 | 63707 | +0 | 0 | whisper |
-| 135 | função | 64347 | 64275 | -72 | 1020 | áudio (fim do silêncio) |
-| 136 | dele | 64647 | 64650 | +3 | 140 | áudio (fim do silêncio) |
-| 137 | é | 64967 | 64975 | +8 | 35 | áudio (fim do silêncio) |
-| 138 | basicamente | 65107 | 65120 | +13 | 75 | áudio (fim do silêncio) |
-| 139 | Não | 65767 | 65660 | -107 | 165 | áudio (fim do silêncio) |
-| 140 | deixar | 65947 | 65880 | -67 | 180 | áudio (fim do silêncio) |
-| 141 | com | 66327 | 66245 | -82 | 65 | áudio (fim do silêncio) |
-| 142 | que | 66547 | 66547 | +0 | 0 | whisper |
-| 143 | nenhuma | 66667 | 66655 | -12 | 340 | áudio (fim do silêncio) |
-| 144 | informação | 67077 | 67085 | +8 | 60 | áudio (fim do silêncio) |
-| 145 | importante | 67667 | 67710 | +43 | 145 | áudio (fim do silêncio) |
-| 146 | da | 68327 | 68220 | -107 | 170 | áudio (fim do silêncio) |
-| 147 | empresa | 68527 | 68505 | -22 | 250 | áudio (fim do silêncio) |
-| 148 | seja | 68887 | 68900 | +13 | 45 | áudio (fim do silêncio) |
-| 149 | perdida | 69207 | 69215 | +8 | 70 | áudio (fim do silêncio) |
-| 150 | Então, | 69817 | 69817 | +0 | 0 | whisper |
-| 151 | a | 70507 | 70410 | -97 | 745 | áudio (fim do silêncio) |
-| 152 | primeira | 70557 | 70555 | -2 | 55 | áudio (fim do silêncio) |
-| 153 | coisa | 70767 | 70767 | +0 | 0 | whisper |
-| 154 | que | 71047 | 71050 | +3 | 50 | áudio (fim do silêncio) |
-| 155 | ele | 71207 | 71170 | -37 | 55 | áudio (fim do silêncio) |
-| 156 | faz | 71307 | 71270 | -37 | 50 | áudio (fim do silêncio) |
-| 157 | é | 71587 | 71630 | +43 | 50 | áudio (fim do silêncio) |
-| 158 | participar | 71797 | 71790 | -7 | 95 | áudio (fim do silêncio) |
-| 159 | de | 72207 | 72190 | -17 | 135 | áudio (fim do silêncio) |
-| 160 | todas | 73047 | 73040 | -7 | 695 | áudio (fim do silêncio) |
-| 161 | as | 73207 | 73170 | -37 | 30 | áudio (fim do silêncio) |
-| 162 | reuniões | 73507 | 73565 | +58 | 170 | áudio (fim do silêncio) |
-| 163 | do | 74357 | 74357 | +0 | 0 | whisper |
-| 164 | Zoom | 74507 | 74507 | +0 | 0 | whisper |
-| 165 | E | 74807 | 74675 | -132 | 1085 | áudio (fim do silêncio) |
-| 166 | fazer | 75327 | 75325 | -2 | 545 | áudio (fim do silêncio) |
-| 167 | a | 75527 | 75480 | -47 | 55 | áudio (fim do silêncio) |
-| 168 | transcrição | 75767 | 75765 | -2 | 115 | áudio (fim do silêncio) |
-| 169 | dessa | 76547 | 76420 | -127 | 220 | áudio (fim do silêncio) |
-| 170 | reunião | 77357 | 77355 | -2 | 115 | áudio (fim do silêncio) |
-| 171 | E | 77867 | 77867 | +0 | 0 | whisper |
-| 172 | elencando | 78287 | 78235 | -52 | 655 | áudio (fim do silêncio) |
-| 173 | dentro | 79087 | 79070 | -17 | 70 | áudio (fim do silêncio) |
-| 174 | do | 79667 | 79705 | +38 | 205 | áudio (fim do silêncio) |
-| 175 | grupo | 79867 | 79800 | -67 | 65 | áudio (fim do silêncio) |
-| 176 | de | 80227 | 80227 | +0 | 0 | whisper |
-| 177 | liderança | 80287 | 80270 | -17 | 190 | áudio (fim do silêncio) |
-| 178 | as | 80787 | 80790 | +3 | 140 | áudio (fim do silêncio) |
-| 179 | responsabilidades | 80957 | 80970 | +13 | 130 | áudio (fim do silêncio) |
-| 180 | decididas | 82267 | 82375 | +108 | 165 | áudio (fim do silêncio) |
-| 181 | naquela | 82887 | 82887 | +0 | 0 | whisper |
-| 182 | reunião | 83207 | 83265 | +58 | 45 | áudio (fim do silêncio) |
-| 183 | Além | 83838 | 83825 | -13 | 315 | áudio (fim do silêncio) |
-| 184 | de | 84038 | 84100 | +62 | 40 | áudio (fim do silêncio) |
-| 185 | elencar, | 84198 | 84145 | -53 | 30 | áudio (fim do silêncio) |
-| 186 | ele | 85018 | 84985 | -33 | 265 | áudio (fim do silêncio) |
-| 187 | acompanha | 85078 | 85060 | -18 | 35 | áudio (fim do silêncio) |
-| 188 | com | 85718 | 85718 | +0 | 0 | whisper |
-| 189 | o | 85898 | 85820 | -78 | 110 | áudio (fim do silêncio) |
-| 190 | próprio | 86068 | 86060 | -8 | 150 | áudio (fim do silêncio) |
-| 191 | líder | 86298 | 86295 | -3 | 120 | áudio (fim do silêncio) |
-| 192 | Caso | 86698 | 86645 | -53 | 70 | áudio (fim do silêncio) |
-| 193 | seja | 87328 | 87320 | -8 | 265 | áudio (fim do silêncio) |
-| 194 | do | 87538 | 87520 | -18 | 75 | áudio (fim do silêncio) |
-| 195 | interesse | 87678 | 87830 | +152 | 265 | áudio (fim do silêncio) |
-| 196 | do | 88178 | 88085 | -93 | 45 | áudio (fim do silêncio) |
-| 197 | líder | 88298 | 88245 | -53 | 150 | áudio (fim do silêncio) |
-| 198 | O | 88598 | 88555 | -43 | 105 | áudio (fim do silêncio) |
-| 199 | desenvolvimento | 89398 | 89395 | -3 | 30 | áudio (fim do silêncio) |
-| 200 | dessa | 90488 | 90480 | -8 | 165 | áudio (fim do silêncio) |
-| 201 | demanda | 90658 | 90645 | -13 | 105 | áudio (fim do silêncio) |
-| 202 | Então, | 90658 | 90658 | +0 | 0 | whisper |
-| 203 | basicamente, | 91578 | 91505 | -73 | 40 | áudio (fim do silêncio) |
-| 204 | a | 92208 | 92200 | -8 | 105 | áudio (fim do silêncio) |
-| 205 | função | 92368 | 92365 | -3 | 110 | áudio (fim do silêncio) |
-| 206 | dele | 92558 | 92500 | -58 | 130 | áudio (fim do silêncio) |
-| 207 | hoje | 92858 | 92735 | -123 | 35 | áudio (fim do silêncio) |
-| 208 | é | 93218 | 93218 | +0 | 0 | whisper |
-| 209 | deixar | 93638 | 93690 | +52 | 65 | áudio (fim do silêncio) |
-| 210 | compilar | 94138 | 94138 | +0 | 0 | whisper |
-| 211 | os | 94858 | 94858 | +0 | 0 | whisper |
-| 212 | dados | 95158 | 95150 | -8 | 115 | áudio (fim do silêncio) |
-| 213 | e | 95598 | 95598 | +0 | 0 | whisper |
-| 214 | deixar | 95658 | 95655 | -3 | 320 | áudio (fim do silêncio) |
-| 215 | com | 95958 | 95870 | -88 | 35 | áudio (fim do silêncio) |
-| 216 | que | 96158 | 96085 | -73 | 125 | áudio (fim do silêncio) |
-| 217 | nenhuma | 96278 | 96278 | +0 | 0 | whisper |
-| 218 | decisão | 96658 | 96658 | +0 | 0 | whisper |
-| 219 | tomada | 97238 | 97135 | -103 | 230 | áudio (fim do silêncio) |
-| 220 | no | 97758 | 97720 | -38 | 140 | áudio (fim do silêncio) |
-| 221 | âmbito | 98358 | 98280 | -78 | 535 | áudio (fim do silêncio) |
-| 222 | gerencial | 98738 | 98738 | +0 | 0 | whisper |
-| 223 | de | 99678 | 99560 | -118 | 180 | áudio (fim do silêncio) |
-| 224 | liderança | 99838 | 99825 | -13 | 100 | áudio (fim do silêncio) |
-| 225 | seja | 100598 | 100585 | -13 | 370 | áudio (fim do silêncio) |
-| 226 | perdida | 100728 | 100860 | +132 | 100 | áudio (fim do silêncio) |
-| 227 | na | 101208 | 101170 | -38 | 50 | áudio (fim do silêncio) |
-| 228 | empresa | 101348 | 101495 | +147 | 120 | áudio (fim do silêncio) |
-| 229 | E | 101753 | 101720 | -33 | 165 | áudio (fim do silêncio) |
-| 230 | uma | 101773 | 101773 | +0 | 0 | whisper |
-| 231 | coisa | 101893 | 101980 | +87 | 85 | áudio (fim do silêncio) |
-| 232 | muito | 102153 | 102105 | -48 | 35 | áudio (fim do silêncio) |
-| 233 | importante | 102553 | 102540 | -13 | 90 | áudio (fim do silêncio) |
-| 234 | pra | 103293 | 103275 | -18 | 230 | áudio (fim do silêncio) |
-| 235 | esses | 103373 | 103373 | +0 | 0 | whisper |
-| 236 | dois | 103743 | 103735 | -8 | 295 | áudio (fim do silêncio) |
-| 237 | é | 104383 | 104370 | -13 | 505 | áudio (fim do silêncio) |
-| 238 | que | 104433 | 104433 | +0 | 0 | whisper |
-| 239 | eles | 104613 | 104575 | -38 | 170 | áudio (fim do silêncio) |
-| 240 | não | 104903 | 104890 | -13 | 95 | áudio (fim do silêncio) |
-| 241 | fazem | 105013 | 105170 | +157 | 180 | áudio (fim do silêncio) |
-| 242 | nada | 105473 | 105435 | -38 | 85 | áudio (fim do silêncio) |
-| 243 | que | 106093 | 106055 | -38 | 130 | áudio (fim do silêncio) |
-| 244 | não | 106513 | 106475 | -38 | 350 | áudio (fim do silêncio) |
-| 245 | é | 106653 | 106610 | -43 | 45 | áudio (fim do silêncio) |
-| 246 | solicitado | 106773 | 106885 | +112 | 145 | áudio (fim do silêncio) |
-| 247 | a | 107453 | 107420 | -33 | 70 | áudio (fim do silêncio) |
-| 248 | eles | 107573 | 107573 | +0 | 0 | whisper |
-| 249 | Inclusive, | 108513 | 108495 | -18 | 895 | áudio (fim do silêncio) |
-| 250 | eles | 109033 | 108955 | -78 | 70 | áudio (fim do silêncio) |
-| 251 | têm | 109203 | 109190 | -13 | 130 | áudio (fim do silêncio) |
-| 252 | regras | 109273 | 109240 | -33 | 30 | áudio (fim do silêncio) |
-| 253 | muito | 109713 | 109785 | +72 | 105 | áudio (fim do silêncio) |
-| 254 | claras | 110053 | 110030 | -23 | 240 | áudio (fim do silêncio) |
-| 255 | do | 110643 | 110680 | +37 | 455 | áudio (fim do silêncio) |
-| 256 | que | 110853 | 110860 | +7 | 160 | áudio (fim do silêncio) |
-| 257 | não | 110893 | 111030 | +137 | 40 | áudio (fim do silêncio) |
-| 258 | fazer | 111173 | 111315 | +142 | 120 | áudio (fim do silêncio) |
-| 259 | Não | 111824 | 111860 | +36 | 445 | áudio (fim do silêncio) |
-| 260 | mexer | 111934 | 111934 | +0 | 0 | whisper |
-| 261 | em | 112314 | 112215 | -99 | 30 | áudio (fim do silêncio) |
-| 262 | dinheiro | 112534 | 112534 | +0 | 0 | whisper |
-| 263 | Não | 112914 | 112914 | +0 | 0 | whisper |
-| 264 | editar | 113414 | 113315 | -99 | 455 | áudio (fim do silêncio) |
-| 265 | informações | 113894 | 113750 | -144 | 240 | áudio (fim do silêncio) |
-| 266 | Não | 114674 | 114674 | +0 | 0 | whisper |
-| 267 | mandar | 115674 | 115550 | -124 | 1390 | áudio (fim do silêncio) |
-| 268 | mensagens | 116094 | 116215 | +121 | 150 | áudio (fim do silêncio) |
-| 269 | sem | 117385 | 117365 | -20 | 635 | áudio (fim do silêncio) |
-| 270 | se | 117785 | 117675 | -110 | 185 | áudio (fim do silêncio) |
-| 271 | identificar | 118005 | 118000 | -5 | 60 | áudio (fim do silêncio) |
-| 272 | Então, | 118565 | 118465 | -100 | 435 | áudio (fim do silêncio) |
-| 273 | um | 120007 | 120000 | -7 | 270 | áudio (fim do silêncio) |
-| 274 | dos | 120117 | 120145 | +28 | 35 | áudio (fim do silêncio) |
-| 275 | principais | 120387 | 120355 | -32 | 190 | áudio (fim do silêncio) |
-| 276 | pontos | 120817 | 120960 | +143 | 170 | áudio (fim do silêncio) |
-| 277 | que | 121357 | 121357 | +0 | 0 | whisper |
-| 278 | nós | 121397 | 121400 | +3 | 295 | áudio (fim do silêncio) |
-| 279 | tomamos | 121627 | 121600 | -27 | 125 | áudio (fim do silêncio) |
-| 280 | atenção | 121937 | 121925 | -12 | 125 | áudio (fim do silêncio) |
-| 281 | foi | 122367 | 122340 | -27 | 240 | áudio (fim do silêncio) |
-| 282 | em | 122837 | 122837 | +0 | 0 | whisper |
-| 283 | no | 123377 | 123480 | +103 | 215 | áudio (fim do silêncio) |
-| 284 | que | 123807 | 123775 | -32 | 225 | áudio (fim do silêncio) |
-| 285 | não | 123857 | 123857 | +0 | 0 | whisper |
-| 286 | fazer | 124217 | 124217 | +0 | 0 | whisper |
-| 287 | No | 125075 | 125075 | +0 | 0 | whisper |
-| 288 | próximo | 126455 | 126495 | +40 | 85 | áudio (fim do silêncio) |
-| 289 | vídeo | 126795 | 126725 | -70 | 70 | áudio (fim do silêncio) |
-| 290 | eu | 127075 | 127075 | +0 | 70 | áudio (fim do silêncio) |
-| 291 | vou | 127235 | 127200 | -35 | 55 | áudio (fim do silêncio) |
-| 292 | mostrar | 127315 | 127335 | +20 | 40 | áudio (fim do silêncio) |
-| 293 | pra | 127675 | 127750 | +75 | 70 | áudio (fim do silêncio) |
-| 294 | vocês | 127855 | 127895 | +40 | 55 | áudio (fim do silêncio) |
-| 295 | como | 128295 | 128145 | -150 | 160 | áudio (fim do silêncio) |
-| 296 | que | 128815 | 128815 | +0 | 0 | whisper |
-| 297 | o | 129095 | 129055 | -40 | 345 | áudio (fim do silêncio) |
-| 298 | meu | 129295 | 129445 | +150 | 140 | áudio (fim do silêncio) |
-| 299 | agente | 129595 | 129595 | +0 | 0 | whisper |
-| 300 | da | 130165 | 130130 | -35 | 145 | áudio (fim do silêncio) |
-| 301 | liderança, | 130215 | 130235 | +20 | 50 | áudio (fim do silêncio) |
-| 302 | o | 130815 | 130770 | -45 | 45 | áudio (fim do silêncio) |
-| 303 | Alexandre | 130855 | 130855 | +0 | 0 | whisper |
-| 304 | Vai | 131774 | 131745 | -29 | 330 | áudio (fim do silêncio) |
-| 305 | fazer | 131864 | 131940 | +76 | 90 | áudio (fim do silêncio) |
-| 306 | com | 132284 | 132170 | -114 | 135 | áudio (fim do silêncio) |
-| 307 | que | 132584 | 132455 | -129 | 180 | áudio (fim do silêncio) |
-| 308 | ele | 132764 | 132725 | -39 | 195 | áudio (fim do silêncio) |
-| 309 | se | 133204 | 133140 | -64 | 35 | áudio (fim do silêncio) |
-| 310 | transforme | 133454 | 133565 | +111 | 400 | áudio (fim do silêncio) |
-| 311 | na | 134364 | 134355 | -9 | 210 | áudio (fim do silêncio) |
-| 312 | memória | 134544 | 134605 | +61 | 105 | áudio (fim do silêncio) |
-| 313 | da | 135264 | 135135 | -129 | 30 | áudio (fim do silêncio) |
-| 314 | nossa | 135704 | 135745 | +41 | 85 | áudio (fim do silêncio) |
-| 315 | empresa | 135964 | 135964 | +0 | 0 | whisper |
+| 0 | Na | 0 | 0 | +0 | 0 | whisper |
+| 1 | Triama | 449 | 500 | +51 | 40 | áudio (fim do silêncio) |
+| 2 | agora, | 769 | 885 | +116 | 75 | áudio (fim do silêncio) |
+| 3 | são | 1389 | 1400 | +11 | 270 | áudio (fim do silêncio) |
+| 4 | dois | 1489 | 1489 | +0 | 0 | whisper |
+| 5 | funcionários | 1829 | 1975 | +146 | 140 | áudio (fim do silêncio) |
+| 6 | de | 2549 | 2500 | -49 | 30 | áudio (fim do silêncio) |
+| 7 | inteligência | 2709 | 2855 | +146 | 275 | áudio (fim do silêncio) |
+| 8 | artificial | 3379 | 3385 | +6 | 135 | áudio (fim do silêncio) |
+| 9 | E | 3769 | 3770 | +1 | 305 | áudio (fim do silêncio) |
+| 10 | cada | 4285 | 4290 | +5 | 135 | áudio (fim do silêncio) |
+| 11 | um | 4515 | 4510 | -5 | 50 | áudio (fim do silêncio) |
+| 12 | tem | 4735 | 4735 | +0 | 0 | whisper |
+| 13 | a | 4955 | 4865 | -90 | 95 | áudio (fim do silêncio) |
+| 14 | sua | 5035 | 5090 | +55 | 70 | áudio (fim do silêncio) |
+| 15 | função | 5195 | 5140 | -55 | 30 | áudio (fim do silêncio) |
+| 16 | Quando | 5750 | 5740 | -10 | 165 | áudio (fim do silêncio) |
+| 17 | a | 5860 | 5890 | +30 | 50 | áudio (fim do silêncio) |
+| 18 | empresa | 5980 | 6135 | +155 | 120 | áudio (fim do silêncio) |
+| 19 | cresce, | 6330 | 6345 | +15 | 75 | áudio (fim do silêncio) |
+| 20 | ninguém | 6960 | 7005 | +45 | 325 | áudio (fim do silêncio) |
+| 21 | faz | 7220 | 7195 | -25 | 115 | áudio (fim do silêncio) |
+| 22 | nada | 7700 | 7700 | +0 | 0 | whisper |
+| 23 | sozinho | 8020 | 8000 | -20 | 325 | áudio (fim do silêncio) |
+| 24 | Um | 8650 | 8650 | +0 | 0 | whisper |
+| 25 | cuida | 9460 | 9365 | -95 | 1345 | áudio (fim do silêncio) |
+| 26 | da | 9820 | 9770 | -50 | 70 | áudio (fim do silêncio) |
+| 27 | agenda | 10020 | 10020 | +0 | 0 | whisper |
+| 28 | do | 10340 | 10345 | +5 | 40 | áudio (fim do silêncio) |
+| 29 | dono, | 10540 | 10585 | +45 | 180 | áudio (fim do silêncio) |
+| 30 | o | 11338 | 11395 | +57 | 480 | áudio (fim do silêncio) |
+| 31 | outro | 11468 | 11468 | +0 | 0 | whisper |
+| 32 | cuida | 11688 | 11688 | +0 | 0 | whisper |
+| 33 | do | 12048 | 11995 | -53 | 50 | áudio (fim do silêncio) |
+| 34 | processo | 12288 | 12280 | -8 | 190 | áudio (fim do silêncio) |
+| 35 | de | 12648 | 12540 | -108 | 140 | áudio (fim do silêncio) |
+| 36 | pagamento | 12918 | 12915 | -3 | 290 | áudio (fim do silêncio) |
+| 37 | O | 13708 | 13708 | +0 | 0 | whisper |
+| 38 | outro | 14117 | 14005 | -112 | 525 | áudio (fim do silêncio) |
+| 39 | cuidam | 14277 | 14225 | -52 | 45 | áudio (fim do silêncio) |
+| 40 | da | 14697 | 14585 | -112 | 60 | áudio (fim do silêncio) |
+| 41 | venda | 14857 | 14857 | +0 | 0 | whisper |
+| 42 | Com | 15357 | 15330 | -27 | 95 | áudio (fim do silêncio) |
+| 43 | a | 15640 | 15580 | -60 | 235 | áudio (fim do silêncio) |
+| 44 | inteligência | 15700 | 15855 | +155 | 175 | áudio (fim do silêncio) |
+| 45 | artificial, | 16600 | 16585 | -15 | 120 | áudio (fim do silêncio) |
+| 46 | a | 17320 | 17320 | +0 | 0 | whisper |
+| 47 | gente | 17400 | 17400 | +0 | 0 | whisper |
+| 48 | faz | 17530 | 17665 | +135 | 320 | áudio (fim do silêncio) |
+| 49 | da | 17860 | 17935 | +75 | 70 | áudio (fim do silêncio) |
+| 50 | mesma | 18020 | 18020 | +0 | 0 | whisper |
+| 51 | forma | 18540 | 18510 | -30 | 85 | áudio (fim do silêncio) |
+| 52 | O | 19085 | 19050 | -35 | 165 | áudio (fim do silêncio) |
+| 53 | Jarvis, | 19155 | 19155 | +0 | 0 | whisper |
+| 54 | que | 19775 | 19775 | +0 | 0 | whisper |
+| 55 | foi | 19855 | 19915 | +60 | 370 | áudio (fim do silêncio) |
+| 56 | meu | 19995 | 19995 | +0 | 0 | whisper |
+| 57 | primeiro | 20155 | 20190 | +35 | 80 | áudio (fim do silêncio) |
+| 58 | agente | 20535 | 20535 | +0 | 0 | whisper |
+| 59 | de | 21305 | 21305 | +0 | 0 | whisper |
+| 60 | inteligência | 21435 | 21540 | +105 | 375 | áudio (fim do silêncio) |
+| 61 | artificial | 22045 | 22025 | -20 | 385 | áudio (fim do silêncio) |
+| 62 | Ele | 22348 | 22305 | -43 | 230 | áudio (fim do silêncio) |
+| 63 | é | 22874 | 22874 | +0 | 0 | whisper |
+| 64 | basicamente | 23374 | 23395 | +21 | 55 | áudio (fim do silêncio) |
+| 65 | com | 23904 | 23750 | -154 | 40 | áudio (fim do silêncio) |
+| 66 | meu | 24014 | 23980 | -34 | 160 | áudio (fim do silêncio) |
+| 67 | braço | 24134 | 24140 | +6 | 30 | áudio (fim do silêncio) |
+| 68 | direito | 24404 | 24460 | +56 | 160 | áudio (fim do silêncio) |
+| 69 | Hoje | 24674 | 24674 | +0 | 0 | whisper |
+| 70 | ele | 25347 | 25310 | -37 | 60 | áudio (fim do silêncio) |
+| 71 | cuida | 25467 | 25535 | +68 | 110 | áudio (fim do silêncio) |
+| 72 | dos | 25707 | 25630 | -77 | 40 | áudio (fim do silêncio) |
+| 73 | meus | 25817 | 25817 | +0 | 0 | whisper |
+| 74 | meios | 26007 | 26090 | +83 | 400 | áudio (fim do silêncio) |
+| 75 | Ele | 26487 | 26335 | -152 | 45 | áudio (fim do silêncio) |
+| 76 | cuida | 27347 | 27445 | +98 | 100 | áudio (fim do silêncio) |
+| 77 | dos | 27707 | 27595 | -112 | 50 | áudio (fim do silêncio) |
+| 78 | meus | 28127 | 28180 | +53 | 130 | áudio (fim do silêncio) |
+| 79 | grupos | 28347 | 28485 | +138 | 200 | áudio (fim do silêncio) |
+| 80 | mais | 28667 | 28760 | +93 | 235 | áudio (fim do silêncio) |
+| 81 | importantes | 28907 | 28907 | +0 | 0 | whisper |
+| 82 | no | 29507 | 29507 | +0 | 0 | whisper |
+| 83 | WhatsApp | 29797 | 29797 | +0 | 0 | whisper |
+| 84 | Ele | 30107 | 29995 | -112 | 810 | áudio (fim do silêncio) |
+| 85 | vai | 31067 | 31130 | +63 | 85 | áudio (fim do silêncio) |
+| 86 | editar | 31267 | 31390 | +123 | 80 | áudio (fim do silêncio) |
+| 87 | esse | 31647 | 31545 | -102 | 130 | áudio (fim do silêncio) |
+| 88 | vídeo | 31887 | 31887 | +0 | 0 | whisper |
+| 89 | que | 32167 | 32167 | +0 | 0 | whisper |
+| 90 | vocês | 32317 | 32325 | +8 | 590 | áudio (fim do silêncio) |
+| 91 | estão | 32587 | 32475 | -112 | 95 | áudio (fim do silêncio) |
+| 92 | assistindo | 32807 | 32770 | -37 | 190 | áudio (fim do silêncio) |
+| 93 | Então, | 33427 | 33285 | -142 | 35 | áudio (fim do silêncio) |
+| 94 | toda | 34137 | 34137 | +0 | 0 | whisper |
+| 95 | demanda | 34497 | 34497 | +0 | 0 | whisper |
+| 96 | que | 35117 | 34975 | -142 | 45 | áudio (fim do silêncio) |
+| 97 | eu | 35697 | 35615 | -82 | 580 | áudio (fim do silêncio) |
+| 98 | necessito | 35957 | 35957 | +0 | 0 | whisper |
+| 99 | hoje | 36877 | 36830 | -47 | 145 | áudio (fim do silêncio) |
+| 100 | Através | 37257 | 37257 | +0 | 0 | whisper |
+| 101 | da | 38090 | 38145 | +55 | 70 | áudio (fim do silêncio) |
+| 102 | nossa | 38250 | 38250 | +0 | 0 | whisper |
+| 103 | estrutura | 38780 | 38725 | -55 | 75 | áudio (fim do silêncio) |
+| 104 | de | 39270 | 39270 | +0 | 0 | whisper |
+| 105 | inteligência, | 39430 | 39515 | +85 | 250 | áudio (fim do silêncio) |
+| 106 | eu | 40340 | 40290 | -50 | 125 | áudio (fim do silêncio) |
+| 107 | solicito | 40430 | 40465 | +35 | 110 | áudio (fim do silêncio) |
+| 108 | pra | 40990 | 40945 | -45 | 170 | áudio (fim do silêncio) |
+| 109 | ele | 41070 | 41070 | +0 | 0 | whisper |
+| 110 | Porém, | 41422 | 41570 | +148 | 445 | áudio (fim do silêncio) |
+| 111 | ele | 41902 | 41880 | -22 | 30 | áudio (fim do silêncio) |
+| 112 | só | 41962 | 42010 | +48 | 100 | áudio (fim do silêncio) |
+| 113 | trabalha | 42122 | 42160 | +38 | 85 | áudio (fim do silêncio) |
+| 114 | comigo | 42622 | 42670 | +48 | 85 | áudio (fim do silêncio) |
+| 115 | O | 43036 | 42980 | -56 | 295 | áudio (fim do silêncio) |
+| 116 | segundo | 43106 | 43150 | +44 | 100 | áudio (fim do silêncio) |
+| 117 | agente | 43406 | 43265 | -141 | 100 | áudio (fim do silêncio) |
+| 118 | já | 44016 | 44080 | +64 | 325 | áudio (fim do silêncio) |
+| 119 | é | 44226 | 44226 | +0 | 0 | whisper |
+| 120 | o | 44426 | 44426 | +0 | 0 | whisper |
+| 121 | Alexandre | 44546 | 44546 | +0 | 0 | whisper |
+| 122 | o | 45146 | 45205 | +59 | 80 | áudio (fim do silêncio) |
+| 123 | Grande | 45266 | 45360 | +94 | 35 | áudio (fim do silêncio) |
+| 124 | E | 45636 | 45636 | +0 | 0 | whisper |
+| 125 | ele | 45914 | 46005 | +91 | 70 | áudio (fim do silêncio) |
+| 126 | é | 46194 | 46194 | +0 | 0 | whisper |
+| 127 | um | 46254 | 46254 | +0 | 0 | whisper |
+| 128 | agente | 46334 | 46490 | +156 | 90 | áudio (fim do silêncio) |
+| 129 | exclusivo | 46764 | 46780 | +16 | 60 | áudio (fim do silêncio) |
+| 130 | pra | 47734 | 47670 | -64 | 165 | áudio (fim do silêncio) |
+| 131 | nossa | 47804 | 47804 | +0 | 0 | whisper |
+| 132 | liderança | 48074 | 48090 | +16 | 35 | áudio (fim do silêncio) |
+| 133 | Hoje, | 48694 | 48694 | +0 | 0 | whisper |
+| 134 | a | 50194 | 50194 | +0 | 0 | whisper |
+| 135 | função | 50834 | 50870 | +36 | 125 | áudio (fim do silêncio) |
+| 136 | dele | 51134 | 51065 | -69 | 140 | áudio (fim do silêncio) |
+| 137 | é | 51454 | 51390 | -64 | 35 | áudio (fim do silêncio) |
+| 138 | basicamente | 51594 | 51540 | -54 | 80 | áudio (fim do silêncio) |
+| 139 | Não | 52254 | 52295 | +41 | 185 | áudio (fim do silêncio) |
+| 140 | deixar | 52434 | 52445 | +11 | 50 | áudio (fim do silêncio) |
+| 141 | com | 52814 | 52660 | -154 | 65 | áudio (fim do silêncio) |
+| 142 | que | 53034 | 53034 | +0 | 0 | whisper |
+| 143 | nenhuma | 53154 | 53155 | +1 | 425 | áudio (fim do silêncio) |
+| 144 | informação | 53564 | 53500 | -64 | 60 | áudio (fim do silêncio) |
+| 145 | importante | 54154 | 54125 | -29 | 145 | áudio (fim do silêncio) |
+| 146 | da | 54814 | 54814 | +0 | 0 | whisper |
+| 147 | empresa | 55014 | 54950 | -64 | 305 | áudio (fim do silêncio) |
+| 148 | seja | 55374 | 55320 | -54 | 50 | áudio (fim do silêncio) |
+| 149 | perdida | 55694 | 55630 | -64 | 70 | áudio (fim do silêncio) |
+| 150 | Então, | 56304 | 56304 | +0 | 0 | whisper |
+| 151 | a | 56702 | 56675 | -27 | 60 | áudio (fim do silêncio) |
+| 152 | primeira | 56752 | 56752 | +0 | 0 | whisper |
+| 153 | coisa | 56962 | 57045 | +83 | 80 | áudio (fim do silêncio) |
+| 154 | que | 57242 | 57290 | +48 | 55 | áudio (fim do silêncio) |
+| 155 | ele | 57402 | 57390 | -12 | 55 | áudio (fim do silêncio) |
+| 156 | faz | 57502 | 57570 | +68 | 160 | áudio (fim do silêncio) |
+| 157 | é | 57782 | 57750 | -32 | 55 | áudio (fim do silêncio) |
+| 158 | participar | 57992 | 57910 | -82 | 95 | áudio (fim do silêncio) |
+| 159 | de | 58402 | 58310 | -92 | 135 | áudio (fim do silêncio) |
+| 160 | todas | 59033 | 59075 | +42 | 40 | áudio (fim do silêncio) |
+| 161 | as | 59193 | 59215 | +22 | 35 | áudio (fim do silêncio) |
+| 162 | reuniões | 59493 | 59475 | -18 | 175 | áudio (fim do silêncio) |
+| 163 | do | 60343 | 60343 | +0 | 0 | whisper |
+| 164 | Zoom | 60493 | 60585 | +92 | 1095 | áudio (fim do silêncio) |
+| 165 | E | 60793 | 60793 | +0 | 0 | whisper |
+| 166 | fazer | 61146 | 61215 | +69 | 65 | áudio (fim do silêncio) |
+| 167 | a | 61346 | 61346 | +0 | 0 | whisper |
+| 168 | transcrição | 61586 | 61500 | -86 | 120 | áudio (fim do silêncio) |
+| 169 | dessa | 62366 | 62366 | +0 | 0 | whisper |
+| 170 | reunião | 62926 | 62960 | +34 | 75 | áudio (fim do silêncio) |
+| 171 | E | 63436 | 63436 | +0 | 0 | whisper |
+| 172 | elencando | 63856 | 63930 | +74 | 110 | áudio (fim do silêncio) |
+| 173 | dentro | 64656 | 64550 | -106 | 90 | áudio (fim do silêncio) |
+| 174 | do | 65236 | 65285 | +49 | 70 | áudio (fim do silêncio) |
+| 175 | grupo | 65436 | 65440 | +4 | 140 | áudio (fim do silêncio) |
+| 176 | de | 65796 | 65750 | -46 | 195 | áudio (fim do silêncio) |
+| 177 | liderança | 65856 | 65830 | -26 | 50 | áudio (fim do silêncio) |
+| 178 | as | 66356 | 66265 | -91 | 140 | áudio (fim do silêncio) |
+| 179 | responsabilidades | 66526 | 66450 | -76 | 130 | áudio (fim do silêncio) |
+| 180 | decididas | 67836 | 67855 | +19 | 165 | áudio (fim do silêncio) |
+| 181 | naquela | 68456 | 68565 | +109 | 260 | áudio (fim do silêncio) |
+| 182 | reunião | 68776 | 68745 | -31 | 45 | áudio (fim do silêncio) |
+| 183 | Além | 69365 | 69265 | -100 | 275 | áudio (fim do silêncio) |
+| 184 | de | 69565 | 69585 | +20 | 35 | áudio (fim do silêncio) |
+| 185 | elencar, | 69725 | 69725 | +0 | 0 | whisper |
+| 186 | ele | 70545 | 70500 | -45 | 40 | áudio (fim do silêncio) |
+| 187 | acompanha | 70605 | 70695 | +90 | 125 | áudio (fim do silêncio) |
+| 188 | com | 71245 | 71260 | +15 | 115 | áudio (fim do silêncio) |
+| 189 | o | 71425 | 71495 | +70 | 145 | áudio (fim do silêncio) |
+| 190 | próprio | 71595 | 71595 | +0 | 0 | whisper |
+| 191 | líder | 71825 | 71730 | -95 | 120 | áudio (fim do silêncio) |
+| 192 | Caso | 72225 | 72085 | -140 | 75 | áudio (fim do silêncio) |
+| 193 | seja | 72855 | 72760 | -95 | 270 | áudio (fim do silêncio) |
+| 194 | do | 73065 | 73065 | +0 | 0 | whisper |
+| 195 | interesse | 73205 | 73270 | +65 | 265 | áudio (fim do silêncio) |
+| 196 | do | 73705 | 73685 | -20 | 155 | áudio (fim do silêncio) |
+| 197 | líder | 73825 | 73820 | -5 | 75 | áudio (fim do silêncio) |
+| 198 | O | 74125 | 73990 | -135 | 105 | áudio (fim do silêncio) |
+| 199 | desenvolvimento | 74592 | 74495 | -97 | 30 | áudio (fim do silêncio) |
+| 200 | dessa | 75682 | 75745 | +63 | 110 | áudio (fim do silêncio) |
+| 201 | demanda | 75852 | 75880 | +28 | 85 | áudio (fim do silêncio) |
+| 202 | Então, | 75852 | 75920 | +68 | 0 | ajuste de ordem |
+| 203 | basicamente, | 76563 | 76645 | +82 | 120 | áudio (fim do silêncio) |
+| 204 | a | 77193 | 77085 | -108 | 105 | áudio (fim do silêncio) |
+| 205 | função | 77353 | 77435 | +82 | 295 | áudio (fim do silêncio) |
+| 206 | dele | 77543 | 77620 | +77 | 35 | áudio (fim do silêncio) |
+| 207 | hoje | 77843 | 77843 | +0 | 0 | whisper |
+| 208 | é | 78203 | 78290 | +87 | 260 | áudio (fim do silêncio) |
+| 209 | deixar | 78456 | 78405 | -51 | 70 | áudio (fim do silêncio) |
+| 210 | compilar | 78956 | 78956 | +0 | 0 | whisper |
+| 211 | os | 79676 | 79676 | +0 | 0 | whisper |
+| 212 | dados | 79976 | 79860 | -116 | 115 | áudio (fim do silêncio) |
+| 213 | e | 80416 | 80370 | -46 | 325 | áudio (fim do silêncio) |
+| 214 | deixar | 80476 | 80490 | +14 | 35 | áudio (fim do silêncio) |
+| 215 | com | 80776 | 80800 | +24 | 125 | áudio (fim do silêncio) |
+| 216 | que | 80976 | 80976 | +0 | 0 | whisper |
+| 217 | nenhuma | 81096 | 81096 | +0 | 0 | whisper |
+| 218 | decisão | 81476 | 81545 | +69 | 740 | áudio (fim do silêncio) |
+| 219 | tomada | 82056 | 82080 | +24 | 180 | áudio (fim do silêncio) |
+| 220 | no | 82576 | 82445 | -131 | 330 | áudio (fim do silêncio) |
+| 221 | âmbito | 82926 | 82926 | +0 | 0 | whisper |
+| 222 | gerencial | 83306 | 83306 | +0 | 0 | whisper |
+| 223 | de | 84246 | 84285 | +39 | 100 | áudio (fim do silêncio) |
+| 224 | liderança | 84406 | 84455 | +49 | 65 | áudio (fim do silêncio) |
+| 225 | seja | 85041 | 84920 | -121 | 250 | áudio (fim do silêncio) |
+| 226 | perdida | 85171 | 85190 | +19 | 95 | áudio (fim do silêncio) |
+| 227 | na | 85651 | 85500 | -151 | 200 | áudio (fim do silêncio) |
+| 228 | empresa | 85791 | 85825 | +34 | 120 | áudio (fim do silêncio) |
+| 229 | E | 86195 | 86055 | -140 | 170 | áudio (fim do silêncio) |
+| 230 | uma | 86215 | 86215 | +0 | 0 | whisper |
+| 231 | coisa | 86335 | 86315 | -20 | 90 | áudio (fim do silêncio) |
+| 232 | muito | 86595 | 86635 | +40 | 110 | áudio (fim do silêncio) |
+| 233 | importante | 86995 | 87035 | +40 | 100 | áudio (fim do silêncio) |
+| 234 | pra | 87735 | 87615 | -120 | 235 | áudio (fim do silêncio) |
+| 235 | esses | 87815 | 87815 | +0 | 0 | whisper |
+| 236 | dois | 88185 | 88070 | -115 | 300 | áudio (fim do silêncio) |
+| 237 | é | 88533 | 88405 | -128 | 205 | áudio (fim do silêncio) |
+| 238 | que | 88583 | 88615 | +32 | 175 | áudio (fim do silêncio) |
+| 239 | eles | 88763 | 88785 | +22 | 70 | áudio (fim do silêncio) |
+| 240 | não | 89053 | 88925 | -128 | 95 | áudio (fim do silêncio) |
+| 241 | fazem | 89163 | 89205 | +42 | 180 | áudio (fim do silêncio) |
+| 242 | nada | 89623 | 89470 | -153 | 85 | áudio (fim do silêncio) |
+| 243 | que | 90243 | 90090 | -153 | 135 | áudio (fim do silêncio) |
+| 244 | não | 90663 | 90645 | -18 | 45 | áudio (fim do silêncio) |
+| 245 | é | 90803 | 90803 | +0 | 0 | whisper |
+| 246 | solicitado | 90923 | 90920 | -3 | 145 | áudio (fim do silêncio) |
+| 247 | a | 91603 | 91460 | -143 | 75 | áudio (fim do silêncio) |
+| 248 | eles | 91723 | 91723 | +0 | 0 | whisper |
+| 249 | Inclusive, | 92163 | 92155 | -8 | 60 | áudio (fim do silêncio) |
+| 250 | eles | 92683 | 92720 | +37 | 130 | áudio (fim do silêncio) |
+| 251 | têm | 92853 | 92770 | -83 | 30 | áudio (fim do silêncio) |
+| 252 | regras | 92923 | 92930 | +7 | 125 | áudio (fim do silêncio) |
+| 253 | muito | 93363 | 93315 | -48 | 105 | áudio (fim do silêncio) |
+| 254 | claras | 93703 | 93560 | -143 | 240 | áudio (fim do silêncio) |
+| 255 | do | 94168 | 94080 | -88 | 325 | áudio (fim do silêncio) |
+| 256 | que | 94378 | 94378 | +0 | 0 | whisper |
+| 257 | não | 94418 | 94435 | +17 | 45 | áudio (fim do silêncio) |
+| 258 | fazer | 94698 | 94715 | +17 | 125 | áudio (fim do silêncio) |
+| 259 | Não | 95140 | 95055 | -85 | 240 | áudio (fim do silêncio) |
+| 260 | mexer | 95250 | 95405 | +155 | 35 | áudio (fim do silêncio) |
+| 261 | em | 95630 | 95630 | +0 | 0 | whisper |
+| 262 | dinheiro | 95850 | 95915 | +65 | 460 | áudio (fim do silêncio) |
+| 263 | Não | 96230 | 96230 | +0 | 0 | whisper |
+| 264 | editar | 96730 | 96730 | +0 | 0 | whisper |
+| 265 | informações | 97210 | 97290 | +80 | 235 | áudio (fim do silêncio) |
+| 266 | Não | 97990 | 97990 | +0 | 0 | whisper |
+| 267 | mandar | 98532 | 98685 | +153 | 85 | áudio (fim do silêncio) |
+| 268 | mensagens | 98952 | 98940 | -12 | 150 | áudio (fim do silêncio) |
+| 269 | sem | 100118 | 99975 | -143 | 520 | áudio (fim do silêncio) |
+| 270 | se | 100518 | 100515 | -3 | 110 | áudio (fim do silêncio) |
+| 271 | identificar | 100738 | 100738 | +0 | 0 | whisper |
+| 272 | Então, | 101298 | 101298 | +0 | 0 | whisper |
+| 273 | um | 102156 | 102160 | +4 | 35 | áudio (fim do silêncio) |
+| 274 | dos | 102266 | 102370 | +104 | 190 | áudio (fim do silêncio) |
+| 275 | principais | 102536 | 102470 | -66 | 70 | áudio (fim do silêncio) |
+| 276 | pontos | 102966 | 102970 | +4 | 165 | áudio (fim do silêncio) |
+| 277 | que | 103506 | 103415 | -91 | 300 | áudio (fim do silêncio) |
+| 278 | nós | 103546 | 103615 | +69 | 130 | áudio (fim do silêncio) |
+| 279 | tomamos | 103776 | 103775 | -1 | 115 | áudio (fim do silêncio) |
+| 280 | atenção | 104086 | 104090 | +4 | 80 | áudio (fim do silêncio) |
+| 281 | foi | 104516 | 104465 | -51 | 100 | áudio (fim do silêncio) |
+| 282 | em | 104986 | 105080 | +94 | 295 | áudio (fim do silêncio) |
+| 283 | no | 105400 | 105365 | -35 | 220 | áudio (fim do silêncio) |
+| 284 | que | 105830 | 105830 | +0 | 0 | whisper |
+| 285 | não | 105880 | 105880 | +0 | 0 | whisper |
+| 286 | fazer | 106240 | 106295 | +55 | 165 | áudio (fim do silêncio) |
+| 287 | No | 106730 | 106710 | -20 | 85 | áudio (fim do silêncio) |
+| 288 | próximo | 106810 | 106945 | +135 | 75 | áudio (fim do silêncio) |
+| 289 | vídeo | 107150 | 107120 | -30 | 50 | áudio (fim do silêncio) |
+| 290 | eu | 107430 | 107415 | -15 | 55 | áudio (fim do silêncio) |
+| 291 | vou | 107590 | 107550 | -40 | 50 | áudio (fim do silêncio) |
+| 292 | mostrar | 107670 | 107760 | +90 | 140 | áudio (fim do silêncio) |
+| 293 | pra | 108030 | 107965 | -65 | 75 | áudio (fim do silêncio) |
+| 294 | vocês | 108210 | 108360 | +150 | 165 | áudio (fim do silêncio) |
+| 295 | como | 108650 | 108750 | +100 | 275 | áudio (fim do silêncio) |
+| 296 | que | 109170 | 109275 | +105 | 350 | áudio (fim do silêncio) |
+| 297 | o | 109450 | 109450 | +0 | 0 | whisper |
+| 298 | meu | 109650 | 109660 | +10 | 140 | áudio (fim do silêncio) |
+| 299 | agente | 109950 | 110060 | +110 | 80 | áudio (fim do silêncio) |
+| 300 | da | 110520 | 110535 | +15 | 70 | áudio (fim do silêncio) |
+| 301 | liderança, | 110570 | 110570 | +0 | 0 | whisper |
+| 302 | o | 111170 | 111170 | +0 | 0 | whisper |
+| 303 | Alexandre | 111210 | 111365 | +155 | 30 | áudio (fim do silêncio) |
+| 304 | Vai | 112046 | 112075 | +29 | 90 | áudio (fim do silêncio) |
+| 305 | fazer | 112136 | 112136 | +0 | 0 | whisper |
+| 306 | com | 112556 | 112585 | +29 | 180 | áudio (fim do silêncio) |
+| 307 | que | 112856 | 112860 | +4 | 200 | áudio (fim do silêncio) |
+| 308 | ele | 113036 | 113155 | +119 | 280 | áudio (fim do silêncio) |
+| 309 | se | 113476 | 113476 | +0 | 0 | whisper |
+| 310 | transforme | 113726 | 113700 | -26 | 400 | áudio (fim do silêncio) |
+| 311 | na | 114636 | 114555 | -81 | 55 | áudio (fim do silêncio) |
+| 312 | memória | 114816 | 114840 | +24 | 40 | áudio (fim do silêncio) |
+| 313 | da | 115536 | 115536 | +0 | 0 | whisper |
+| 314 | nossa | 115976 | 115880 | -96 | 95 | áudio (fim do silêncio) |
+| 315 | empresa | 116236 | 116236 | +0 | 0 | whisper |
