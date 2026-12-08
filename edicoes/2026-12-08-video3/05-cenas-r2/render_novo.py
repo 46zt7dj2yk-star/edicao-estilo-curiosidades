@@ -56,13 +56,13 @@ RASTRO = np.array(json.load(open(os.path.join(E, '02-corte', 'rastro.json')))['a
 # se o clipe ainda não existe em 05-imagens/originais, a cena fica no rosto com os mesmos títulos
 OBJ = [
  (3, 9, 'hf3-1-dois.mp4', 0.3, [('agora são', 80, BRANCO, 300, 3), ('DOIS', 230, VERDE, 460, 4), ('funcionários de IA', 84, BRANCO, 1600, 5)]),
- (62, 69, 'hf3-2-braco.mp4', 0.5, [('meu', 80, BRANCO, 300, 65), ('BRAÇO DIREITO', 150, VERDE, 430, 67)]),
- (75, 84, 'hf3-3-celular.mp4', 0.2, [('meus grupos mais', 80, BRANCO, 300, 77), ('IMPORTANTES', 150, VERDE, 430, 81)]),
+ (62, 70, 'hf3-2-braco.mp4', 0.5, [('meu', 80, BRANCO, 300, 65), ('BRAÇO DIREITO', 150, VERDE, 430, 67)]),
+ (75, 84, 'hf3-3-celular.mp4', 0.9, [('meus grupos mais', 80, BRANCO, 300, 77), ('IMPORTANTES', 150, VERDE, 430, 81)]),
  (84, 93, 'hf3-4-edicao.mp4', 0.3, [('ele vai editar', 80, BRANCO, 300, 84), ('ESTE VÍDEO', 150, VERDE, 430, 87)]),
- (120, 133, 'hf3-5-busto.mp4', 0.0, [('ALEXANDRE', 150, VERDE, 330, 121), ('o Grande', 96, BRANCO, 460, 122), ('agente da liderança', 84, BRANCO, 1620, 128)]),
- (139, 150, 'hf-v7-cofre.mp4', 0.3, [('nenhuma informação', 80, BRANCO, 300, 143), ('PERDIDA', 170, VERDE, 440, 149)]),
+ (120, 133, 'hf3-5-busto.mp4', 0.0, [('ALEXANDRE', 150, VERDE, 1340, 121), ('o Grande', 96, BRANCO, 1465, 122), ('agente da liderança', 80, BRANCO, 1640, 128)]),
+ (139, 151, 'hf-v7-cofre.mp4', 0.3, [('nenhuma informação', 80, BRANCO, 300, 143), ('PERDIDA', 170, VERDE, 440, 149)]),
  (165, 171, 'hf3-6-maquina.mp4', 0.4, [('e faz a', 80, BRANCO, 300, 165), ('TRANSCRIÇÃO', 150, VERDE, 430, 168)]),
- (304, NW, 'hf3-7-memoria.mp4', 0.0, [('ele vira a', 80, BRANCO, 300, 308), ('MEMÓRIA', 190, VERDE, 440, 312), ('da nossa empresa', 90, BRANCO, 1600, 313)]),
+ (304, NW, 'hf3-7-memoria.mp4', 0.0, [('ele vira a', 80, BRANCO, 250, 308), ('MEMÓRIA', 190, VERDE, 385, 312), ('da nossa empresa', 90, BRANCO, 1600, 313)]),
 ]
 CARTAO = []                                                                        # palavra-chave em tela cheia (não usado neste vídeo)
 BROLL = [(100, 106)]                                                               # corredor de servidores em “nossa estrutura de inteligência”
