@@ -1,0 +1,142 @@
+[
+{
+"f0": 1,
+"n": 29,
+"de_ms": 42,
+"ate_ms": 1251,
+"tirou_ms": 1210,
+"silencio_ms": [
+0,
+1400
+],
+"sobrou_ms": 130,
+"tipo": "cabeça (preparação antes da fala)",
+"entre": "início | Na"
+},
+{
+"f0": 616,
+"n": 2,
+"de_ms": 25692,
+"ate_ms": 25776,
+"tirou_ms": 83,
+"silencio_ms": [
+25620,
+25810
+],
+"sobrou_ms": 107,
+"tipo": "meio de frase",
+"entre": "forma | O"
+},
+{
+"f0": 2038,
+"n": 17,
+"de_ms": 85002,
+"ate_ms": 85711,
+"tirou_ms": 709,
+"silencio_ms": [
+84960,
+85780
+],
+"sobrou_ms": 111,
+"tipo": "meio de frase",
+"entre": "reunião | Além"
+},
+{
+"f0": 2457,
+"n": 6,
+"de_ms": 102477,
+"ate_ms": 102728,
+"tirou_ms": 250,
+"silencio_ms": [
+102420,
+102770
+],
+"sobrou_ms": 100,
+"tipo": "meio de frase",
+"entre": "liderança | seja"
+},
+{
+"f0": 2492,
+"n": 44,
+"de_ms": 103937,
+"ate_ms": 105772,
+"tirou_ms": 1835,
+"silencio_ms": [
+103930,
+105790
+],
+"sobrou_ms": 90,
+"tipo": "erro de gravação",
+"entre": "empresa | E · “E aí” solto e pausa antes de “E uma coisa muito importante pra esses dois”"
+},
+{
+"f0": 2777,
+"n": 11,
+"de_ms": 115824,
+"ate_ms": 116283,
+"tirou_ms": 459,
+"silencio_ms": [
+115760,
+116320
+],
+"sobrou_ms": 101,
+"tipo": "meio de frase",
+"entre": "fazer | Não"
+},
+{
+"f0": 2921,
+"n": 5,
+"de_ms": 121830,
+"ate_ms": 122039,
+"tirou_ms": 209,
+"silencio_ms": [
+121760,
+122080
+],
+"sobrou_ms": 111,
+"tipo": "meio de frase",
+"entre": "mensagens | sem"
+},
+{
+"f0": 2989,
+"n": 5,
+"de_ms": 124666,
+"ate_ms": 124875,
+"tirou_ms": 209,
+"silencio_ms": [
+124620,
+124920
+],
+"sobrou_ms": 91,
+"tipo": "meio de frase",
+"entre": "Então, | um"
+},
+{
+"f0": 3114,
+"n": 13,
+"de_ms": 129880,
+"ate_ms": 130422,
+"tirou_ms": 542,
+"silencio_ms": [
+129830,
+130500
+],
+"sobrou_ms": 128,
+"tipo": "meio de frase",
+"entre": "fazer | No"
+},
+{
+"f0": 3288,
+"n": 6,
+"de_ms": 137137,
+"ate_ms": 137387,
+"tirou_ms": 250,
+"silencio_ms": [
+137100,
+137460
+],
+"sobrou_ms": 110,
+"tipo": "meio de frase",
+"entre": "Alexandre | Vai"
+}
+]
