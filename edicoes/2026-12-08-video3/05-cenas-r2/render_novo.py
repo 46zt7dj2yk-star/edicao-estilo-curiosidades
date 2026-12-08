@@ -6,7 +6,7 @@ Tudo aqui é desenho próprio: fonte Inter Bold (OFL), cores e sons gerados nest
 Uso: python3 render_novo.py [--folha saida.jpg]"""
 import os, sys, json, subprocess, argparse, wave
 import numpy as np, cv2
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 E = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H = 1080, 1920
@@ -180,6 +180,152 @@ def cabe(rgba, larg=960):
     """Fator para o texto caber na largura útil da tela."""
     return min(1.0, larg / max(1, rgba.shape[1] - 120))
 
+# ---------- cenas de texto em tela cheia (lista "NÃO FAZER" e cartão), refeitas a pedido do apresentador em 08/12/2026 ----------
+# Ele achou a versão anterior simples demais nas letras e sem profundidade, e pediu mais escuro. Agora: fundo quase preto com três
+# planos de pontos de luz desfocados em velocidades diferentes, título com degradê e brilho, itens em cartões de vidro com sombra.
+DIR_INTER = '/usr/share/fonts/opentype/inter'
+def fonte(nome, s):
+    p = os.path.join(DIR_INTER, nome + '.otf'); return ImageFont.truetype(p if os.path.exists(p) else SANS, int(s))
+def ease(x): x = float(np.clip(x, 0, 1)); return 1 - (1 - x) ** 3
+def larg_texto(t, f, esp=0): return f.getlength(t) if not esp else sum(f.getlength(ch) + esp for ch in t) - esp
+def fonte_que_cabe(nome, t, larg, esp=0, smax=220):
+    s = smax
+    while s > 40 and larg_texto(t, fonte(nome, s), esp) > larg: s -= 2
+    return fonte(nome, s)
+def mascara(t, f, esp=0, m=0):
+    asc, desc = f.getmetrics(); im = Image.new('L', (int(larg_texto(t, f, esp)) + 2 * m, asc + desc + 2 * m), 0); d = ImageDraw.Draw(im)
+    if not esp: d.text((m, m), t, font=f, fill=255)
+    else:
+        x = m
+        for ch in t: d.text((x, m), ch, font=f, fill=255); x += f.getlength(ch) + esp
+    return im
+def camada(mk, cor, alfa=1.0):
+    """Máscara L → imagem RGBA de uma cor só (alfa > 1 reforça brilhos desfocados)."""
+    a = np.array(mk, np.float32) * alfa; im = np.zeros(a.shape + (4,), np.uint8); im[..., :3] = cor; im[..., 3] = np.clip(a, 0, 255); return Image.fromarray(im, 'RGBA')
+def sobre(tam, *cams):
+    im = Image.new('RGBA', tam, (0, 0, 0, 0))
+    for c in cams: im = Image.alpha_composite(im, c)
+    return im
+def texto_pro(t, f, cor=(244, 248, 246), esp=0, sombra=8, m=40, alfa=1.0):
+    mk = mascara(t, f, esp, m); cams = [camada(ImageChops.offset(mk, 0, max(1, sombra // 2)).filter(ImageFilter.GaussianBlur(sombra)), (0, 0, 0), 0.75)] if sombra else []
+    return np.array(sobre(mk.size, *cams, camada(mk, cor, alfa)))
+def titulo_pro(t, f, esp=0, topo=(248, 255, 251), base=VERDE, m=110):
+    """Título com degradê (quase branco em cima → verde da marca embaixo), brilho verde atrás e sombra curta que o descola do fundo."""
+    mk = mascara(t, f, esp, m); w, h = mk.size; _, y0, _, y1 = mk.getbbox()
+    g = np.clip((np.arange(h, dtype=np.float32) - y0) / max(1, y1 - y0), 0, 1)[:, None, None] ** 1.25
+    cor = (np.array(topo, np.float32) * (1 - g) + np.array(base, np.float32) * g) * np.ones((1, w, 1), np.float32)
+    letras = Image.fromarray(np.dstack([cor.astype(np.uint8), np.array(mk)]), 'RGBA')
+    return np.array(sobre(mk.size, camada(mk.filter(ImageFilter.GaussianBlur(44)), base, 0.62),
+                          camada(ImageChops.offset(mk, 0, 12).filter(ImageFilter.GaussianBlur(11)), (0, 0, 0), 0.8), letras))
+def ret_arred(w, h, r, borda=0):
+    """Máscara L de um retângulo arredondado (ou só a borda dele), com canto suave por superamostragem de 3x."""
+    S = 3; im = Image.new('L', (w * S, h * S), 0); d = ImageDraw.Draw(im)
+    if borda: d.rounded_rectangle((0, 0, w * S - 1, h * S - 1), r * S, outline=255, width=borda * S)
+    else: d.rounded_rectangle((0, 0, w * S - 1, h * S - 1), r * S, fill=255)
+    return im.resize((w, h), Image.LANCZOS)
+def no_quadro(tam, mk, x, y):
+    im = Image.new('L', tam, 0); im.paste(mk, (int(x), int(y))); return im
+MV = 100                                                                                     # margem em volta dos cartões (sombra e brilho)
+def cartao_vidro(w, h, r=44):
+    tam = (w + 2 * MV, h + 2 * MV); corpo = no_quadro(tam, ret_arred(w, h, r), MV, MV); borda = no_quadro(tam, ret_arred(w, h, r, 2), MV, MV)
+    gy = np.clip((np.arange(tam[1], dtype=np.float32) - MV) / h, 0, 1)[:, None]
+    def grad(mk, a0, a1, cor):
+        x = np.zeros((tam[1], tam[0], 4), np.uint8); x[..., :3] = cor; x[..., 3] = np.clip(np.array(mk, np.float32) * (a0 + (a1 - a0) * gy), 0, 255); return Image.fromarray(x, 'RGBA')
+    return np.array(sobre(tam, camada(ImageChops.offset(corpo, 0, 28).filter(ImageFilter.GaussianBlur(38)), (0, 0, 0), 0.72),      # sombra: o cartão flutua
+                          grad(corpo, 0.150, 0.055, (198, 255, 226)),                                                              # vidro: mais claro em cima
+                          grad(borda, 0.62, 0.14, (228, 255, 242))))                                                               # fio de luz na borda
+def aro(w, h, r=44, cor=VERDE):
+    tam = (w + 2 * MV, h + 2 * MV); borda = no_quadro(tam, ret_arred(w, h, r, 3), MV, MV)
+    return np.array(sobre(tam, camada(borda.filter(ImageFilter.GaussianBlur(16)), cor, 2.2), camada(borda, cor, 0.9)))
+def selo_x(s=104, m=54):
+    """Selo vermelho com X branco: degradê, brilho em volta e reflexo em cima."""
+    n = s + 2 * m; tam = (n, n); mk = no_quadro(tam, ret_arred(s, s, 30), m, m)
+    gy = np.clip((np.arange(n, dtype=np.float32) - m) / s, 0, 1)[:, None, None]
+    cor = (np.array((255, 110, 100), np.float32) * (1 - gy) + np.array((202, 40, 68), np.float32) * gy) * np.ones((1, n, 1), np.float32)
+    corpo = Image.fromarray(np.dstack([cor.astype(np.uint8), np.array(mk)]), 'RGBA')
+    luz = ImageChops.multiply(no_quadro(tam, ret_arred(s - 10, s // 2, 24), m + 5, m + 5), mk).filter(ImageFilter.GaussianBlur(2))
+    S = 3; x = Image.new('L', (n * S, n * S), 0); d = ImageDraw.Draw(x); c0, k, e = n * S / 2, 20 * S, 11 * S
+    for xa, ya, xb, yb in ((c0 - k, c0 - k, c0 + k, c0 + k), (c0 + k, c0 - k, c0 - k, c0 + k)):
+        d.line((xa, ya, xb, yb), fill=255, width=e)
+        for px, py in ((xa, ya), (xb, yb)): d.ellipse((px - e / 2, py - e / 2, px + e / 2, py + e / 2), fill=255)
+    x = x.resize(tam, Image.LANCZOS)
+    return np.array(sobre(tam, camada(mk.filter(ImageFilter.GaussianBlur(24)), (255, 64, 78), 0.60), corpo, camada(luz, (255, 255, 255), 0.17),
+                          camada(ImageChops.offset(x, 0, 3).filter(ImageFilter.GaussianBlur(3)), (110, 8, 28), 0.65), camada(x, (255, 255, 255))))
+def pilula(t):
+    """Rótulo pequeno em caixa-alta espaçada, dentro de uma cápsula com fio verde e um ponto."""
+    f = fonte('Inter-SemiBold', 34); mk = mascara(t, f, 9); mk = mk.crop(mk.getbbox()); tw, th = mk.size; w, h, m = tw + 118, 76, 40; tam = (w + 2 * m, h + 2 * m)
+    ponto = Image.new('L', (tam[0] * 3, tam[1] * 3), 0); ImageDraw.Draw(ponto).ellipse(((m + 40 - 8) * 3, (m + h / 2 - 8) * 3, (m + 40 + 8) * 3, (m + h / 2 + 8) * 3), fill=255); ponto = ponto.resize(tam, Image.LANCZOS)
+    return np.array(sobre(tam, camada(no_quadro(tam, ret_arred(w, h, h // 2), m, m), VERDE, 0.11), camada(no_quadro(tam, ret_arred(w, h, h // 2, 2), m, m), VERDE, 0.60),
+                          camada(ponto.filter(ImageFilter.GaussianBlur(7)), VERDE, 1.2), camada(ponto, VERDE),
+                          camada(no_quadro(tam, mk, m + 66, m + (h - th) / 2), (206, 246, 224))))
+_fv = {}
+def fundo_vivo(k):
+    """Fundo das cenas de texto: quase preto, com um verde fundo atrás do título, grade fina, três planos de pontos de luz desfocados
+    que sobem em velocidades diferentes (é o que dá profundidade), uma faixa de luz que atravessa devagar, vinheta e grão
+    (o grão evita as faixas que o degradê escuro ganha na compressão). k = quadros desde o começo da cena."""
+    if not _fv:
+        rng = np.random.default_rng(7)
+        luz = np.exp(-(((xx - 540) / 600) ** 2 + ((yy - 500) / 600) ** 2)); luz2 = np.exp(-(((xx - 830) / 520) ** 2 + ((yy - 1580) / 520) ** 2))
+        base = np.array([5, 7, 3], np.float32) + np.array([20, 35, 5], np.float32) * luz[..., None] + np.array([13, 12, 1], np.float32) * luz2[..., None]   # BGR
+        grade = (((xx % 120) < 1.5) | ((yy % 120) < 1.5)).astype(np.float32) * np.exp(-(((xx - 540) / 520) ** 2 + ((yy - 900) / 900) ** 2))
+        _fv['base'] = base + grade[..., None] * np.array([13, 19, 8], np.float32)
+        _fv['vinh'] = np.clip(1.06 - 0.82 * (((xx - 540) / 860) ** 2 + ((yy - 900) / 1500) ** 2), 0.20, 1.0)[..., None]
+        _fv['planos'] = []
+        for n, r0, r1, blur, alfa, vel in ((70, 2, 5, 1.5, 0.50, 9), (24, 7, 15, 7, 0.26, 21), (8, 36, 84, 32, 0.13, 44)):      # longe, meio, perto
+            im = Image.new('L', (W, H), 0); d = ImageDraw.Draw(im); mg = r1 + 3 * blur + 44                            # ninguém encosta na borda: o plano dá a volta
+            for _ in range(n):
+                x, y, r = rng.uniform(mg, W - mg), rng.uniform(mg, H - mg), rng.uniform(r0, r1); d.ellipse((x - r, y - r, x + r, y + r), fill=int(rng.uniform(110, 255)))
+            _fv['planos'].append((np.array(im.filter(ImageFilter.GaussianBlur(blur)), np.float32) * alfa / 255, vel))
+        _fv['diag'] = xx * 0.8 + yy * 0.6
+        _fv['grao'] = [rng.normal(0, 1.8, (H, W, 1)).astype(np.float32) for _ in range(5)]
+    luzes = np.exp(-((_fv['diag'] - (150 + k * 11.5)) / 270) ** 2) * 0.055
+    for i, (pl, vel) in enumerate(_fv['planos']):
+        luzes += np.roll(np.roll(pl, -int(vel * k / 24.0), axis=0), int(9 * (i + 1) * np.sin(k / 55.0 + i)), axis=1)
+    img = (_fv['base'] + luzes[..., None] * np.array([150, 236, 112], np.float32)) * _fv['vinh'] + _fv['grao'][k % 5]
+    return np.clip(img, 0, 255).astype(np.uint8)
+_lp, _cp = {}, {}
+def cena_lista(f, c):
+    l0, l1, itens = c; k = f - Qf(l0)
+    if not _lp:
+        _lp['pil'] = pilula('REGRAS CLARAS'); _lp['tit'] = titulo_pro('NÃO FAZER', fonte_que_cabe('InterDisplay-Black', 'NÃO FAZER', 870, 2, 200), 2); _lp['selo'] = selo_x()
+        fio = np.zeros((4, 640, 4), np.uint8); fio[..., :3] = VERDE; fio[..., 3] = (np.sin(np.pi * np.linspace(0, 1, 640)) ** 0.7 * 230)[None, :]; _lp['fio'] = fio
+        cards = []
+        for t, w, cont in itens:
+            if cont: cards[-1]['linhas'].append((t, w))
+            else: cards.append({'linhas': [(t, w)]})
+        y = 752
+        for i, cd in enumerate(cards):
+            cd['h'] = 176 + 76 * (len(cd['linhas']) - 1); cd['cy'] = y + cd['h'] / 2; y += cd['h'] + 30
+            cd['vidro'] = cartao_vidro(900, cd['h']); cd['aro'] = aro(900, cd['h']); cd['num'] = texto_pro(f'{i + 1:02d}', fonte('Inter-SemiBold', 30), (150, 236, 190), 4, 0, 20, 0.6)
+            cd['tx'] = [texto_pro(t, fonte('Inter-SemiBold', 65), (245, 249, 247) if j == 0 else (206, 228, 216)) for j, (t, w) in enumerate(cd['linhas'])]
+        _lp['cards'] = cards
+    out = fundo_vivo(k); cards = _lp['cards']; ent = [Q(cd['linhas'][0][1], -42) for cd in cards]
+    x = ease((k + 1) / 7); cola(out, _lp['pil'], W / 2, 362 + 24 * (1 - x), x)
+    x = ease(k / 8); cola(out, _lp['tit'], W / 2, 510 + 34 * (1 - x), x, 1 + 0.06 * (1 - x))
+    x = ease((k - 4) / 14)
+    if x > 0.02: cola(out, cv2.resize(_lp['fio'], (max(8, int(640 * x)), 4), interpolation=cv2.INTER_LINEAR), W / 2, 640, 1.0)
+    for i, cd in enumerate(cards):
+        fa = ent[i]
+        if f < fa: continue
+        x = ease((f - fa + 1) / 7); cy = cd['cy'] + 46 * (1 - x); esc = 0.965 + 0.035 * x
+        passou = ease((f - ent[i + 1]) / 10) if i + 1 < len(cards) and f >= ent[i + 1] else 0.0      # o item seguinte entrou: este recua um pouco
+        cola(out, cd['vidro'], W / 2, cy, x * (1 - 0.25 * passou), esc); cola(out, cd['aro'], W / 2, cy, x * (1 - passou) * 0.85, esc)
+        xs = float(np.clip((f - fa) / 5.0, 0, 1)); cola(out, _lp['selo'], 90 + 98, cy, xs * (1 - 0.30 * passou), 1 + 0.30 * (1 - xs) ** 2)
+        n = len(cd['linhas']); abre = ease((f - Q(cd['linhas'][-1][1], -42) + 1) / 7) if n > 1 else 1.0     # a 2ª linha entrou: a 1ª sobe para dar lugar
+        for j, (t, w) in enumerate(cd['linhas']):
+            fl = Q(w, -42) if j else fa
+            if f < fl: continue
+            xl = ease((f - fl + 1) / 7); tx = cd['tx'][j]
+            cola(out, tx, 266 - 40 + tx.shape[1] / 2, cy + (j - (n - 1) / 2) * 78 * abre + 2 + 18 * (1 - xl) * (1 if j else 0), x * xl * (1 - 0.32 * passou))
+        cola(out, cd['num'], 938, cy - cd['h'] / 2 + 44, x * (1 - 0.4 * passou))
+    return out
+def cena_cartao(f, c):
+    k = f - Qf(c[0]); out = fundo_vivo(k)
+    if c not in _cp: _cp[c] = (titulo_pro(c[2], fonte_que_cabe('InterDisplay-Black', c[2], 900, 2, 170), 2), texto_pro(c[3], fonte('Inter-Medium', 84), (236, 244, 240), 0, 10, 50))
+    tit, sub = _cp[c]; x = ease((k + 1) / 6); cola(out, tit, W / 2, 890 + 30 * (1 - x), x, 1 + 0.06 * (1 - x)); fa = Q(c[4], -42)
+    if f >= fa: x = ease((f - fa + 1) / 6); cola(out, sub, W / 2, 1052 + 20 * (1 - x), x)
+    return out
+
 def quadro(f, rosto):
     tipo, c = cena(f)
     if tipo == 'rosto' or (tipo == 'obj' and not tem_clipe(c)): rosto = grada(rosto, f)
@@ -195,24 +341,8 @@ def quadro(f, rosto):
             if f >= Q(w, -42):
                 a, e = pop(f, Q(w, -42), 4); tx = texto(t, tam, corT, 12 if tam > 100 else 8, 2 if tam > 100 else 0); cola(out, tx, W / 2, y, a, e * cabe(tx))
         return out
-    if tipo == 'lista':
-        l0, l1, itens = c; out = (FUNDO.astype(np.float32) * 0.55).astype(np.uint8)
-        a, e = pop(f, Qf(l0), 4); cola(out, texto('regras claras:', 72, BRANCO, 8), W / 2, 330, a)
-        tx = texto('NÃO FAZER', 170, VERDE, 12, 4); cola(out, tx, W / 2, 480, a, e * cabe(tx))
-        y = 760
-        for t, w, cont in itens:
-            y += 110 if cont else 210
-            if f < Q(w, -42): continue
-            a, e = pop(f, Q(w, -42), 4)
-            if not cont:
-                cv2.rectangle(out, (120, y - 46), (212, y + 46), (80, 80, 235), -1)
-                cv2.line(out, (142, y - 24), (190, y + 24), (255, 255, 255), 9); cv2.line(out, (190, y - 24), (142, y + 24), (255, 255, 255), 9)
-            tx = texto(t, 76, BRANCO, 8); cola(out, tx, 250 + tx.shape[1] / 2 - 40, y, a)
-        return out
-    if tipo == 'cartao':
-        out = (FUNDO.astype(np.float32) * 0.55).astype(np.uint8); a, e = pop(f, Qf(c[0]), 4); tx = texto(c[2], 190, VERDE, 12, 4); cola(out, tx, W / 2, 880, a, e * cabe(tx))
-        if f >= Q(c[4], -42): a2, e2 = pop(f, Q(c[4], -42), 4); cola(out, texto(c[3], 100, BRANCO, 8), W / 2, 1040, a2)
-        return out
+    if tipo == 'lista': return cena_lista(f, c)
+    if tipo == 'cartao': return cena_cartao(f, c)
     if tipo == 'broll':
         out = (broll(f, c) * VINH).astype(np.uint8); legenda(out, f, 1250); return out
     out = (aproxima(rosto, escala_rosto(f), f) * VINH).astype(np.uint8)
