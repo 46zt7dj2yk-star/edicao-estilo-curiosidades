@@ -75,7 +75,7 @@ OBJ = [
  (108, 114, 'hf4-5-central.mp4', 2.5, [('vai para', 84, BRANCO, 300, 108), ('TODOS OS BANCOS', 140, VERDE, 430, 111)]),
  (140, 151, 'hf4-6-treino.mp4', 0.0, [('a IA criou um', 84, BRANCO, 300, 140), ('PASSO A PASSO', 150, VERDE, 430, 144), ('com vídeos e cartilhas', 72, BRANCO, 1600, 147)]),
  (176, 188, 'hf4-7-confere.mp4', 0.0, [('a IA confere', 84, BRANCO, 300, 176), ('TODOS OS DOCUMENTOS', 150, VERDE, 430, 179), ('antes de enviar a proposta', 66, BRANCO, 1600, 182)]),
- (248, NW, 'hf4-4-relogio.mp4', 1.9, [('quanto tempo', 90, BRANCO, 300, 248), ('VOCÊ JÁ ESPEROU?', 140, VERDE, 440, 250), ('por uma resposta do banco', 66, BRANCO, 1600, 253)]),
+ (248, NW, 'hf4-4-relogio.mp4', 1.8,[('quanto tempo', 90, BRANCO, 300, 248), ('VOCÊ JÁ ESPEROU?', 140, VERDE, 440, 250), ('por uma resposta do banco', 66, BRANCO, 1600, 253)]),
 ]
 CARTAO = []                                                                        # (1ª palavra, palavra seguinte ao fim, linha verde, linha branca, palavra em que a branca entra)
 # lista em tela cheia: (1ª palavra, palavra seguinte ao fim, rótulo, título, [(texto, palavra em que entra, continuação da linha anterior?, selo)])
