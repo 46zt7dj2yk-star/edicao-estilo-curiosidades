@@ -54,6 +54,7 @@ def monta(Q, Qf, NW, NQ):
 
     # ===== M2 · trator, máquina, caminhão → financiado; cada banco: regras, documentos, sistemas =====
     a, b = Qf(29), Qf(51); col = [('trator', 2330, 1280, -3, 31, 'TRATOR'), ('maquina', 2400, 1890, 2.5, 32, 'MÁQUINA'), ('caminhao', 2320, 2500, -2, 33, 'CAMINHÃO')]
+    fixo(mu.tira('QUEM COMPRA', 104, seed=14), 2360, 820, -2, a)
     cx, cy, cr = 3110, 1890, 3; pc = lado(cx, cy, cr, -300 + 30, -150)                         # cartão "na maioria das vezes é" e o alfinete dele
     for k, (nome, x, y, r, w, rot) in enumerate(col):
         foto(nome, x, y, r, q(w), seed=3 + k); peca(mu.tira(rot, 46, seed=10 + k), *lado(x, y, r, -236, -266), r - 4, q(w) + 3, 'pop', 4, '')
@@ -70,7 +71,7 @@ def monta(Q, Qf, NW, NQ):
     for k, ((x, y, r), w) in enumerate(zip(B, (41, 42, 43))): Bp.append(foto(f'banco-{k + 1}', x, y, r, max(t0 + 6, q(w)) + 3 * k, seed=7 + k))
     for (x, y, r, t, w, sd) in ((1380, 4090, -4, 'regras', 45, 1), (1450, 4730, 3, 'documentos', 47, 2), (1370, 5360, -3, 'sistemas', 50, 3)):
         peca(mu.postit(t, 330, seed=sd), x, y, r, q(w), 'pop', 5)
-    m.tomada(a, b, [(a, 2560, 1560, 0.86), (q(33) + 6, 2683, 2030, 0.67, q(33) + 2 - a), (t0 + 7, 1880, 4620, 0.73, 13), (q(50), 1880, 4900, 0.73, q(50) - t0 - 9)])
+    m.tomada(a, b, [(a, 2560, 1560, 0.86), (q(33) + 6, 2683, 2030, 0.67, q(33) + 2 - a), (t0 + 7, 1880, 4620, 0.73, 13), (q(50), 1880, 4800, 0.66, q(50) - t0 - 9)])
 
     # ===== M3 · NÃO → tudo de novo em outra instituição; e o cliente esperando =====
     a, b = Qf(72), Qf(85); L = [lado(x, y, r, 356, 0) for x, y, r in B]                        # alfinetes do lado direito de cada banco
@@ -81,9 +82,9 @@ def monta(Q, Qf, NW, NQ):
     peca(mu.postit(['tudo', 'de novo'], 310, seed=4), 2200, 4425, 4, q(74), 'pop', 5)
     marc(mu.elipse_mao(B[1][0], B[1][1], 440, 345, 2), q(78), 11, esp=13)
     peca(mu.tira('outra instituição', 46, seed=7), 1800, 4462, -4, q(79), 'pop', 4)
-    t1 = Qf(81); foto('cliente', 620, 4160, -3, t1 - 6, 620, 827, parado=True, seed=11)
-    peca(mu.postit('esperando…', 360, seed=5, smax=70), 900, 4640, 5, q(84), 'pop', 5)
-    m.tomada(a, b, [(a, 1960, 4800, 0.74), (t1 + 8, 620, 4560, 0.90, 12)])
+    t1 = Qf(81); foto('cliente', 620, 4010, -3, t1 - 6, 620, 827, parado=True, seed=11)
+    peca(mu.postit('esperando…', 360, seed=5, smax=70), 900, 4490, 5, q(84), 'pop', 5)
+    m.tomada(a, b, [(a, 1960, 4800, 0.74), (t1 + 8, 620, 4410, 0.90, 12)])
 
     # ===== M4 · a central =====
     a, b = Qf(95), Qf(101); hx, hy, hr = 3080, 4330, 2
@@ -129,10 +130,10 @@ def monta(Q, Qf, NW, NQ):
 
     # ===== M8 · o mural inteiro → a pergunta =====
     a = Qf(244)
-    foto('ampulheta', 430, 5150, -4, a, 400, 533, parado=True, seed=15)
-    fixo(mu.postit(['quanto tempo', 'você já', 'esperou?'], 560, seed=11, smax=96), 890, 5270, 3, a)
-    marc(mu.elipse_mao(884, 5412, 236, 84, 7), q(252) + 4, 9, esp=12)
-    m.tomada(a, NQ + 1, [(a, 1850, 4000, 0.292), (q(250), 620, 5170, 0.92, q(250) - q(248) + 4)])
+    foto('ampulheta', 430, 5000, -4, a, 400, 533, parado=True, seed=15)
+    fixo(mu.postit(['quanto tempo', 'você já', 'esperou?'], 560, seed=11, smax=96), 890, 5120, 3, a)
+    marc(mu.elipse_mao(884, 5262, 236, 84, 7), q(252) + 4, 9, esp=12)
+    m.tomada(a, NQ + 1, [(a, 1850, 4000, 0.292), (q(250), 620, 4920, 0.92, q(250) - q(248) + 4)])
     m.fecha(); return m
 
 def calendario(w=640, h=330, seed=3):
