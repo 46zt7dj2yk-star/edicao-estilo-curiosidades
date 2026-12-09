@@ -1,0 +1,3035 @@
+{
+"video": "01-bruto/bruto.MP4",
+"idioma": "pt",
+"limiar_silencio_db": -28.9,
+"palavras": [
+{
+"palavra": "Vê",
+"ini_ms": 240,
+"fim_ms": 1880,
+"ini_whisper_ms": 50,
+"p": 0.385,
+"aparado_ms": 240
+},
+{
+"palavra": "se",
+"ini_ms": 1880,
+"fim_ms": 2040,
+"ini_whisper_ms": 280,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "isso",
+"ini_ms": 2040,
+"fim_ms": 2210,
+"ini_whisper_ms": 560,
+"p": 0.992,
+"aparado_ms": 0
+},
+{
+"palavra": "já",
+"ini_ms": 2320,
+"fim_ms": 2460,
+"ini_whisper_ms": 1130,
+"p": 0.992,
+"aparado_ms": 40
+},
+{
+"palavra": "aconteceu",
+"ini_ms": 2460,
+"fim_ms": 2890,
+"ini_whisper_ms": 1410,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "com",
+"ini_ms": 3000,
+"fim_ms": 3260,
+"ini_whisper_ms": 2700,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "você",
+"ini_ms": 3260,
+"fim_ms": 3670,
+"ini_whisper_ms": 3130,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "Quando",
+"ini_ms": 8520,
+"fim_ms": 15420,
+"ini_whisper_ms": 3840,
+"p": 0.947,
+"aparado_ms": 4800
+},
+{
+"palavra": "um",
+"ini_ms": 15420,
+"fim_ms": 15590,
+"ini_whisper_ms": 9330,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "banco",
+"ini_ms": 15600,
+"fim_ms": 15810,
+"ini_whisper_ms": 11200,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "dizia",
+"ini_ms": 15840,
+"fim_ms": 16220,
+"ini_whisper_ms": 15860,
+"p": 0.962,
+"aparado_ms": 0
+},
+{
+"palavra": "não",
+"ini_ms": 16220,
+"fim_ms": 16500,
+"ini_whisper_ms": 16270,
+"p": 0.985,
+"aparado_ms": 0
+},
+{
+"palavra": "pra",
+"ini_ms": 16500,
+"fim_ms": 16720,
+"ini_whisper_ms": 16520,
+"p": 0.703,
+"aparado_ms": 0
+},
+{
+"palavra": "você",
+"ini_ms": 16720,
+"fim_ms": 17100,
+"ini_whisper_ms": 16800,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "ou",
+"ini_ms": 17100,
+"fim_ms": 17340,
+"ini_whisper_ms": 17110,
+"p": 0.889,
+"aparado_ms": 0
+},
+{
+"palavra": "não",
+"ini_ms": 17340,
+"fim_ms": 17500,
+"ini_whisper_ms": 17310,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "para",
+"ini_ms": 17500,
+"fim_ms": 17720,
+"ini_whisper_ms": 17600,
+"p": 0.958,
+"aparado_ms": 0
+},
+{
+"palavra": "o",
+"ini_ms": 17720,
+"fim_ms": 17820,
+"ini_whisper_ms": 17990,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "seu",
+"ini_ms": 17820,
+"fim_ms": 17940,
+"ini_whisper_ms": 18080,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "cliente,",
+"ini_ms": 17940,
+"fim_ms": 18630,
+"ini_whisper_ms": 18370,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "depois...",
+"ini_ms": 19300,
+"fim_ms": 19780,
+"ini_whisper_ms": 19280,
+"p": 0.996,
+"aparado_ms": 480
+},
+{
+"palavra": "A",
+"ini_ms": 24010,
+"fim_ms": 36500,
+"ini_whisper_ms": 30070,
+"p": 0.874,
+"aparado_ms": 4030
+},
+{
+"palavra": "gente",
+"ini_ms": 36500,
+"fim_ms": 36780,
+"ini_whisper_ms": 30260,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "começava",
+"ini_ms": 36780,
+"fim_ms": 37400,
+"ini_whisper_ms": 31590,
+"p": 0.987,
+"aparado_ms": 0
+},
+{
+"palavra": "tudo",
+"ini_ms": 37400,
+"fim_ms": 38140,
+"ini_whisper_ms": 33720,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 38170,
+"fim_ms": 38380,
+"ini_whisper_ms": 34790,
+"p": 0.997,
+"aparado_ms": 10
+},
+{
+"palavra": "novo",
+"ini_ms": 38380,
+"fim_ms": 38800,
+"ini_whisper_ms": 35320,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "em",
+"ini_ms": 38810,
+"fim_ms": 39040,
+"ini_whisper_ms": 36390,
+"p": 0.978,
+"aparado_ms": 10
+},
+{
+"palavra": "outro",
+"ini_ms": 39040,
+"fim_ms": 39280,
+"ini_whisper_ms": 36920,
+"p": 0.984,
+"aparado_ms": 0
+},
+{
+"palavra": "banco",
+"ini_ms": 39280,
+"fim_ms": 39450,
+"ini_whisper_ms": 38250,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "Quem",
+"ini_ms": 39560,
+"fim_ms": 42770,
+"ini_whisper_ms": 39720,
+"p": 0.927,
+"aparado_ms": 0
+},
+{
+"palavra": "compra",
+"ini_ms": 48460,
+"fim_ms": 50880,
+"ini_whisper_ms": 41180,
+"p": 0.999,
+"aparado_ms": 3160
+},
+{
+"palavra": "trator,",
+"ini_ms": 50880,
+"fim_ms": 51360,
+"ini_whisper_ms": 43460,
+"p": 0.967,
+"aparado_ms": 0
+},
+{
+"palavra": "máquina,",
+"ini_ms": 51560,
+"fim_ms": 52240,
+"ini_whisper_ms": 46550,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "caminhão,",
+"ini_ms": 52510,
+"fim_ms": 53080,
+"ini_whisper_ms": 50000,
+"p": 0.999,
+"aparado_ms": 70
+},
+{
+"palavra": "na",
+"ini_ms": 53420,
+"fim_ms": 53520,
+"ini_whisper_ms": 53270,
+"p": 0.998,
+"aparado_ms": 100
+},
+{
+"palavra": "maioria",
+"ini_ms": 53520,
+"fim_ms": 53760,
+"ini_whisper_ms": 53420,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "das",
+"ini_ms": 53760,
+"fim_ms": 54060,
+"ini_whisper_ms": 53960,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "vezes",
+"ini_ms": 54060,
+"fim_ms": 54360,
+"ini_whisper_ms": 54190,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "é",
+"ini_ms": 54360,
+"fim_ms": 54640,
+"ini_whisper_ms": 54580,
+"p": 0.982,
+"aparado_ms": 0
+},
+{
+"palavra": "financiado",
+"ini_ms": 54640,
+"fim_ms": 55300,
+"ini_whisper_ms": 54950,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 57230,
+"fim_ms": 62480,
+"ini_whisper_ms": 60050,
+"p": 0.803,
+"aparado_ms": 1790
+},
+{
+"palavra": "cada",
+"ini_ms": 62480,
+"fim_ms": 63080,
+"ini_whisper_ms": 60140,
+"p": 0.948,
+"aparado_ms": 0
+},
+{
+"palavra": "banco",
+"ini_ms": 63080,
+"fim_ms": 63390,
+"ini_whisper_ms": 60700,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 63440,
+"fim_ms": 63640,
+"ini_whisper_ms": 61400,
+"p": 0.993,
+"aparado_ms": 40
+},
+{
+"palavra": "sua",
+"ini_ms": 63640,
+"fim_ms": 64080,
+"ini_whisper_ms": 61820,
+"p": 0.96,
+"aparado_ms": 0
+},
+{
+"palavra": "regra,",
+"ini_ms": 64080,
+"fim_ms": 64480,
+"ini_whisper_ms": 62230,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "sua",
+"ini_ms": 64950,
+"fim_ms": 65000,
+"ini_whisper_ms": 63220,
+"p": 0.991,
+"aparado_ms": 50
+},
+{
+"palavra": "lista",
+"ini_ms": 65000,
+"fim_ms": 65220,
+"ini_whisper_ms": 63640,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 65220,
+"fim_ms": 65360,
+"ini_whisper_ms": 64340,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "documentos,",
+"ini_ms": 65360,
+"fim_ms": 66040,
+"ini_whisper_ms": 64620,
+"p": 0.264,
+"aparado_ms": 0
+},
+{
+"palavra": "suas",
+"ini_ms": 66270,
+"fim_ms": 66500,
+"ini_whisper_ms": 66170,
+"p": 0.95,
+"aparado_ms": 10
+},
+{
+"palavra": "exigências...",
+"ini_ms": 66500,
+"fim_ms": 67040,
+"ini_whisper_ms": 66310,
+"p": 0.717,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 67130,
+"fim_ms": 71140,
+"ini_whisper_ms": 67050,
+"p": 0.739,
+"aparado_ms": 10
+},
+{
+"palavra": "cada",
+"ini_ms": 71170,
+"fim_ms": 71360,
+"ini_whisper_ms": 67160,
+"p": 0.986,
+"aparado_ms": 30
+},
+{
+"palavra": "banco",
+"ini_ms": 71360,
+"fim_ms": 71630,
+"ini_whisper_ms": 67830,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 71740,
+"fim_ms": 71860,
+"ini_whisper_ms": 68660,
+"p": 0.999,
+"aparado_ms": 100
+},
+{
+"palavra": "sua",
+"ini_ms": 71860,
+"fim_ms": 72300,
+"ini_whisper_ms": 69160,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "regra,",
+"ini_ms": 72300,
+"fim_ms": 72720,
+"ini_whisper_ms": 69660,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "sua",
+"ini_ms": 73000,
+"fim_ms": 73160,
+"ini_whisper_ms": 70810,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "lista",
+"ini_ms": 73160,
+"fim_ms": 73380,
+"ini_whisper_ms": 71320,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 73420,
+"fim_ms": 73540,
+"ini_whisper_ms": 72150,
+"p": 1.0,
+"aparado_ms": 20
+},
+{
+"palavra": "documentos,",
+"ini_ms": 73540,
+"fim_ms": 74120,
+"ini_whisper_ms": 72480,
+"p": 0.952,
+"aparado_ms": 0
+},
+{
+"palavra": "suas",
+"ini_ms": 74370,
+"fim_ms": 74560,
+"ini_whisper_ms": 74470,
+"p": 0.977,
+"aparado_ms": 30
+},
+{
+"palavra": "exigências...",
+"ini_ms": 74560,
+"fim_ms": 76690,
+"ini_whisper_ms": 75140,
+"p": 0.897,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 76980,
+"fim_ms": 92050,
+"ini_whisper_ms": 90070,
+"p": 0.981,
+"aparado_ms": 0
+},
+{
+"palavra": "cada",
+"ini_ms": 92140,
+"fim_ms": 92300,
+"ini_whisper_ms": 90330,
+"p": 0.997,
+"aparado_ms": 60
+},
+{
+"palavra": "banco",
+"ini_ms": 92300,
+"fim_ms": 92560,
+"ini_whisper_ms": 91660,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 93120,
+"fim_ms": 95020,
+"ini_whisper_ms": 93320,
+"p": 0.87,
+"aparado_ms": 560
+},
+{
+"palavra": "suas",
+"ini_ms": 95020,
+"fim_ms": 95620,
+"ini_whisper_ms": 94320,
+"p": 0.983,
+"aparado_ms": 0
+},
+{
+"palavra": "regras,",
+"ini_ms": 95620,
+"fim_ms": 96140,
+"ini_whisper_ms": 95650,
+"p": 0.951,
+"aparado_ms": 0
+},
+{
+"palavra": "seus",
+"ini_ms": 96690,
+"fim_ms": 96980,
+"ini_whisper_ms": 98290,
+"p": 0.803,
+"aparado_ms": 90
+},
+{
+"palavra": "documentos",
+"ini_ms": 97380,
+"fim_ms": 108740,
+"ini_whisper_ms": 99620,
+"p": 0.986,
+"aparado_ms": 360
+},
+{
+"palavra": "e",
+"ini_ms": 109260,
+"fim_ms": 109320,
+"ini_whisper_ms": 102960,
+"p": 0.934,
+"aparado_ms": 400
+},
+{
+"palavra": "suas",
+"ini_ms": 109340,
+"fim_ms": 109580,
+"ini_whisper_ms": 103270,
+"p": 0.994,
+"aparado_ms": 20
+},
+{
+"palavra": "exigências...",
+"ini_ms": 109580,
+"fim_ms": 110890,
+"ini_whisper_ms": 104600,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 111030,
+"fim_ms": 113560,
+"ini_whisper_ms": 111070,
+"p": 0.957,
+"aparado_ms": 50
+},
+{
+"palavra": "cada",
+"ini_ms": 113630,
+"fim_ms": 113780,
+"ini_whisper_ms": 111190,
+"p": 0.995,
+"aparado_ms": 70
+},
+{
+"palavra": "banco",
+"ini_ms": 113780,
+"fim_ms": 114040,
+"ini_whisper_ms": 111960,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 114040,
+"fim_ms": 114280,
+"ini_whisper_ms": 112900,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "suas",
+"ini_ms": 114280,
+"fim_ms": 115020,
+"ini_whisper_ms": 113470,
+"p": 0.927,
+"aparado_ms": 0
+},
+{
+"palavra": "regras,",
+"ini_ms": 115020,
+"fim_ms": 115470,
+"ini_whisper_ms": 114230,
+"p": 0.925,
+"aparado_ms": 0
+},
+{
+"palavra": "seus",
+"ini_ms": 115950,
+"fim_ms": 116080,
+"ini_whisper_ms": 115750,
+"p": 0.98,
+"aparado_ms": 70
+},
+{
+"palavra": "documentos",
+"ini_ms": 116080,
+"fim_ms": 116610,
+"ini_whisper_ms": 116510,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "e",
+"ini_ms": 117020,
+"fim_ms": 117080,
+"ini_whisper_ms": 118410,
+"p": 0.969,
+"aparado_ms": 240
+},
+{
+"palavra": "suas",
+"ini_ms": 117080,
+"fim_ms": 117380,
+"ini_whisper_ms": 118600,
+"p": 0.903,
+"aparado_ms": 0
+},
+{
+"palavra": "exigências...",
+"ini_ms": 117380,
+"fim_ms": 118000,
+"ini_whisper_ms": 119360,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 121230,
+"fim_ms": 125220,
+"ini_whisper_ms": 123050,
+"p": 0.632,
+"aparado_ms": 2730
+},
+{
+"palavra": "cada",
+"ini_ms": 125290,
+"fim_ms": 125440,
+"ini_whisper_ms": 123090,
+"p": 0.997,
+"aparado_ms": 50
+},
+{
+"palavra": "banco",
+"ini_ms": 125440,
+"fim_ms": 125700,
+"ini_whisper_ms": 123480,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 125820,
+"fim_ms": 125930,
+"ini_whisper_ms": 123970,
+"p": 0.995,
+"aparado_ms": 120
+},
+{
+"palavra": "suas",
+"ini_ms": 126310,
+"fim_ms": 126410,
+"ini_whisper_ms": 124260,
+"p": 0.981,
+"aparado_ms": 350
+},
+{
+"palavra": "regras,",
+"ini_ms": 126420,
+"fim_ms": 126910,
+"ini_whisper_ms": 124650,
+"p": 0.988,
+"aparado_ms": 0
+},
+{
+"palavra": "seus",
+"ini_ms": 127340,
+"fim_ms": 127460,
+"ini_whisper_ms": 125410,
+"p": 0.992,
+"aparado_ms": 40
+},
+{
+"palavra": "documentos",
+"ini_ms": 127460,
+"fim_ms": 128080,
+"ini_whisper_ms": 125800,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "e",
+"ini_ms": 128390,
+"fim_ms": 128440,
+"ini_whisper_ms": 126770,
+"p": 0.989,
+"aparado_ms": 270
+},
+{
+"palavra": "seus",
+"ini_ms": 128470,
+"fim_ms": 128700,
+"ini_whisper_ms": 126860,
+"p": 0.987,
+"aparado_ms": 30
+},
+{
+"palavra": "sistemas...",
+"ini_ms": 128700,
+"fim_ms": 128900,
+"ini_whisper_ms": 127250,
+"p": 0.989,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 129000,
+"fim_ms": 146860,
+"ini_whisper_ms": 129080,
+"p": 0.842,
+"aparado_ms": 20
+},
+{
+"palavra": "você",
+"ini_ms": 146860,
+"fim_ms": 148300,
+"ini_whisper_ms": 147000,
+"p": 0.63,
+"aparado_ms": 0
+},
+{
+"palavra": "pegava",
+"ini_ms": 148300,
+"fim_ms": 148720,
+"ini_whisper_ms": 147330,
+"p": 0.947,
+"aparado_ms": 0
+},
+{
+"palavra": "todo",
+"ini_ms": 148720,
+"fim_ms": 148980,
+"ini_whisper_ms": 147810,
+"p": 0.97,
+"aparado_ms": 0
+},
+{
+"palavra": "o",
+"ini_ms": 148980,
+"fim_ms": 149100,
+"ini_whisper_ms": 148150,
+"p": 0.767,
+"aparado_ms": 0
+},
+{
+"palavra": "documento,",
+"ini_ms": 149100,
+"fim_ms": 149600,
+"ini_whisper_ms": 148240,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "enviava",
+"ini_ms": 149820,
+"fim_ms": 150200,
+"ini_whisper_ms": 149220,
+"p": 0.936,
+"aparado_ms": 0
+},
+{
+"palavra": "pro",
+"ini_ms": 150200,
+"fim_ms": 150380,
+"ini_whisper_ms": 149990,
+"p": 0.538,
+"aparado_ms": 0
+},
+{
+"palavra": "branco,",
+"ini_ms": 150380,
+"fim_ms": 150780,
+"ini_whisper_ms": 150320,
+"p": 0.923,
+"aparado_ms": 0
+},
+{
+"palavra": "esperava",
+"ini_ms": 151150,
+"fim_ms": 151460,
+"ini_whisper_ms": 151110,
+"p": 0.942,
+"aparado_ms": 150
+},
+{
+"palavra": "uma",
+"ini_ms": 151460,
+"fim_ms": 151600,
+"ini_whisper_ms": 151560,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "resposta",
+"ini_ms": 151600,
+"fim_ms": 152230,
+"ini_whisper_ms": 151730,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "e",
+"ini_ms": 152360,
+"fim_ms": 152520,
+"ini_whisper_ms": 152180,
+"p": 0.452,
+"aparado_ms": 40
+},
+{
+"palavra": "aí",
+"ini_ms": 152520,
+"fim_ms": 152700,
+"ini_whisper_ms": 152230,
+"p": 0.72,
+"aparado_ms": 0
+},
+{
+"palavra": "depois",
+"ini_ms": 152700,
+"fim_ms": 152910,
+"ini_whisper_ms": 152340,
+"p": 0.837,
+"aparado_ms": 0
+},
+{
+"palavra": "disso...",
+"ini_ms": 152980,
+"fim_ms": 153020,
+"ini_whisper_ms": 152680,
+"p": 0.976,
+"aparado_ms": 0
+},
+{
+"palavra": "Caso",
+"ini_ms": 152980,
+"fim_ms": 155140,
+"ini_whisper_ms": 153070,
+"p": 0.613,
+"aparado_ms": 0
+},
+{
+"palavra": "viesse",
+"ini_ms": 155160,
+"fim_ms": 155560,
+"ini_whisper_ms": 153530,
+"p": 0.972,
+"aparado_ms": 0
+},
+{
+"palavra": "um",
+"ini_ms": 155600,
+"fim_ms": 155720,
+"ini_whisper_ms": 154310,
+"p": 0.877,
+"aparado_ms": 20
+},
+{
+"palavra": "não,",
+"ini_ms": 155720,
+"fim_ms": 155940,
+"ini_whisper_ms": 154570,
+"p": 0.841,
+"aparado_ms": 0
+},
+{
+"palavra": "você",
+"ini_ms": 157050,
+"fim_ms": 157120,
+"ini_whisper_ms": 155230,
+"p": 0.957,
+"aparado_ms": 10
+},
+{
+"palavra": "repetia",
+"ini_ms": 157120,
+"fim_ms": 157700,
+"ini_whisper_ms": 155790,
+"p": 0.658,
+"aparado_ms": 0
+},
+{
+"palavra": "tudo",
+"ini_ms": 157930,
+"fim_ms": 158150,
+"ini_whisper_ms": 156680,
+"p": 0.988,
+"aparado_ms": 230
+},
+{
+"palavra": "isso",
+"ini_ms": 158170,
+"fim_ms": 158410,
+"ini_whisper_ms": 157210,
+"p": 0.983,
+"aparado_ms": 10
+},
+{
+"palavra": "novamente",
+"ini_ms": 158530,
+"fim_ms": 159070,
+"ini_whisper_ms": 157740,
+"p": 0.982,
+"aparado_ms": 30
+},
+{
+"palavra": "pra",
+"ini_ms": 159080,
+"fim_ms": 160100,
+"ini_whisper_ms": 159000,
+"p": 0.391,
+"aparado_ms": 0
+},
+{
+"palavra": "outra",
+"ini_ms": 160100,
+"fim_ms": 160380,
+"ini_whisper_ms": 159310,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "instituição",
+"ini_ms": 160380,
+"fim_ms": 160920,
+"ini_whisper_ms": 159820,
+"p": 0.99,
+"aparado_ms": 0
+},
+{
+"palavra": "financeira...",
+"ini_ms": 161000,
+"fim_ms": 161670,
+"ini_whisper_ms": 160950,
+"p": 0.984,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 164960,
+"fim_ms": 177920,
+"ini_whisper_ms": 177050,
+"p": 0.759,
+"aparado_ms": 2400
+},
+{
+"palavra": "o",
+"ini_ms": 177920,
+"fim_ms": 177980,
+"ini_whisper_ms": 177110,
+"p": 0.929,
+"aparado_ms": 0
+},
+{
+"palavra": "cliente",
+"ini_ms": 178030,
+"fim_ms": 178510,
+"ini_whisper_ms": 177220,
+"p": 0.982,
+"aparado_ms": 30
+},
+{
+"palavra": "esperando...",
+"ini_ms": 178930,
+"fim_ms": 179360,
+"ini_whisper_ms": 178050,
+"p": 0.484,
+"aparado_ms": 390
+},
+{
+"palavra": "E",
+"ini_ms": 180110,
+"fim_ms": 191580,
+"ini_whisper_ms": 179070,
+"p": 0.828,
+"aparado_ms": 130
+},
+{
+"palavra": "agora,",
+"ini_ms": 191580,
+"fim_ms": 191900,
+"ini_whisper_ms": 179240,
+"p": 0.886,
+"aparado_ms": 0
+},
+{
+"palavra": "nesse",
+"ini_ms": 192060,
+"fim_ms": 192150,
+"ini_whisper_ms": 180960,
+"p": 0.973,
+"aparado_ms": 0
+},
+{
+"palavra": "momento,",
+"ini_ms": 192230,
+"fim_ms": 192520,
+"ini_whisper_ms": 182190,
+"p": 0.999,
+"aparado_ms": 30
+},
+{
+"palavra": "nós",
+"ini_ms": 192740,
+"fim_ms": 192860,
+"ini_whisper_ms": 184400,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "estamos",
+"ini_ms": 192870,
+"fim_ms": 193180,
+"ini_whisper_ms": 185130,
+"p": 1.0,
+"aparado_ms": 10
+},
+{
+"palavra": "montando",
+"ini_ms": 193180,
+"fim_ms": 193780,
+"ini_whisper_ms": 186850,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "uma",
+"ini_ms": 193790,
+"fim_ms": 193960,
+"ini_whisper_ms": 188810,
+"p": 0.992,
+"aparado_ms": 10
+},
+{
+"palavra": "inteligência",
+"ini_ms": 193960,
+"fim_ms": 194650,
+"ini_whisper_ms": 189540,
+"p": 0.965,
+"aparado_ms": 0
+},
+{
+"palavra": "artificial...",
+"ini_ms": 194730,
+"fim_ms": 195300,
+"ini_whisper_ms": 192530,
+"p": 0.999,
+"aparado_ms": 10
+},
+{
+"palavra": "Junto",
+"ini_ms": 196090,
+"fim_ms": 196440,
+"ini_whisper_ms": 196000,
+"p": 0.802,
+"aparado_ms": 370
+},
+{
+"palavra": "com",
+"ini_ms": 196670,
+"fim_ms": 196760,
+"ini_whisper_ms": 196000,
+"p": 1.0,
+"aparado_ms": 190
+},
+{
+"palavra": "uma",
+"ini_ms": 196760,
+"fim_ms": 196960,
+"ini_whisper_ms": 196070,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "programação",
+"ini_ms": 196960,
+"fim_ms": 197600,
+"ini_whisper_ms": 196240,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 197600,
+"fim_ms": 197800,
+"ini_whisper_ms": 197480,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "multibancos...",
+"ini_ms": 197800,
+"fim_ms": 198420,
+"ini_whisper_ms": 197700,
+"p": 0.79,
+"aparado_ms": 0
+},
+{
+"palavra": "O",
+"ini_ms": 201310,
+"fim_ms": 209440,
+"ini_whisper_ms": 199080,
+"p": 0.166,
+"aparado_ms": 2330
+},
+{
+"palavra": "pedido",
+"ini_ms": 209440,
+"fim_ms": 210020,
+"ini_whisper_ms": 199500,
+"p": 0.939,
+"aparado_ms": 0
+},
+{
+"palavra": "é",
+"ini_ms": 210020,
+"fim_ms": 210160,
+"ini_whisper_ms": 202490,
+"p": 0.954,
+"aparado_ms": 0
+},
+{
+"palavra": "organizado",
+"ini_ms": 210160,
+"fim_ms": 210940,
+"ini_whisper_ms": 202990,
+"p": 0.985,
+"aparado_ms": 0
+},
+{
+"palavra": "uma",
+"ini_ms": 210940,
+"fim_ms": 211220,
+"ini_whisper_ms": 207970,
+"p": 0.94,
+"aparado_ms": 0
+},
+{
+"palavra": "só",
+"ini_ms": 211220,
+"fim_ms": 211480,
+"ini_whisper_ms": 209470,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "vez...",
+"ini_ms": 211480,
+"fim_ms": 211850,
+"ini_whisper_ms": 210470,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 212440,
+"fim_ms": 212480,
+"ini_whisper_ms": 212050,
+"p": 0.967,
+"aparado_ms": 0
+},
+{
+"palavra": "vai",
+"ini_ms": 212440,
+"fim_ms": 212580,
+"ini_whisper_ms": 212090,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "pra",
+"ini_ms": 212580,
+"fim_ms": 212780,
+"ini_whisper_ms": 212350,
+"p": 0.812,
+"aparado_ms": 0
+},
+{
+"palavra": "todos",
+"ini_ms": 212780,
+"fim_ms": 213300,
+"ini_whisper_ms": 212610,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "os",
+"ini_ms": 213300,
+"fim_ms": 213580,
+"ini_whisper_ms": 213040,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "bancos",
+"ini_ms": 213630,
+"fim_ms": 214240,
+"ini_whisper_ms": 213220,
+"p": 0.997,
+"aparado_ms": 50
+},
+{
+"palavra": "que",
+"ini_ms": 214790,
+"fim_ms": 214840,
+"ini_whisper_ms": 213730,
+"p": 0.778,
+"aparado_ms": 530
+},
+{
+"palavra": "têm",
+"ini_ms": 214840,
+"fim_ms": 215140,
+"ini_whisper_ms": 214020,
+"p": 0.459,
+"aparado_ms": 0
+},
+{
+"palavra": "sinergia",
+"ini_ms": 215140,
+"fim_ms": 216500,
+"ini_whisper_ms": 214280,
+"p": 0.956,
+"aparado_ms": 0
+},
+{
+"palavra": "com",
+"ini_ms": 216500,
+"fim_ms": 216900,
+"ini_whisper_ms": 214990,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "a",
+"ini_ms": 216900,
+"fim_ms": 217060,
+"ini_whisper_ms": 215210,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "solicitação",
+"ini_ms": 217060,
+"fim_ms": 217880,
+"ini_whisper_ms": 215300,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "do",
+"ini_ms": 217880,
+"fim_ms": 217960,
+"ini_whisper_ms": 216260,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "cliente...",
+"ini_ms": 217980,
+"fim_ms": 218020,
+"ini_whisper_ms": 216430,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 217980,
+"fim_ms": 219560,
+"ini_whisper_ms": 218070,
+"p": 0.785,
+"aparado_ms": 0
+},
+{
+"palavra": "tudo",
+"ini_ms": 219560,
+"fim_ms": 227240,
+"ini_whisper_ms": 218360,
+"p": 0.945,
+"aparado_ms": 0
+},
+{
+"palavra": "isso",
+"ini_ms": 227240,
+"fim_ms": 227570,
+"ini_whisper_ms": 219820,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "ao",
+"ini_ms": 227700,
+"fim_ms": 227920,
+"ini_whisper_ms": 221280,
+"p": 0.911,
+"aparado_ms": 40
+},
+{
+"palavra": "mesmo",
+"ini_ms": 227920,
+"fim_ms": 228360,
+"ini_whisper_ms": 222000,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "tempo...",
+"ini_ms": 228440,
+"fim_ms": 228800,
+"ini_whisper_ms": 223840,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 229940,
+"fim_ms": 230000,
+"ini_whisper_ms": 229050,
+"p": 0.977,
+"aparado_ms": 320
+},
+{
+"palavra": "o",
+"ini_ms": 230000,
+"fim_ms": 230040,
+"ini_whisper_ms": 229070,
+"p": 0.993,
+"aparado_ms": 0
+},
+{
+"palavra": "acompanhamento",
+"ini_ms": 230040,
+"fim_ms": 230650,
+"ini_whisper_ms": 229140,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "é",
+"ini_ms": 230720,
+"fim_ms": 230840,
+"ini_whisper_ms": 230090,
+"p": 0.558,
+"aparado_ms": 20
+},
+{
+"palavra": "lógico,",
+"ini_ms": 230840,
+"fim_ms": 231080,
+"ini_whisper_ms": 230160,
+"p": 0.899,
+"aparado_ms": 0
+},
+{
+"palavra": "é",
+"ini_ms": 231440,
+"fim_ms": 231490,
+"ini_whisper_ms": 230690,
+"p": 0.989,
+"aparado_ms": 0
+},
+{
+"palavra": "contínuo...",
+"ini_ms": 231650,
+"fim_ms": 232320,
+"ini_whisper_ms": 230760,
+"p": 0.962,
+"aparado_ms": 150
+},
+{
+"palavra": "A",
+"ini_ms": 232820,
+"fim_ms": 232860,
+"ini_whisper_ms": 232050,
+"p": 0.966,
+"aparado_ms": 0
+},
+{
+"palavra": "gente",
+"ini_ms": 232860,
+"fim_ms": 232970,
+"ini_whisper_ms": 232080,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "consegue",
+"ini_ms": 233000,
+"fim_ms": 233480,
+"ini_whisper_ms": 232420,
+"p": 0.997,
+"aparado_ms": 20
+},
+{
+"palavra": "analisar",
+"ini_ms": 233480,
+"fim_ms": 234180,
+"ini_whisper_ms": 232990,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "banco",
+"ini_ms": 234540,
+"fim_ms": 234850,
+"ini_whisper_ms": 233550,
+"p": 0.691,
+"aparado_ms": 320
+},
+{
+"palavra": "a",
+"ini_ms": 234950,
+"fim_ms": 235060,
+"ini_whisper_ms": 233900,
+"p": 0.978,
+"aparado_ms": 90
+},
+{
+"palavra": "banco...",
+"ini_ms": 235090,
+"fim_ms": 235340,
+"ini_whisper_ms": 234020,
+"p": 0.997,
+"aparado_ms": 10
+},
+{
+"palavra": "Como",
+"ini_ms": 235960,
+"fim_ms": 236140,
+"ini_whisper_ms": 235070,
+"p": 0.955,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 236140,
+"fim_ms": 236280,
+"ini_whisper_ms": 235410,
+"p": 0.876,
+"aparado_ms": 0
+},
+{
+"palavra": "estão",
+"ini_ms": 236300,
+"fim_ms": 236500,
+"ini_whisper_ms": 235720,
+"p": 0.955,
+"aparado_ms": 0
+},
+{
+"palavra": "essas",
+"ini_ms": 236500,
+"fim_ms": 236740,
+"ini_whisper_ms": 236250,
+"p": 0.99,
+"aparado_ms": 0
+},
+{
+"palavra": "respostas",
+"ini_ms": 236740,
+"fim_ms": 237540,
+"ini_whisper_ms": 236740,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "através",
+"ini_ms": 237900,
+"fim_ms": 238340,
+"ini_whisper_ms": 237650,
+"p": 0.668,
+"aparado_ms": 280
+},
+{
+"palavra": "de",
+"ini_ms": 238340,
+"fim_ms": 239120,
+"ini_whisper_ms": 238370,
+"p": 0.983,
+"aparado_ms": 0
+},
+{
+"palavra": "um",
+"ini_ms": 239120,
+"fim_ms": 239500,
+"ini_whisper_ms": 238560,
+"p": 0.487,
+"aparado_ms": 0
+},
+{
+"palavra": "agenciamento...",
+"ini_ms": 239500,
+"fim_ms": 240980,
+"ini_whisper_ms": 238770,
+"p": 0.924,
+"aparado_ms": 0
+},
+{
+"palavra": "Corta",
+"ini_ms": 240980,
+"fim_ms": 244360,
+"ini_whisper_ms": 241070,
+"p": 0.182,
+"aparado_ms": 0
+},
+{
+"palavra": "essa",
+"ini_ms": 244360,
+"fim_ms": 244500,
+"ini_whisper_ms": 241210,
+"p": 0.835,
+"aparado_ms": 0
+},
+{
+"palavra": "parte...",
+"ini_ms": 244500,
+"fim_ms": 244770,
+"ini_whisper_ms": 241380,
+"p": 0.981,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 246260,
+"fim_ms": 253680,
+"ini_whisper_ms": 242070,
+"p": 0.778,
+"aparado_ms": 380
+},
+{
+"palavra": "cada",
+"ini_ms": 253920,
+"fim_ms": 254220,
+"ini_whisper_ms": 242340,
+"p": 0.976,
+"aparado_ms": 220
+},
+{
+"palavra": "resposta",
+"ini_ms": 254220,
+"fim_ms": 254910,
+"ini_whisper_ms": 243700,
+"p": 0.99,
+"aparado_ms": 0
+},
+{
+"palavra": "é",
+"ini_ms": 254980,
+"fim_ms": 255220,
+"ini_whisper_ms": 246400,
+"p": 0.973,
+"aparado_ms": 60
+},
+{
+"palavra": "acompanhada",
+"ini_ms": 255220,
+"fim_ms": 255920,
+"ini_whisper_ms": 246760,
+"p": 0.993,
+"aparado_ms": 0
+},
+{
+"palavra": "até",
+"ini_ms": 255920,
+"fim_ms": 255980,
+"ini_whisper_ms": 250500,
+"p": 0.988,
+"aparado_ms": 0
+},
+{
+"palavra": "o",
+"ini_ms": 255980,
+"fim_ms": 256020,
+"ini_whisper_ms": 251520,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "fim...",
+"ini_ms": 255980,
+"fim_ms": 256020,
+"ini_whisper_ms": 251860,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "Primeiro,",
+"ini_ms": 255980,
+"fim_ms": 267580,
+"ini_whisper_ms": 256080,
+"p": 0.409,
+"aparado_ms": 0
+},
+{
+"palavra": "antes",
+"ini_ms": 267680,
+"fim_ms": 267780,
+"ini_whisper_ms": 259960,
+"p": 0.96,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 267780,
+"fim_ms": 267940,
+"ini_whisper_ms": 261980,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "tudo...",
+"ini_ms": 268030,
+"fim_ms": 268160,
+"ini_whisper_ms": 262780,
+"p": 0.997,
+"aparado_ms": 90
+},
+{
+"palavra": "A",
+"ini_ms": 268300,
+"fim_ms": 268340,
+"ini_whisper_ms": 268050,
+"p": 0.945,
+"aparado_ms": 0
+},
+{
+"palavra": "IA",
+"ini_ms": 268320,
+"fim_ms": 268480,
+"ini_whisper_ms": 268060,
+"p": 0.739,
+"aparado_ms": 0
+},
+{
+"palavra": "criou",
+"ini_ms": 268480,
+"fim_ms": 268900,
+"ini_whisper_ms": 268180,
+"p": 0.976,
+"aparado_ms": 0
+},
+{
+"palavra": "um",
+"ini_ms": 268900,
+"fim_ms": 269040,
+"ini_whisper_ms": 268510,
+"p": 0.987,
+"aparado_ms": 0
+},
+{
+"palavra": "passo",
+"ini_ms": 269110,
+"fim_ms": 269270,
+"ini_whisper_ms": 268640,
+"p": 0.977,
+"aparado_ms": 70
+},
+{
+"palavra": "a",
+"ini_ms": 269340,
+"fim_ms": 269430,
+"ini_whisper_ms": 268970,
+"p": 0.917,
+"aparado_ms": 40
+},
+{
+"palavra": "passo...",
+"ini_ms": 269510,
+"fim_ms": 269770,
+"ini_whisper_ms": 269030,
+"p": 0.999,
+"aparado_ms": 30
+},
+{
+"palavra": "Com",
+"ini_ms": 270340,
+"fim_ms": 270420,
+"ini_whisper_ms": 270070,
+"p": 0.971,
+"aparado_ms": 0
+},
+{
+"palavra": "vídeos",
+"ini_ms": 270420,
+"fim_ms": 271000,
+"ini_whisper_ms": 270210,
+"p": 0.978,
+"aparado_ms": 0
+},
+{
+"palavra": "e",
+"ini_ms": 271000,
+"fim_ms": 271300,
+"ini_whisper_ms": 270630,
+"p": 0.985,
+"aparado_ms": 0
+},
+{
+"palavra": "cartilhas...",
+"ini_ms": 271300,
+"fim_ms": 272220,
+"ini_whisper_ms": 270700,
+"p": 0.979,
+"aparado_ms": 0
+},
+{
+"palavra": "Ensinando",
+"ini_ms": 272640,
+"fim_ms": 273240,
+"ini_whisper_ms": 272050,
+"p": 0.791,
+"aparado_ms": 0
+},
+{
+"palavra": "como",
+"ini_ms": 273240,
+"fim_ms": 273680,
+"ini_whisper_ms": 272540,
+"p": 0.961,
+"aparado_ms": 0
+},
+{
+"palavra": "o",
+"ini_ms": 273680,
+"fim_ms": 273800,
+"ini_whisper_ms": 272790,
+"p": 0.953,
+"aparado_ms": 0
+},
+{
+"palavra": "vendedor",
+"ini_ms": 273800,
+"fim_ms": 274280,
+"ini_whisper_ms": 272850,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 274280,
+"fim_ms": 274600,
+"ini_whisper_ms": 273340,
+"p": 0.94,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 274600,
+"fim_ms": 274680,
+"ini_whisper_ms": 273520,
+"p": 0.984,
+"aparado_ms": 0
+},
+{
+"palavra": "se",
+"ini_ms": 274780,
+"fim_ms": 274820,
+"ini_whisper_ms": 273700,
+"p": 0.993,
+"aparado_ms": 80
+},
+{
+"palavra": "comportar...",
+"ini_ms": 274890,
+"fim_ms": 275460,
+"ini_whisper_ms": 273820,
+"p": 0.973,
+"aparado_ms": 70
+},
+{
+"palavra": "E",
+"ini_ms": 275520,
+"fim_ms": 275560,
+"ini_whisper_ms": 275050,
+"p": 0.693,
+"aparado_ms": 0
+},
+{
+"palavra": "o",
+"ini_ms": 275540,
+"fim_ms": 275580,
+"ini_whisper_ms": 275050,
+"p": 0.977,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 275720,
+"fim_ms": 275760,
+"ini_whisper_ms": 275100,
+"p": 0.991,
+"aparado_ms": 80
+},
+{
+"palavra": "ele",
+"ini_ms": 275760,
+"fim_ms": 276020,
+"ini_whisper_ms": 275270,
+"p": 0.969,
+"aparado_ms": 0
+},
+{
+"palavra": "tem",
+"ini_ms": 276020,
+"fim_ms": 276220,
+"ini_whisper_ms": 275440,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 276220,
+"fim_ms": 276280,
+"ini_whisper_ms": 275610,
+"p": 0.986,
+"aparado_ms": 0
+},
+{
+"palavra": "buscar",
+"ini_ms": 276340,
+"fim_ms": 276900,
+"ini_whisper_ms": 275780,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 276900,
+"fim_ms": 277100,
+"ini_whisper_ms": 276110,
+"p": 0.909,
+"aparado_ms": 0
+},
+{
+"palavra": "informações",
+"ini_ms": 277100,
+"fim_ms": 277550,
+"ini_whisper_ms": 276220,
+"p": 0.983,
+"aparado_ms": 0
+},
+{
+"palavra": "e",
+"ini_ms": 277660,
+"fim_ms": 277890,
+"ini_whisper_ms": 276840,
+"p": 0.518,
+"aparado_ms": 20
+},
+{
+"palavra": "documentos...",
+"ini_ms": 277910,
+"fim_ms": 277970,
+"ini_whisper_ms": 276890,
+"p": 0.985,
+"aparado_ms": 10
+},
+{
+"palavra": "Para",
+"ini_ms": 278060,
+"fim_ms": 279000,
+"ini_whisper_ms": 278070,
+"p": 0.688,
+"aparado_ms": 80
+},
+{
+"palavra": "evoluir",
+"ini_ms": 279000,
+"fim_ms": 279540,
+"ini_whisper_ms": 278220,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "na",
+"ini_ms": 279540,
+"fim_ms": 279680,
+"ini_whisper_ms": 278600,
+"p": 0.979,
+"aparado_ms": 0
+},
+{
+"palavra": "etapa",
+"ini_ms": 279680,
+"fim_ms": 279970,
+"ini_whisper_ms": 278700,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "comercial...",
+"ini_ms": 280040,
+"fim_ms": 280560,
+"ini_whisper_ms": 278980,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "Durante,",
+"ini_ms": 281840,
+"fim_ms": 287720,
+"ini_whisper_ms": 280080,
+"p": 0.806,
+"aparado_ms": 20
+},
+{
+"palavra": "a",
+"ini_ms": 287960,
+"fim_ms": 288220,
+"ini_whisper_ms": 282020,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "IA",
+"ini_ms": 288220,
+"fim_ms": 288400,
+"ini_whisper_ms": 282200,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "confere",
+"ini_ms": 288400,
+"fim_ms": 288820,
+"ini_whisper_ms": 282640,
+"p": 0.989,
+"aparado_ms": 0
+},
+{
+"palavra": "todos",
+"ini_ms": 288820,
+"fim_ms": 289220,
+"ini_whisper_ms": 284170,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "os",
+"ini_ms": 289260,
+"fim_ms": 289430,
+"ini_whisper_ms": 285290,
+"p": 0.996,
+"aparado_ms": 20
+},
+{
+"palavra": "documentos...",
+"ini_ms": 289490,
+"fim_ms": 289930,
+"ini_whisper_ms": 285730,
+"p": 0.999,
+"aparado_ms": 50
+},
+{
+"palavra": "Antes",
+"ini_ms": 290040,
+"fim_ms": 290220,
+"ini_whisper_ms": 290070,
+"p": 0.991,
+"aparado_ms": 20
+},
+{
+"palavra": "mesmo",
+"ini_ms": 290260,
+"fim_ms": 290720,
+"ini_whisper_ms": 290270,
+"p": 0.996,
+"aparado_ms": 20
+},
+{
+"palavra": "de",
+"ini_ms": 290720,
+"fim_ms": 290940,
+"ini_whisper_ms": 290540,
+"p": 0.993,
+"aparado_ms": 0
+},
+{
+"palavra": "enviar",
+"ini_ms": 290940,
+"fim_ms": 291540,
+"ini_whisper_ms": 290650,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "a",
+"ini_ms": 291540,
+"fim_ms": 291670,
+"ini_whisper_ms": 290970,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "proposta...",
+"ini_ms": 291740,
+"fim_ms": 291980,
+"ini_whisper_ms": 291020,
+"p": 0.999,
+"aparado_ms": 60
+},
+{
+"palavra": "E",
+"ini_ms": 291980,
+"fim_ms": 301080,
+"ini_whisper_ms": 292080,
+"p": 0.549,
+"aparado_ms": 0
+},
+{
+"palavra": "toda",
+"ini_ms": 301180,
+"fim_ms": 301420,
+"ini_whisper_ms": 292760,
+"p": 0.848,
+"aparado_ms": 100
+},
+{
+"palavra": "sexta-feira...",
+"ini_ms": 301420,
+"fim_ms": 302150,
+"ini_whisper_ms": 295780,
+"p": 0.985,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 302760,
+"fim_ms": 311800,
+"ini_whisper_ms": 311050,
+"p": 0.792,
+"aparado_ms": 420
+},
+{
+"palavra": "toda",
+"ini_ms": 311800,
+"fim_ms": 312040,
+"ini_whisper_ms": 311070,
+"p": 0.984,
+"aparado_ms": 0
+},
+{
+"palavra": "sexta-feira",
+"ini_ms": 312040,
+"fim_ms": 312820,
+"ini_whisper_ms": 311370,
+"p": 0.997,
+"aparado_ms": 0
+},
+{
+"palavra": "ela",
+"ini_ms": 312820,
+"fim_ms": 313120,
+"ini_whisper_ms": 312190,
+"p": 0.487,
+"aparado_ms": 0
+},
+{
+"palavra": "monta",
+"ini_ms": 313120,
+"fim_ms": 313500,
+"ini_whisper_ms": 312420,
+"p": 0.973,
+"aparado_ms": 0
+},
+{
+"palavra": "um",
+"ini_ms": 313500,
+"fim_ms": 313560,
+"ini_whisper_ms": 312790,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "projeto",
+"ini_ms": 313560,
+"fim_ms": 313980,
+"ini_whisper_ms": 312940,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "com",
+"ini_ms": 313980,
+"fim_ms": 314300,
+"ini_whisper_ms": 313470,
+"p": 0.94,
+"aparado_ms": 0
+},
+{
+"palavra": "a",
+"ini_ms": 314300,
+"fim_ms": 314350,
+"ini_whisper_ms": 313700,
+"p": 0.984,
+"aparado_ms": 0
+},
+{
+"palavra": "equipe...",
+"ini_ms": 314510,
+"fim_ms": 314750,
+"ini_whisper_ms": 313790,
+"p": 0.993,
+"aparado_ms": 130
+},
+{
+"palavra": "E",
+"ini_ms": 315100,
+"fim_ms": 323280,
+"ini_whisper_ms": 315070,
+"p": 0.198,
+"aparado_ms": 120
+},
+{
+"palavra": "toda",
+"ini_ms": 323280,
+"fim_ms": 323520,
+"ini_whisper_ms": 315360,
+"p": 0.953,
+"aparado_ms": 0
+},
+{
+"palavra": "sexta-feira...",
+"ini_ms": 323520,
+"fim_ms": 324160,
+"ini_whisper_ms": 316800,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "Ela",
+"ini_ms": 324480,
+"fim_ms": 324520,
+"ini_whisper_ms": 324070,
+"p": 0.914,
+"aparado_ms": 0
+},
+{
+"palavra": "vai",
+"ini_ms": 324480,
+"fim_ms": 324640,
+"ini_whisper_ms": 324180,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "mostrar",
+"ini_ms": 324640,
+"fim_ms": 325020,
+"ini_whisper_ms": 324360,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "para",
+"ini_ms": 325020,
+"fim_ms": 325260,
+"ini_whisper_ms": 324780,
+"p": 0.937,
+"aparado_ms": 0
+},
+{
+"palavra": "a",
+"ini_ms": 325260,
+"fim_ms": 325380,
+"ini_whisper_ms": 325020,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "equipe...",
+"ini_ms": 325380,
+"fim_ms": 325780,
+"ini_whisper_ms": 325080,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "O",
+"ini_ms": 326280,
+"fim_ms": 326790,
+"ini_whisper_ms": 326050,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 326950,
+"fim_ms": 327020,
+"ini_whisper_ms": 326080,
+"p": 0.989,
+"aparado_ms": 150
+},
+{
+"palavra": "que",
+"ini_ms": 327020,
+"fim_ms": 327200,
+"ini_whisper_ms": 326340,
+"p": 0.643,
+"aparado_ms": 0
+},
+{
+"palavra": "evoluiu...",
+"ini_ms": 327200,
+"fim_ms": 327940,
+"ini_whisper_ms": 326600,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 328150,
+"fim_ms": 328220,
+"ini_whisper_ms": 328040,
+"p": 0.998,
+"aparado_ms": 50
+},
+{
+"palavra": "o",
+"ini_ms": 328220,
+"fim_ms": 328280,
+"ini_whisper_ms": 328050,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 328280,
+"fim_ms": 328400,
+"ini_whisper_ms": 328080,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "que",
+"ini_ms": 328400,
+"fim_ms": 328560,
+"ini_whisper_ms": 328200,
+"p": 0.983,
+"aparado_ms": 0
+},
+{
+"palavra": "atrasou...",
+"ini_ms": 328560,
+"fim_ms": 329080,
+"ini_whisper_ms": 328320,
+"p": 1.0,
+"aparado_ms": 0
+},
+{
+"palavra": "O",
+"ini_ms": 329220,
+"fim_ms": 329260,
+"ini_whisper_ms": 329050,
+"p": 0.966,
+"aparado_ms": 0
+},
+{
+"palavra": "motivo",
+"ini_ms": 329220,
+"fim_ms": 329600,
+"ini_whisper_ms": 329080,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "pelo",
+"ini_ms": 329600,
+"fim_ms": 329900,
+"ini_whisper_ms": 329440,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "qual",
+"ini_ms": 329900,
+"fim_ms": 330180,
+"ini_whisper_ms": 329690,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "atrasou...",
+"ini_ms": 330180,
+"fim_ms": 330580,
+"ini_whisper_ms": 329940,
+"p": 0.99,
+"aparado_ms": 0
+},
+{
+"palavra": "Quem",
+"ini_ms": 339080,
+"fim_ms": 343140,
+"ini_whisper_ms": 343070,
+"p": 0.749,
+"aparado_ms": 1160
+},
+{
+"palavra": "aprova...",
+"ini_ms": 343140,
+"fim_ms": 343820,
+"ini_whisper_ms": 343210,
+"p": 0.981,
+"aparado_ms": 0
+},
+{
+"palavra": "Continua",
+"ini_ms": 344110,
+"fim_ms": 344520,
+"ini_whisper_ms": 344070,
+"p": 0.973,
+"aparado_ms": 150
+},
+{
+"palavra": "sendo",
+"ini_ms": 344520,
+"fim_ms": 344780,
+"ini_whisper_ms": 344290,
+"p": 0.972,
+"aparado_ms": 0
+},
+{
+"palavra": "banco...",
+"ini_ms": 344780,
+"fim_ms": 345100,
+"ini_whisper_ms": 344470,
+"p": 0.757,
+"aparado_ms": 0
+},
+{
+"palavra": "Nós",
+"ini_ms": 345540,
+"fim_ms": 345770,
+"ini_whisper_ms": 345070,
+"p": 0.965,
+"aparado_ms": 0
+},
+{
+"palavra": "cuidamos",
+"ini_ms": 345890,
+"fim_ms": 346260,
+"ini_whisper_ms": 345200,
+"p": 0.994,
+"aparado_ms": 110
+},
+{
+"palavra": "do",
+"ini_ms": 346260,
+"fim_ms": 346420,
+"ini_whisper_ms": 345740,
+"p": 0.99,
+"aparado_ms": 0
+},
+{
+"palavra": "cliente...",
+"ini_ms": 346510,
+"fim_ms": 346800,
+"ini_whisper_ms": 345870,
+"p": 0.993,
+"aparado_ms": 90
+},
+{
+"palavra": "E",
+"ini_ms": 347050,
+"fim_ms": 347160,
+"ini_whisper_ms": 347030,
+"p": 0.933,
+"aparado_ms": 10
+},
+{
+"palavra": "a",
+"ini_ms": 347160,
+"fim_ms": 347220,
+"ini_whisper_ms": 347050,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "IA",
+"ini_ms": 347220,
+"fim_ms": 347380,
+"ini_whisper_ms": 347060,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "cuida",
+"ini_ms": 347380,
+"fim_ms": 347700,
+"ini_whisper_ms": 347120,
+"p": 0.954,
+"aparado_ms": 0
+},
+{
+"palavra": "do",
+"ini_ms": 347750,
+"fim_ms": 347810,
+"ini_whisper_ms": 347290,
+"p": 0.993,
+"aparado_ms": 50
+},
+{
+"palavra": "processo...",
+"ini_ms": 347880,
+"fim_ms": 348240,
+"ini_whisper_ms": 347360,
+"p": 0.999,
+"aparado_ms": 60
+},
+{
+"palavra": "Vamos",
+"ini_ms": 349490,
+"fim_ms": 350050,
+"ini_whisper_ms": 350000,
+"p": 0.723,
+"aparado_ms": 570
+},
+{
+"palavra": "parar?",
+"ini_ms": 350840,
+"fim_ms": 351160,
+"ini_whisper_ms": 350050,
+"p": 0.989,
+"aparado_ms": 0
+},
+{
+"palavra": "Nós",
+"ini_ms": 352910,
+"fim_ms": 361140,
+"ini_whisper_ms": 361000,
+"p": 0.867,
+"aparado_ms": 30
+},
+{
+"palavra": "ainda",
+"ini_ms": 361140,
+"fim_ms": 361400,
+"ini_whisper_ms": 361000,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "estamos",
+"ini_ms": 361400,
+"fim_ms": 361720,
+"ini_whisper_ms": 361000,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "num",
+"ini_ms": 361720,
+"fim_ms": 361960,
+"ini_whisper_ms": 361000,
+"p": 0.822,
+"aparado_ms": 0
+},
+{
+"palavra": "piloto...",
+"ini_ms": 361960,
+"fim_ms": 362360,
+"ini_whisper_ms": 361000,
+"p": 0.987,
+"aparado_ms": 0
+},
+{
+"palavra": "Desse",
+"ini_ms": 362990,
+"fim_ms": 363460,
+"ini_whisper_ms": 363050,
+"p": 0.948,
+"aparado_ms": 150
+},
+{
+"palavra": "modelo...",
+"ini_ms": 363460,
+"fim_ms": 363740,
+"ini_whisper_ms": 363240,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "Mas",
+"ini_ms": 364430,
+"fim_ms": 364540,
+"ini_whisper_ms": 364070,
+"p": 0.968,
+"aparado_ms": 50
+},
+{
+"palavra": "e",
+"ini_ms": 364540,
+"fim_ms": 364680,
+"ini_whisper_ms": 364200,
+"p": 0.95,
+"aparado_ms": 0
+},
+{
+"palavra": "aí...",
+"ini_ms": 364680,
+"fim_ms": 364800,
+"ini_whisper_ms": 364260,
+"p": 0.795,
+"aparado_ms": 0
+},
+{
+"palavra": "Faz",
+"ini_ms": 365350,
+"fim_ms": 365420,
+"ini_whisper_ms": 365070,
+"p": 0.962,
+"aparado_ms": 170
+},
+{
+"palavra": "sentido",
+"ini_ms": 365420,
+"fim_ms": 365840,
+"ini_whisper_ms": 365170,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "para",
+"ini_ms": 365840,
+"fim_ms": 366040,
+"ini_whisper_ms": 365580,
+"p": 0.935,
+"aparado_ms": 0
+},
+{
+"palavra": "você",
+"ini_ms": 366040,
+"fim_ms": 366360,
+"ini_whisper_ms": 365810,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "cliente...",
+"ini_ms": 366360,
+"fim_ms": 366830,
+"ini_whisper_ms": 366040,
+"p": 0.691,
+"aparado_ms": 0
+},
+{
+"palavra": "Ou",
+"ini_ms": 366900,
+"fim_ms": 366960,
+"ini_whisper_ms": 367050,
+"p": 0.922,
+"aparado_ms": 0
+},
+{
+"palavra": "para",
+"ini_ms": 367010,
+"fim_ms": 367080,
+"ini_whisper_ms": 367080,
+"p": 0.97,
+"aparado_ms": 50
+},
+{
+"palavra": "você",
+"ini_ms": 367080,
+"fim_ms": 367400,
+"ini_whisper_ms": 367240,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "distribuidor?",
+"ini_ms": 367400,
+"fim_ms": 367940,
+"ini_whisper_ms": 367400,
+"p": 0.94,
+"aparado_ms": 0
+},
+{
+"palavra": "E",
+"ini_ms": 367980,
+"fim_ms": 377960,
+"ini_whisper_ms": 373070,
+"p": 0.341,
+"aparado_ms": 0
+},
+{
+"palavra": "me",
+"ini_ms": 377960,
+"fim_ms": 378080,
+"ini_whisper_ms": 373220,
+"p": 0.884,
+"aparado_ms": 0
+},
+{
+"palavra": "responde",
+"ini_ms": 378080,
+"fim_ms": 378560,
+"ini_whisper_ms": 373670,
+"p": 0.996,
+"aparado_ms": 0
+},
+{
+"palavra": "aí...",
+"ini_ms": 378560,
+"fim_ms": 378640,
+"ini_whisper_ms": 375480,
+"p": 0.962,
+"aparado_ms": 0
+},
+{
+"palavra": "Quanto",
+"ini_ms": 378770,
+"fim_ms": 378880,
+"ini_whisper_ms": 378050,
+"p": 0.963,
+"aparado_ms": 10
+},
+{
+"palavra": "tempo",
+"ini_ms": 379100,
+"fim_ms": 379240,
+"ini_whisper_ms": 378360,
+"p": 0.998,
+"aparado_ms": 180
+},
+{
+"palavra": "você",
+"ini_ms": 379240,
+"fim_ms": 379520,
+"ini_whisper_ms": 378660,
+"p": 0.978,
+"aparado_ms": 0
+},
+{
+"palavra": "já",
+"ini_ms": 379520,
+"fim_ms": 379680,
+"ini_whisper_ms": 378900,
+"p": 0.991,
+"aparado_ms": 0
+},
+{
+"palavra": "esperou...",
+"ini_ms": 379680,
+"fim_ms": 380060,
+"ini_whisper_ms": 379020,
+"p": 0.994,
+"aparado_ms": 0
+},
+{
+"palavra": "Para",
+"ini_ms": 380140,
+"fim_ms": 380180,
+"ini_whisper_ms": 380050,
+"p": 0.933,
+"aparado_ms": 20
+},
+{
+"palavra": "uma",
+"ini_ms": 380180,
+"fim_ms": 380320,
+"ini_whisper_ms": 380140,
+"p": 0.998,
+"aparado_ms": 0
+},
+{
+"palavra": "resposta",
+"ini_ms": 380320,
+"fim_ms": 380810,
+"ini_whisper_ms": 380250,
+"p": 0.995,
+"aparado_ms": 0
+},
+{
+"palavra": "de",
+"ini_ms": 380870,
+"fim_ms": 380980,
+"ini_whisper_ms": 380540,
+"p": 0.986,
+"aparado_ms": 10
+},
+{
+"palavra": "um",
+"ini_ms": 380980,
+"fim_ms": 381020,
+"ini_whisper_ms": 380610,
+"p": 0.999,
+"aparado_ms": 0
+},
+{
+"palavra": "banco?",
+"ini_ms": 380980,
+"fim_ms": 381020,
+"ini_whisper_ms": 380680,
+"p": 1.0,
+"aparado_ms": 0
+}
+],
+"frases": [
+{
+"ini_ms": 0,
+"fim_ms": 3760,
+"texto": "Vê se isso já aconteceu com você"
+},
+{
+"ini_ms": 3760,
+"fim_ms": 20000,
+"texto": "Quando um banco dizia não pra você ou não para o seu cliente, depois..."
+},
+{
+"ini_ms": 30000,
+"fim_ms": 39640,
+"texto": "A gente começava tudo de novo em outro banco"
+},
+{
+"ini_ms": 39640,
+"fim_ms": 55460,
+"texto": "Quem compra trator, máquina, caminhão, na maioria das vezes é financiado"
+},
+{
+"ini_ms": 60000,
+"fim_ms": 67000,
+"texto": "E cada banco tem sua regra, sua lista de documentos, suas exigências..."
+},
+{
+"ini_ms": 67000,
+"fim_ms": 77000,
+"texto": "E cada banco tem sua regra, sua lista de documentos, suas exigências..."
+},
+{
+"ini_ms": 90000,
+"fim_ms": 111000,
+"texto": "E cada banco tem suas regras, seus documentos e suas exigências..."
+},
+{
+"ini_ms": 111000,
+"fim_ms": 123000,
+"texto": "E cada banco tem suas regras, seus documentos e suas exigências..."
+},
+{
+"ini_ms": 123000,
+"fim_ms": 129000,
+"texto": "E cada banco tem suas regras, seus documentos e seus sistemas..."
+},
+{
+"ini_ms": 129000,
+"fim_ms": 153000,
+"texto": "E você pegava todo o documento, enviava pro branco, esperava uma resposta e aí depois disso..."
+},
+{
+"ini_ms": 153000,
+"fim_ms": 177000,
+"texto": "Caso viesse um não, você repetia tudo isso novamente pra outra instituição financeira..."
+},
+{
+"ini_ms": 177000,
+"fim_ms": 179000,
+"texto": "E o cliente esperando..."
+},
+{
+"ini_ms": 179000,
+"fim_ms": 195000,
+"texto": "E agora, nesse momento, nós estamos montando uma inteligência artificial..."
+},
+{
+"ini_ms": 196000,
+"fim_ms": 199000,
+"texto": "Junto com uma programação de multibancos..."
+},
+{
+"ini_ms": 199000,
+"fim_ms": 212000,
+"texto": "O pedido é organizado uma só vez..."
+},
+{
+"ini_ms": 212000,
+"fim_ms": 218000,
+"texto": "E vai pra todos os bancos que têm sinergia com a solicitação do cliente..."
+},
+{
+"ini_ms": 218000,
+"fim_ms": 229000,
+"texto": "E tudo isso ao mesmo tempo..."
+},
+{
+"ini_ms": 229000,
+"fim_ms": 232000,
+"texto": "E o acompanhamento é lógico, é contínuo..."
+},
+{
+"ini_ms": 232000,
+"fim_ms": 235000,
+"texto": "A gente consegue analisar banco a banco..."
+},
+{
+"ini_ms": 235000,
+"fim_ms": 241000,
+"texto": "Como que estão essas respostas através de um agenciamento..."
+},
+{
+"ini_ms": 241000,
+"fim_ms": 242000,
+"texto": "Corta essa parte..."
+},
+{
+"ini_ms": 242000,
+"fim_ms": 256000,
+"texto": "E cada resposta é acompanhada até o fim..."
+},
+{
+"ini_ms": 256000,
+"fim_ms": 268000,
+"texto": "Primeiro, antes de tudo..."
+},
+{
+"ini_ms": 268000,
+"fim_ms": 270000,
+"texto": "A IA criou um passo a passo..."
+},
+{
+"ini_ms": 270000,
+"fim_ms": 272000,
+"texto": "Com vídeos e cartilhas..."
+},
+{
+"ini_ms": 272000,
+"fim_ms": 275000,
+"texto": "Ensinando como o vendedor tem que se comportar..."
+},
+{
+"ini_ms": 275000,
+"fim_ms": 278000,
+"texto": "E o que ele tem que buscar de informações e documentos..."
+},
+{
+"ini_ms": 278000,
+"fim_ms": 280000,
+"texto": "Para evoluir na etapa comercial..."
+},
+{
+"ini_ms": 280000,
+"fim_ms": 290000,
+"texto": "Durante, a IA confere todos os documentos..."
+},
+{
+"ini_ms": 290000,
+"fim_ms": 292000,
+"texto": "Antes mesmo de enviar a proposta..."
+},
+{
+"ini_ms": 292000,
+"fim_ms": 311000,
+"texto": "E toda sexta-feira..."
+},
+{
+"ini_ms": 311000,
+"fim_ms": 315000,
+"texto": "E toda sexta-feira ela monta um projeto com a equipe..."
+},
+{
+"ini_ms": 315000,
+"fim_ms": 324000,
+"texto": "E toda sexta-feira..."
+},
+{
+"ini_ms": 324000,
+"fim_ms": 326000,
+"texto": "Ela vai mostrar para a equipe..."
+},
+{
+"ini_ms": 326000,
+"fim_ms": 328000,
+"texto": "O que que evoluiu..."
+},
+{
+"ini_ms": 328000,
+"fim_ms": 329000,
+"texto": "E o que que atrasou..."
+},
+{
+"ini_ms": 329000,
+"fim_ms": 331000,
+"texto": "O motivo pelo qual atrasou..."
+},
+{
+"ini_ms": 343000,
+"fim_ms": 344000,
+"texto": "Quem aprova..."
+},
+{
+"ini_ms": 344000,
+"fim_ms": 345000,
+"texto": "Continua sendo banco..."
+},
+{
+"ini_ms": 345000,
+"fim_ms": 347000,
+"texto": "Nós cuidamos do cliente..."
+},
+{
+"ini_ms": 347000,
+"fim_ms": 348000,
+"texto": "E a IA cuida do processo..."
+},
+{
+"ini_ms": 350000,
+"fim_ms": 351000,
+"texto": "Vamos parar?"
+},
+{
+"ini_ms": 361000,
+"fim_ms": 363000,
+"texto": "Nós ainda estamos num piloto..."
+},
+{
+"ini_ms": 363000,
+"fim_ms": 364000,
+"texto": "Desse modelo..."
+},
+{
+"ini_ms": 364000,
+"fim_ms": 365000,
+"texto": "Mas e aí..."
+},
+{
+"ini_ms": 365000,
+"fim_ms": 367000,
+"texto": "Faz sentido para você cliente..."
+},
+{
+"ini_ms": 367000,
+"fim_ms": 368000,
+"texto": "Ou para você distribuidor?"
+},
+{
+"ini_ms": 373000,
+"fim_ms": 378000,
+"texto": "E me responde aí..."
+},
+{
+"ini_ms": 378000,
+"fim_ms": 380000,
+"texto": "Quanto tempo você já esperou..."
+},
+{
+"ini_ms": 380000,
+"fim_ms": 381000,
+"texto": "Para uma resposta de um banco?"
+}
+]
+}
