@@ -1,6 +1,6 @@
 # Escolha das tomadas · GX010970
 
-Bruto: 9194 quadros (383.5 s). Fica: 2299 quadros (95.9 s) em 37 trechos. Sai: 287.6 s em 38 cortes.
+Bruto: 9194 quadros (383.5 s). Fica: 2307 quadros (96.2 s) em 37 trechos. Sai: 287.2 s em 38 cortes.
 
 ## O que fica (na ordem)
 
@@ -70,5 +70,5 @@ Bruto: 9194 quadros (383.5 s). Fica: 2299 quadros (95.9 s) em 37 trechos. Sai: 2
 | pedido de corte | 1 | 24.6 |
 | ruído + fora do roteiro | 1 | 12.6 |
 | pausa | 20 | 5.7 |
-| fim da gravação | 1 | 2.1 |
+| fim da gravação | 1 | 1.8 |
 | cabeça (antes da 1ª fala) | 1 | 1.3 |

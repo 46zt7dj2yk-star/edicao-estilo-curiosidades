@@ -518,13 +518,13 @@
 "entre": "distribuidor? | E"
 },
 {
-"f0": 9144,
-"n": 50,
-"de_ms": 381381,
+"f0": 9152,
+"n": 42,
+"de_ms": 381715,
 "ate_ms": 383466,
-"tirou_ms": 2085,
+"tirou_ms": 1752,
 "silencio_ms": [
-381381,
+381715,
 383466
 ],
 "sobrou_ms": 220,

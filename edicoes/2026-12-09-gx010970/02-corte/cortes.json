@@ -3,8 +3,8 @@
  "fps": 23.976023976023978,
  "fps_fracao": "24000/1001",
  "quadros_bruto": 9194,
- "quadros_corte": 2299,
- "duracao_corte_ms": 95887,
+ "quadros_corte": 2307,
+ "duracao_corte_ms": 96221,
  "crop": {
   "x0": 0,
   "y0": 0,
@@ -538,13 +538,13 @@
    "entre": "distribuidor? | E"
   },
   {
-   "f0": 9144,
-   "n": 50,
-   "de_ms": 381381,
+   "f0": 9152,
+   "n": 42,
+   "de_ms": 381715,
    "ate_ms": 383466,
-   "tirou_ms": 2085,
+   "tirou_ms": 1752,
    "silencio_ms": [
-    381381,
+    381715,
     383466
    ],
    "sobrou_ms": 220,
@@ -699,7 +699,7 @@
   ],
   [
    9058,
-   9144
+   9152
   ]
  ]
 }

@@ -14,6 +14,7 @@ Uso: python3 02-corte/escolhe.py   → grava 02-corte/manuais.json e 02-corte/es
 import os, json
 AQUI = os.path.dirname(os.path.abspath(__file__)); FD = 1001 / 24.0; NQ = 9194
 PRE, POS = 120, 100
+CAUDA = 450          # sobra depois da última palavra: ele fica parado olhando para a câmera até ≈ 381,9 s e só então estende o braço
 MANTER = [
     (1410, 3490, 'Vê se isso já aconteceu com você.'),
     (15310, 18640, 'Quando um banco dizia não pra você ou não para o seu cliente,'),
@@ -57,7 +58,8 @@ FORA = [
 # trechos mantidos em quadros
 seg = []
 for a, b, _ in MANTER:
-    f0, f1 = max(0, int((a - PRE) // FD)), min(NQ, int(-(-(b + POS) // FD)))
+    pos = CAUDA if (a, b) == MANTER[-1][:2] else POS
+    f0, f1 = max(0, int((a - PRE) // FD)), min(NQ, int(-(-(b + pos) // FD)))
     if seg and f0 - seg[-1][1] < 2: seg[-1][1] = f1
     else: seg.append([f0, f1])
 cortes, p = [], 0

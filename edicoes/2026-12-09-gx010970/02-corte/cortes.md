@@ -1,6 +1,6 @@
 # Corte limpo
 
-Bruto: 9194 quadros (383.47 s) → corte: 2299 quadros (95.89 s). Tirado: 287579 ms em 38 cortes.
+Bruto: 9194 quadros (383.47 s) → corte: 2307 quadros (96.22 s). Tirado: 287246 ms em 38 cortes.
 
 | # | no bruto (s) | silêncio medido (ms) | tirou (ms · quadros) | sobrou (ms) | tipo | entre |
 |---|---|---|---|---|---|---|
@@ -41,4 +41,4 @@ Bruto: 9194 quadros (383.47 s) → corte: 2299 quadros (95.89 s). Tirado: 287579
 | 35 | 363.90–364.28 | 376 | 375 · 9 | 220 | pausa | modelo. | Mas |
 | 36 | 364.95–365.20 | 250 | 250 · 6 | 220 | pausa | aí, | faz |
 | 37 | 368.29–377.79 | 9509 | 9510 · 228 | 220 | leitura do roteiro | distribuidor? | E |
-| 38 | 381.38–383.47 | 2085 | 2085 · 50 | 220 | fim da gravação | banco? | fim · ruído da ida até a câmera para parar de gravar |
+| 38 | 381.71–383.47 | 1751 | 1752 · 42 | 220 | fim da gravação | banco? | fim · ruído da ida até a câmera para parar de gravar |
