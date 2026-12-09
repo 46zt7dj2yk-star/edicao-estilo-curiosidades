@@ -18,3 +18,4 @@ edicoes/**/*.MP4
 edicoes/**/*.npy
 edicoes/**/06-render/*.jpg
 edicoes/**/07-som/
+edicoes/**/*.log
