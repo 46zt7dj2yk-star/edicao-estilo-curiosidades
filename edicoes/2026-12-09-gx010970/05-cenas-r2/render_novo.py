@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """GX010970 (central multibanco com IA) no estilo novo: aproximações que seguem rosto e mãos, legenda sans, palavra-chave grande,
-cenas de apoio em vídeo (Higgsfield), cenas de texto em tela cheia, imagem escura "profissional", voz limpa, efeitos e trilha.
+imagem escura "profissional", voz limpa, efeitos e trilha. As cenas de apoio são um MURAL DE INVESTIGAÇÃO (pedido do apresentador
+em 09/12/2026): fotos presas num quadro de cortiça, barbante, carimbos e bilhetes, com a câmera indo de pista em pista. O motor
+do mural está em mural.py e o que vai nele, em mural_plano.py; os clipes de vídeo e as listas em tela cheia ficaram sem uso.
 
 Parte do render_novo.py do vídeo 3. O que muda por causa deste bruto (uma gravação só, 37 trechos, 17 tomadas):
   - a fonte é o corte em resolução cheia (02-corte/clipe-limpo-hd.mp4, 1520x2704), porque ele aparece longe da câmera;
@@ -11,6 +13,7 @@ Parte do render_novo.py do vídeo 3. O que muda por causa deste bruto (uma grava
   - a cena de lista aceita rótulo, título e selo por item; título de cena de apoio pode ter palavra de saída.
 Uso: python3 05-cenas-r2/render_novo.py [--folha saida.jpg] [--saida arquivo.mp4]"""
 import os, sys, json, subprocess, argparse, wave, bisect
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
@@ -65,24 +68,10 @@ KS = W / SW                                                                     
 # cenas de apoio em vídeo: (1ª palavra, palavra seguinte ao fim, clipe, início dentro do clipe em s,
 #                           [(texto, tamanho, cor, y, palavra em que entra[, palavra em que sai])])
 # se o clipe ainda não existe em 05-imagens/originais, a cena fica no rosto com os mesmos títulos
-OBJ = [
- (7, 20, 'hf4-1-nao.mp4', 0.2, [('o banco dizia', 84, BRANCO, 300, 7), ('NÃO', 240, VERMELHO, 470, 11), ('pra você ou pro seu cliente', 66, BRANCO, 1600, 12)]),
- (29, 40, 'hf4-2-maquinas.mp4', 0.0, [('TRATOR', 112, BRANCO, 270, 31), ('MÁQUINA', 112, BRANCO, 395, 32), ('CAMINHÃO', 112, BRANCO, 520, 33),
-                                      ('na maioria das vezes', 70, BRANCO, 1490, 34), ('FINANCIADO', 150, VERDE, 1620, 39)]),
- (72, 81, 'hf4-3-papelada.mp4', 0.0, [('você repetia', 84, BRANCO, 300, 72), ('TUDO DE NOVO', 150, VERDE, 430, 74), ('em outra instituição financeira', 62, BRANCO, 1600, 77)]),
- (81, 85, 'hf4-4-relogio.mp4', 0.2, [('e o cliente', 84, BRANCO, 300, 81), ('ESPERANDO', 170, VERDE, 440, 84)]),
- (95, 101, 'hf4-5-central.mp4', 0.0, [('uma programação de', 76, BRANCO, 300, 95), ('MULTIBANCOS', 150, VERDE, 430, 99)]),
- (108, 114, 'hf4-5-central.mp4', 2.5, [('vai para', 84, BRANCO, 300, 108), ('TODOS OS BANCOS', 140, VERDE, 430, 111)]),
- (140, 151, 'hf4-6-treino.mp4', 0.0, [('a IA criou um', 84, BRANCO, 300, 140), ('PASSO A PASSO', 150, VERDE, 430, 144), ('com vídeos e cartilhas', 72, BRANCO, 1600, 147)]),
- (176, 188, 'hf4-7-confere.mp4', 0.0, [('a IA confere', 84, BRANCO, 300, 176), ('TODOS OS DOCUMENTOS', 150, VERDE, 430, 179), ('antes de enviar a proposta', 66, BRANCO, 1600, 182)]),
- (248, NW, 'hf4-4-relogio.mp4', 1.8,[('quanto tempo', 90, BRANCO, 300, 248), ('VOCÊ JÁ ESPEROU?', 140, VERDE, 440, 250), ('por uma resposta do banco', 66, BRANCO, 1600, 253)]),
-]
+OBJ = []                                                                           # (os sete clipes pedidos em 04-pedidos-higgsfield.md não foram gerados: o apoio virou o mural)
 CARTAO = []                                                                        # (1ª palavra, palavra seguinte ao fim, linha verde, linha branca, palavra em que a branca entra)
 # lista em tela cheia: (1ª palavra, palavra seguinte ao fim, rótulo, título, [(texto, palavra em que entra, continuação da linha anterior?, selo)])
-LISTA = [
- (40, 51, 'O PROBLEMA', 'CADA BANCO', [('suas regras', 44, False, '1'), ('seus documentos', 46, False, '2'), ('seus sistemas', 49, False, '3')]),
- (188, 209, 'A IA MOSTRA PRA EQUIPE', 'TODA SEXTA', [('o que evoluiu', 197, False, 'ok'), ('o que atrasou', 200, False, 'x'), ('e por que atrasou', 204, False, '?')]),
-]
+LISTA = []
 # palavra-chave grande sobre o rosto: palavra em que entra → (linha pequena, palavra grande, palavra em que sai[, cor])
 CHAVE = {0: ('VÊ SE ISSO JÁ ACONTECEU', 'COM VOCÊ', 7), 20: ('A GENTE COMEÇAVA', 'TUDO DE NOVO', 26),
          53: ('PEGAVA TODO O', 'DOCUMENTO', 57), 57: ('ENVIAVA PRO', 'BANCO', 61), 61: ('ESPERAVA UMA', 'RESPOSTA', 64), 68: ('CASO VIESSE UM', 'NÃO', 72, VERMELHO),
@@ -96,7 +85,11 @@ def gruda(f):
     k = bisect.bisect_right(EMS, f) - 1
     return EMS[k] if k >= 0 and f - EMS[k] <= 8 else f
 def Qf(i): return NQ if i >= NW else gruda(Q(i, -42))
+import mural_plano
+MURAL = [(a, NW if b is None else b) for a, b in mural_plano.TOMADAS]                 # trechos (em palavras) em que a tela é o mural
+MUR = mural_plano.monta(Q, Qf, NW, NQ)
 def cena(f):
+    if MUR.ativo(f): return 'mural', None
     for o in OBJ:
         if Qf(o[0]) <= f < Qf(o[1]): return 'obj', o
     for c in CARTAO:
@@ -110,7 +103,7 @@ def cena(f):
 ALT_REF, BASE_MAX, S_MAX = 345.0, 1.72, 2.05
 def base(f): return float(np.clip(ALT_REF / ALTURA[min(f, NQ - 1)], 1.0, BASE_MAX))
 PRIM_TROCA = {next((i for i in range(NW) if Q(i) >= t - 1), NW - 1) for t in TROCAS}
-FIM_CENA = {o[1] for o in OBJ} | {c[1] for c in CARTAO} | {l[1] for l in LISTA}
+FIM_CENA = {o[1] for o in OBJ} | {c[1] for c in CARTAO} | {l[1] for l in LISTA} | {b for a, b in MURAL}
 PUNCH, niveis, k = [(0, 1.10)], [1.22, 1.10, 1.26, 1.14, 1.20, 1.08], 0
 for i in range(1, NW):
     ini = ws[i - 1]['palavra'][-1] in ',.?!' or wt(i) - ws[i - 1]['fim_ms'] > 320 or i in CHAVE or i in FIM_CENA
@@ -369,6 +362,8 @@ def quadro(f, src):
             if f >= Q(w, -42) and (len(l) < 6 or f < Q(l[5], -42)):
                 a, e = pop(f, Q(w, -42), 4); tx = texto(t, tam, corT, 12 if tam > 100 else 8, 2 if tam > 100 else 0); cola(out, tx, W / 2, y, a, e * cabe(tx))
         return out
+    if tipo == 'mural':
+        out = MUR.quadro(f); legenda(out, f, 1560); return out
     if tipo == 'lista': return cena_lista(f, c)
     if tipo == 'cartao': return cena_cartao(f, c)
     out = (rosto_tratado(src, f) * VINH).astype(np.uint8)
@@ -399,9 +394,24 @@ def som(saida):
     def poe(y, f, g):
         i = int(f * QMS / 1000 * sr); j = min(len(x), i + len(y))
         if 0 <= i < len(x): x[i:j] += (y[:j - i] * g)[:, None]
-    trocas = sorted({Qf(o[0]) for o in OBJ if tem_clipe(o)} | {Qf(o[1]) for o in OBJ if tem_clipe(o)} | {Qf(l[0]) for l in LISTA} | {Qf(l[1]) for l in LISTA} | {Qf(c[0]) for c in CARTAO} | {Qf(c[1]) for c in CARTAO})
+    trocas = sorted({Qf(o[0]) for o in OBJ if tem_clipe(o)} | {Qf(o[1]) for o in OBJ if tem_clipe(o)} | {Qf(l[0]) for l in LISTA} | {Qf(l[1]) for l in LISTA} | {Qf(c[0]) for c in CARTAO} | {Qf(c[1]) for c in CARTAO}
+                    | {Qf(a) for a, b in MURAL} | {Qf(b) for a, b in MURAL})
     for f in trocas:
         if 0 < f < NQ: poe(passagem(), f - 2, 0.05)
+    # sons do mural: alfinete que prende a foto, bilhete colado, carimbo, barbante esticado, marcador riscando e a câmera voando
+    def toque(): k = np.arange(int(sr * 0.07)) / sr; return np.sin(2 * np.pi * (260 - 900 * k) * k) * np.exp(-k * 70) + 0.5 * rng.normal(0, 1, len(k)) * np.exp(-k * 260)
+    def tapa(): k = np.arange(int(sr * 0.06)) / sr; r = np.convolve(rng.normal(0, 1, len(k)), np.ones(10) / 10, mode='same'); return r / np.abs(r).max() * np.exp(-k * 75)
+    def batida(): k = np.arange(int(sr * 0.22)) / sr; return np.sin(2 * np.pi * (95 - 120 * k) * k) * np.exp(-k * 22) + 0.35 * np.convolve(rng.normal(0, 1, len(k)), np.ones(30) / 30, mode='same') * 5 * np.exp(-k * 90)
+    def zip_(d): k = np.arange(int(sr * d)) / sr; r = rng.normal(0, 1, len(k)); y = r - np.convolve(r, np.ones(14) / 14, mode='same'); return y / np.abs(y).max() * np.sin(np.pi * k / d) ** 2 * (0.5 + 0.5 * k / d)
+    def rabisco(d): k = np.arange(int(sr * d)) / sr; r = rng.normal(0, 1, len(k)); y = np.convolve(r - np.convolve(r, np.ones(8) / 8, mode='same'), np.ones(3) / 3, mode='same'); return y / np.abs(y).max() * (0.55 + 0.45 * np.sin(2 * np.pi * 17 * k)) * np.sin(np.pi * k / d) ** 0.6
+    for f, tipo, d in MUR.sons:
+        if not (0 <= f < NQ): continue
+        if tipo == 'pino': poe(toque(), f + 3, 0.13)
+        elif tipo == 'nota': poe(tapa(), f + 2, 0.09)
+        elif tipo == 'carimbo': poe(batida(), f, 0.30)
+        elif tipo == 'fio': poe(zip_(max(0.18, d * QMS / 1000)), f, 0.035)
+        elif tipo == 'risco': poe(rabisco(max(0.16, d * QMS / 1000)), f, 0.035)
+        elif tipo == 'voo': poe(passagem(0.34), f, 0.075)
     for w in CHAVE:
         if cena(Qf(w))[0] == 'rosto': poe(estalo(), Qf(w), 0.14)
     for l in LISTA:
@@ -421,6 +431,7 @@ def main():
         if a.quadros: marcos = [int(x) for x in a.quadros.split(',')]
         else:
             marcos = [Qf(o[0]) + int(0.8 * (Qf(o[1]) - Qf(o[0]))) for o in OBJ] + [Qf(w) + 8 for w in CHAVE] + [Qf(c[0]) + 14 for c in CARTAO] + [Qf(l[1]) - 12 for l in LISTA] + [Qf(l[0]) + 12 for l in LISTA]
+            marcos += [x for a, b in MURAL for x in (Qf(a) + 4, (Qf(a) + Qf(b)) // 2, Qf(b) - 3)] + [t['ch'][k][0] - 4 for t in MUR.tomadas for k in range(1, len(t['ch']))]
             marcos += [0, 30, NQ - 1] + [t + d for t in TROCAS for d in (-1, 0)] + [Q(i) + 6 for i in (86, 116, 153, 171, 226, 238, 246)]
         alvo = sorted(set(min(NQ - 1, max(0, m)) for m in marcos))
     vf = ['-vf', "select='" + '+'.join(f'eq(n,{m})' for m in alvo) + "'", '-vsync', '0'] if alvo else []
