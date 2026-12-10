@@ -79,7 +79,7 @@ def monta(Q, Qf, NW, NQ):
     peca(mu.carimbo('NÃO', 230, seed=3), B[0][0] - 20, B[0][1] + 20, -11, a + 2, 'carimbo', 4)
     pino(L[0], a + 2); pino(L[1], a + 2)
     fio(L[0], L[1], q(73), 14, barriga=0.02)
-    peca(mu.postit(['tudo', 'de novo'], 310, seed=4), 2400, 4290, 4, q(74), 'pop', 5)
+    peca(mu.postit(['tudo', 'de novo'], 310, seed=4), 2390, 4290, 4, q(74), 'pop', 5)
     marc(mu.elipse_mao(B[1][0], B[1][1], 400, 320, 2), q(78), 11, esp=13)
     peca(mu.tira('outra instituição', 46, seed=7), 1800, 4462, -4, q(79), 'pop', 4)
     t1 = Qf(81); foto('cliente', 620, 4010, -3, t1 - 6, 620, 827, parado=True, seed=11)
@@ -92,7 +92,7 @@ def monta(Q, Qf, NW, NQ):
     foto('ia', hx, hy, hr, a + 2, pb=False, pin=mu.P_VERDE, seed=12)
     peca(mu.cartao(640, 250, [(320, 34, 'CENTRAL', 82, 'm'), (320, 128, 'MULTIBANCO', 82, 'm')], seed=9, pin=None), 3080, 4790, -2, q(98))
     marc(mu.risco((2820, 4896), (3340, 4878), 5), q(100), 6, mu.VERDE_M, 12)
-    m.tomada(a, b, [(a, 3105, 4420, 0.92)])
+    m.tomada(a, b, [(a, 3115, 4420, 0.98)])
 
     # ===== M5 · o pedido vai para todos os bancos =====
     a, b = Qf(108), Qf(122); px, py, pr = 2740, 4390, -7
@@ -116,8 +116,8 @@ def monta(Q, Qf, NW, NQ):
     # M7 · passo 2 · durante → passo 3 · toda sexta
     a, b = Qf(176), Qf(209); cabeca(2, 'DURANTE', 1840, a)
     foto('documentos', 1880, 6540, 2, a + 2, pb=False, pin=mu.P_VERDE, seed=14)
-    for k, (dx, dy) in enumerate(((-200, -60), (0, 30), (200, -60))): marc(mu.visto(1880 + dx, 6540 + dy, 62), q(179) + 6 * k, 5, mu.VERDE_M, 17)
-    peca(mu.carimbo('CONFERIDO', 118, mu.VERDE_M, seed=4), 1920, 6800, -8, q(182), 'carimbo', 4)
+    for k, (dx, dy) in enumerate(((-200, -80), (0, 10), (200, -80))): marc(mu.visto(1880 + dx, 6540 + dy, 62), q(179) + 6 * k, 5, mu.VERDE_M, 17)
+    peca(mu.carimbo('CONFERIDO', 100, mu.VERDE_M, seed=4), 1890, 6680, -6, q(182), 'carimbo', 4)
     peca(mu.tira('antes de enviar a proposta', 48, seed=12), 1880, 7060, 2, q(185))
     t3 = Qf(188); cabeca(3, 'TODA SEXTA', 3040, t3 - 6)
     peca(calendario(), 3040, 6400, -2, t3 + 4)
@@ -132,7 +132,7 @@ def monta(Q, Qf, NW, NQ):
     a = Qf(244)
     foto('ampulheta', 380, 5000, -4, a, 400, 533, parado=True, seed=15)
     fixo(mu.postit(['quanto tempo', 'você já', 'esperou?'], 560, seed=11, smax=96), 840, 5120, 3, a)
-    marc(mu.elipse_mao(834, 5274, 236, 76, 7), q(252) + 4, 9, esp=12)
+    marc(mu.elipse_mao(828, 5246, 205, 62, 7), q(252) + 4, 9, esp=12)
     m.tomada(a, NQ + 1, [(a, 1850, 3765, 0.292), (q(250), 620, 4920, 0.94, q(250) - q(248) + 4)])
     m.fecha(); return m
 
