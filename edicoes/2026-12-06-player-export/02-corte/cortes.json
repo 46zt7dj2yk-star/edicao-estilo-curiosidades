@@ -1,0 +1,407 @@
+{
+ "video": "01-bruto/bruto-24.mp4",
+ "fps": 23.976023976023978,
+ "fps_fracao": "24000/1001",
+ "quadros_bruto": 3781,
+ "quadros_corte": 2564,
+ "duracao_corte_ms": 106940,
+ "crop": {
+  "x0": 0,
+  "y0": 0,
+  "w": 1080,
+  "h": 1920
+ },
+ "saida": "1080x1920",
+ "parametros": {
+  "limiar_db": -90.0,
+  "silencio_minimo_ms": 140,
+  "alvo_fim_de_frase_ms": 110,
+  "alvo_meio_ms": 90
+ },
+ "cortes": [
+  {
+   "f0": 1,
+   "n": 400,
+   "de_ms": 42,
+   "ate_ms": 16725,
+   "tirou_ms": 16683,
+   "silencio_ms": [
+    0,
+    16870
+   ],
+   "sobrou_ms": 130,
+   "tipo": "cabeça (preparação antes da fala)",
+   "entre": "início | Depois"
+  },
+  {
+   "f0": 579,
+   "n": 2,
+   "de_ms": 24149,
+   "ate_ms": 24233,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    24080,
+    24280
+   ],
+   "sobrou_ms": 117,
+   "tipo": "fim de frase",
+   "entre": "usando? | ChatGPT,"
+  },
+  {
+   "f0": 635,
+   "n": 4,
+   "de_ms": 26485,
+   "ate_ms": 26652,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    26420,
+    26700
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "GROC, | Cloud"
+  },
+  {
+   "f0": 752,
+   "n": 3,
+   "de_ms": 31365,
+   "ate_ms": 31490,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    31300,
+    31550
+   ],
+   "sobrou_ms": 125,
+   "tipo": "meio de frase",
+   "entre": "modelo | para"
+  },
+  {
+   "f0": 803,
+   "n": 14,
+   "de_ms": 33492,
+   "ate_ms": 34076,
+   "tirou_ms": 584,
+   "silencio_ms": [
+    33440,
+    34120
+   ],
+   "sobrou_ms": 96,
+   "tipo": "meio de frase",
+   "entre": "conceito | e"
+  },
+  {
+   "f0": 836,
+   "n": 10,
+   "de_ms": 34868,
+   "ate_ms": 35285,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    34800,
+    35340
+   ],
+   "sobrou_ms": 123,
+   "tipo": "meio de frase",
+   "entre": "porquê | Nós"
+  },
+  {
+   "f0": 941,
+   "n": 3,
+   "de_ms": 39248,
+   "ate_ms": 39373,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    39190,
+    39460
+   ],
+   "sobrou_ms": 145,
+   "tipo": "fim de frase",
+   "entre": "isso? | É"
+  },
+  {
+   "f0": 966,
+   "n": 10,
+   "de_ms": 40290,
+   "ate_ms": 40707,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    40250,
+    40760
+   ],
+   "sobrou_ms": 93,
+   "tipo": "meio de frase",
+   "entre": "ferramenta | que"
+  },
+  {
+   "f0": 1039,
+   "n": 5,
+   "de_ms": 43335,
+   "ate_ms": 43544,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    43280,
+    43580
+   ],
+   "sobrou_ms": 91,
+   "tipo": "meio de frase",
+   "entre": "serviço | da"
+  },
+  {
+   "f0": 1221,
+   "n": 14,
+   "de_ms": 50926,
+   "ate_ms": 51510,
+   "tirou_ms": 584,
+   "silencio_ms": [
+    50890,
+    51570
+   ],
+   "sobrou_ms": 96,
+   "tipo": "meio de frase",
+   "entre": "meta, | eu"
+  },
+  {
+   "f0": 1314,
+   "n": 2,
+   "de_ms": 54805,
+   "ate_ms": 54888,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    54750,
+    54930
+   ],
+   "sobrou_ms": 97,
+   "tipo": "meio de frase",
+   "entre": "nossa | e"
+  },
+  {
+   "f0": 1351,
+   "n": 5,
+   "de_ms": 56348,
+   "ate_ms": 56556,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    56290,
+    56590
+   ],
+   "sobrou_ms": 91,
+   "tipo": "meio de frase",
+   "entre": "VPS | E"
+  },
+  {
+   "f0": 1523,
+   "n": 13,
+   "de_ms": 63522,
+   "ate_ms": 64064,
+   "tirou_ms": 542,
+   "silencio_ms": [
+    63490,
+    64130
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "Primeiro, | hoje"
+  },
+  {
+   "f0": 1661,
+   "n": 3,
+   "de_ms": 69278,
+   "ate_ms": 69403,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    69250,
+    69470
+   ],
+   "sobrou_ms": 95,
+   "tipo": "meio de frase",
+   "entre": "contexto | Porque"
+  },
+  {
+   "f0": 1951,
+   "n": 4,
+   "de_ms": 81373,
+   "ate_ms": 81540,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    81320,
+    81590
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "só, | você"
+  },
+  {
+   "f0": 2193,
+   "n": 5,
+   "de_ms": 91466,
+   "ate_ms": 91675,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    91430,
+    91750
+   ],
+   "sobrou_ms": 111,
+   "tipo": "meio de frase",
+   "entre": "importantes | E"
+  },
+  {
+   "f0": 2325,
+   "n": 597,
+   "de_ms": 96972,
+   "ate_ms": 121872,
+   "tirou_ms": 24900,
+   "silencio_ms": [
+    96990,
+    121920
+   ],
+   "sobrou_ms": 110,
+   "tipo": "erro de gravação",
+   "entre": "source | E · “E agora, mais um pouco para frente…”, “Corta essa parte, vamos voltar”, “E o que isso traz…”, “Corta essa, vamos voltar”"
+  },
+  {
+   "f0": 3090,
+   "n": 2,
+   "de_ms": 128879,
+   "ate_ms": 128962,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    128820,
+    129000
+   ],
+   "sobrou_ms": 97,
+   "tipo": "meio de frase",
+   "entre": "diferente | Que"
+  },
+  {
+   "f0": 3181,
+   "n": 4,
+   "de_ms": 132674,
+   "ate_ms": 132841,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    132610,
+    132870
+   ],
+   "sobrou_ms": 93,
+   "tipo": "meio de frase",
+   "entre": "configurar | a"
+  },
+  {
+   "f0": 3285,
+   "n": 81,
+   "de_ms": 137012,
+   "ate_ms": 140390,
+   "tirou_ms": 3378,
+   "silencio_ms": [
+    137010,
+    140400
+   ],
+   "sobrou_ms": 110,
+   "tipo": "erro de gravação",
+   "entre": "artificial | Essa · “E aí foi o que esse tempo talvez seja” (recomeço)"
+  },
+  {
+   "f0": 3505,
+   "n": 2,
+   "de_ms": 146188,
+   "ate_ms": 146271,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    146120,
+    146310
+   ],
+   "sobrou_ms": 107,
+   "tipo": "meio de frase",
+   "entre": "Mas | que"
+  }
+ ],
+ "segmentos_quadros": [
+  [
+   0,
+   1
+  ],
+  [
+   401,
+   579
+  ],
+  [
+   581,
+   635
+  ],
+  [
+   639,
+   752
+  ],
+  [
+   755,
+   803
+  ],
+  [
+   817,
+   836
+  ],
+  [
+   846,
+   941
+  ],
+  [
+   944,
+   966
+  ],
+  [
+   976,
+   1039
+  ],
+  [
+   1044,
+   1221
+  ],
+  [
+   1235,
+   1314
+  ],
+  [
+   1316,
+   1351
+  ],
+  [
+   1356,
+   1523
+  ],
+  [
+   1536,
+   1661
+  ],
+  [
+   1664,
+   1951
+  ],
+  [
+   1955,
+   2193
+  ],
+  [
+   2198,
+   2325
+  ],
+  [
+   2922,
+   3090
+  ],
+  [
+   3092,
+   3181
+  ],
+  [
+   3185,
+   3285
+  ],
+  [
+   3366,
+   3505
+  ],
+  [
+   3507,
+   3781
+  ]
+ ]
+}

@@ -1,0 +1,1343 @@
+{
+ "video": "01-bruto/bruto-24.mp4",
+ "fps": 23.976023976023978,
+ "fps_fracao": "24000/1001",
+ "quadros_bruto": 3051,
+ "quadros_corte": 2640,
+ "duracao_corte_ms": 110110,
+ "crop": {
+  "x0": 0,
+  "y0": 0,
+  "w": 1080,
+  "h": 1920
+ },
+ "saida": "1080x1920",
+ "parametros": {
+  "limiar_db": -40.0,
+  "silencio_minimo_ms": 140,
+  "alvo_fim_de_frase_ms": 110,
+  "alvo_meio_ms": 90
+ },
+ "cortes": [
+  {
+   "f0": 56,
+   "n": 1,
+   "de_ms": 2336,
+   "ate_ms": 2377,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    2290,
+    2430
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "sabe, | essa"
+  },
+  {
+   "f0": 78,
+   "n": 6,
+   "de_ms": 3253,
+   "ate_ms": 3503,
+   "tirou_ms": 250,
+   "silencio_ms": [
+    3200,
+    3550
+   ],
+   "sobrou_ms": 100,
+   "tipo": "meio de frase",
+   "entre": "sabe, | essa"
+  },
+  {
+   "f0": 152,
+   "n": 4,
+   "de_ms": 6340,
+   "ate_ms": 6506,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    6290,
+    6580
+   ],
+   "sobrou_ms": 123,
+   "tipo": "meio de frase",
+   "entre": "máquinas | do"
+  },
+  {
+   "f0": 159,
+   "n": 10,
+   "de_ms": 6632,
+   "ate_ms": 7049,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    6590,
+    7110
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "máquinas | do"
+  },
+  {
+   "f0": 223,
+   "n": 2,
+   "de_ms": 9301,
+   "ate_ms": 9384,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    9240,
+    9430
+   ],
+   "sobrou_ms": 107,
+   "tipo": "meio de frase",
+   "entre": "Bauma, | ela"
+  },
+  {
+   "f0": 233,
+   "n": 4,
+   "de_ms": 9718,
+   "ate_ms": 9885,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    9660,
+    9920
+   ],
+   "sobrou_ms": 93,
+   "tipo": "meio de frase",
+   "entre": "Bauma, | ela"
+  },
+  {
+   "f0": 304,
+   "n": 1,
+   "de_ms": 12679,
+   "ate_ms": 12721,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    12610,
+    12770
+   ],
+   "sobrou_ms": 118,
+   "tipo": "meio de frase",
+   "entre": "Alemanha, | e"
+  },
+  {
+   "f0": 414,
+   "n": 8,
+   "de_ms": 17267,
+   "ate_ms": 17601,
+   "tirou_ms": 334,
+   "silencio_ms": [
+    17200,
+    17630
+   ],
+   "sobrou_ms": 96,
+   "tipo": "meio de frase",
+   "entre": "uma | feira"
+  },
+  {
+   "f0": 448,
+   "n": 5,
+   "de_ms": 18685,
+   "ate_ms": 18894,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    18620,
+    18940
+   ],
+   "sobrou_ms": 111,
+   "tipo": "meio de frase",
+   "entre": "feira | com"
+  },
+  {
+   "f0": 474,
+   "n": 1,
+   "de_ms": 19770,
+   "ate_ms": 19811,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    19720,
+    19860
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "tanta | presença"
+  },
+  {
+   "f0": 519,
+   "n": 13,
+   "de_ms": 21647,
+   "ate_ms": 22189,
+   "tirou_ms": 542,
+   "silencio_ms": [
+    21560,
+    22250
+   ],
+   "sobrou_ms": 148,
+   "tipo": "fim de frase",
+   "entre": "brasileiros. | Isso"
+  },
+  {
+   "f0": 572,
+   "n": 21,
+   "de_ms": 23857,
+   "ate_ms": 24733,
+   "tirou_ms": 876,
+   "silencio_ms": [
+    23810,
+    24800
+   ],
+   "sobrou_ms": 114,
+   "tipo": "meio de frase",
+   "entre": "nós | e"
+  },
+  {
+   "f0": 615,
+   "n": 4,
+   "de_ms": 25651,
+   "ate_ms": 25817,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    25570,
+    25860
+   ],
+   "sobrou_ms": 123,
+   "tipo": "meio de frase",
+   "entre": "eu | tenho"
+  },
+  {
+   "f0": 696,
+   "n": 10,
+   "de_ms": 29029,
+   "ate_ms": 29446,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    28970,
+    29510
+   ],
+   "sobrou_ms": 123,
+   "tipo": "meio de frase",
+   "entre": "reuniões | que"
+  },
+  {
+   "f0": 720,
+   "n": 4,
+   "de_ms": 30030,
+   "ate_ms": 30197,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    29970,
+    30240
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "fiz | com"
+  },
+  {
+   "f0": 730,
+   "n": 1,
+   "de_ms": 30447,
+   "ate_ms": 30489,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    30380,
+    30540
+   ],
+   "sobrou_ms": 118,
+   "tipo": "meio de frase",
+   "entre": "fiz | com"
+  },
+  {
+   "f0": 769,
+   "n": 7,
+   "de_ms": 32074,
+   "ate_ms": 32366,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    32000,
+    32410
+   ],
+   "sobrou_ms": 118,
+   "tipo": "meio de frase",
+   "entre": "da | XCMG"
+  },
+  {
+   "f0": 879,
+   "n": 1,
+   "de_ms": 36662,
+   "ate_ms": 36703,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    36610,
+    36760
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "importante | da"
+  },
+  {
+   "f0": 884,
+   "n": 7,
+   "de_ms": 36870,
+   "ate_ms": 37162,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    36790,
+    37210
+   ],
+   "sobrou_ms": 128,
+   "tipo": "meio de frase",
+   "entre": "importante | da"
+  },
+  {
+   "f0": 957,
+   "n": 1,
+   "de_ms": 39915,
+   "ate_ms": 39957,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    39840,
+    39990
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "China, | que"
+  },
+  {
+   "f0": 970,
+   "n": 1,
+   "de_ms": 40457,
+   "ate_ms": 40499,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    40400,
+    40560
+   ],
+   "sobrou_ms": 118,
+   "tipo": "meio de frase",
+   "entre": "China, | que"
+  },
+  {
+   "f0": 974,
+   "n": 1,
+   "de_ms": 40624,
+   "ate_ms": 40666,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    40590,
+    40730
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "China, | que"
+  },
+  {
+   "f0": 1042,
+   "n": 4,
+   "de_ms": 43460,
+   "ate_ms": 43627,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    43410,
+    43690
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "os | chineses"
+  },
+  {
+   "f0": 1110,
+   "n": 1,
+   "de_ms": 46296,
+   "ate_ms": 46338,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    46250,
+    46400
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "específico | está"
+  },
+  {
+   "f0": 1118,
+   "n": 1,
+   "de_ms": 46630,
+   "ate_ms": 46672,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    46560,
+    46700
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "específico | está"
+  },
+  {
+   "f0": 1130,
+   "n": 4,
+   "de_ms": 47130,
+   "ate_ms": 47297,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    47070,
+    47330
+   ],
+   "sobrou_ms": 93,
+   "tipo": "meio de frase",
+   "entre": "específico | está"
+  },
+  {
+   "f0": 1175,
+   "n": 2,
+   "de_ms": 49007,
+   "ate_ms": 49091,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    48950,
+    49180
+   ],
+   "sobrou_ms": 147,
+   "tipo": "fim de frase",
+   "entre": "brasileiro. | A"
+  },
+  {
+   "f0": 1184,
+   "n": 1,
+   "de_ms": 49383,
+   "ate_ms": 49424,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    49340,
+    49500
+   ],
+   "sobrou_ms": 118,
+   "tipo": "fim de frase",
+   "entre": "brasileiro. | A"
+  },
+  {
+   "f0": 1279,
+   "n": 1,
+   "de_ms": 53345,
+   "ate_ms": 53387,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    53290,
+    53450
+   ],
+   "sobrou_ms": 118,
+   "tipo": "meio de frase",
+   "entre": "apenas | atendendo"
+  },
+  {
+   "f0": 1345,
+   "n": 3,
+   "de_ms": 56098,
+   "ate_ms": 56223,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    56030,
+    56250
+   ],
+   "sobrou_ms": 95,
+   "tipo": "meio de frase",
+   "entre": "interno | e"
+  },
+  {
+   "f0": 1357,
+   "n": 5,
+   "de_ms": 56598,
+   "ate_ms": 56807,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    56530,
+    56850
+   ],
+   "sobrou_ms": 111,
+   "tipo": "meio de frase",
+   "entre": "interno | e"
+  },
+  {
+   "f0": 1385,
+   "n": 7,
+   "de_ms": 57766,
+   "ate_ms": 58058,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    57730,
+    58130
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "e | de"
+  },
+  {
+   "f0": 1469,
+   "n": 4,
+   "de_ms": 61270,
+   "ate_ms": 61436,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    61220,
+    61500
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "mais | na"
+  },
+  {
+   "f0": 1527,
+   "n": 3,
+   "de_ms": 63689,
+   "ate_ms": 63814,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    63630,
+    63870
+   ],
+   "sobrou_ms": 115,
+   "tipo": "meio de frase",
+   "entre": "em | exportações"
+  },
+  {
+   "f0": 1578,
+   "n": 10,
+   "de_ms": 65816,
+   "ate_ms": 66233,
+   "tirou_ms": 417,
+   "silencio_ms": [
+    65740,
+    66270
+   ],
+   "sobrou_ms": 113,
+   "tipo": "meio de frase",
+   "entre": "equipamentos | e"
+  },
+  {
+   "f0": 1691,
+   "n": 36,
+   "de_ms": 70529,
+   "ate_ms": 72030,
+   "tirou_ms": 1501,
+   "silencio_ms": [
+    70480,
+    72120
+   ],
+   "sobrou_ms": 139,
+   "tipo": "fim de frase",
+   "entre": "mundo. | E"
+  },
+  {
+   "f0": 1740,
+   "n": 5,
+   "de_ms": 72572,
+   "ate_ms": 72781,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    72530,
+    72850
+   ],
+   "sobrou_ms": 111,
+   "tipo": "meio de frase",
+   "entre": "sabe | o"
+  },
+  {
+   "f0": 1781,
+   "n": 18,
+   "de_ms": 74283,
+   "ate_ms": 75033,
+   "tirou_ms": 751,
+   "silencio_ms": [
+    74220,
+    75090
+   ],
+   "sobrou_ms": 119,
+   "tipo": "fim de frase",
+   "entre": "sabendo? | Que"
+  },
+  {
+   "f0": 1817,
+   "n": 7,
+   "de_ms": 75784,
+   "ate_ms": 76076,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    75750,
+    76150
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "hoje | a"
+  },
+  {
+   "f0": 1849,
+   "n": 2,
+   "de_ms": 77119,
+   "ate_ms": 77202,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    77040,
+    77250
+   ],
+   "sobrou_ms": 127,
+   "tipo": "meio de frase",
+   "entre": "já | representa"
+  },
+  {
+   "f0": 1854,
+   "n": 1,
+   "de_ms": 77327,
+   "ate_ms": 77369,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    77270,
+    77410
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "já | representa"
+  },
+  {
+   "f0": 1857,
+   "n": 9,
+   "de_ms": 77452,
+   "ate_ms": 77828,
+   "tirou_ms": 375,
+   "silencio_ms": [
+    77420,
+    77900
+   ],
+   "sobrou_ms": 105,
+   "tipo": "meio de frase",
+   "entre": "já | representa"
+  },
+  {
+   "f0": 1979,
+   "n": 9,
+   "de_ms": 82541,
+   "ate_ms": 82916,
+   "tirou_ms": 375,
+   "silencio_ms": [
+    82490,
+    82960
+   ],
+   "sobrou_ms": 95,
+   "tipo": "meio de frase",
+   "entre": "faturado | equipamentos"
+  },
+  {
+   "f0": 2011,
+   "n": 5,
+   "de_ms": 83875,
+   "ate_ms": 84084,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    83790,
+    84130
+   ],
+   "sobrou_ms": 131,
+   "tipo": "meio de frase",
+   "entre": "equipamentos | de"
+  },
+  {
+   "f0": 2052,
+   "n": 18,
+   "de_ms": 85585,
+   "ate_ms": 86336,
+   "tirou_ms": 751,
+   "silencio_ms": [
+    85530,
+    86400
+   ],
+   "sobrou_ms": 119,
+   "tipo": "meio de frase",
+   "entre": "exportação, | ou"
+  },
+  {
+   "f0": 2085,
+   "n": 13,
+   "de_ms": 86962,
+   "ate_ms": 87504,
+   "tirou_ms": 542,
+   "silencio_ms": [
+    86900,
+    87570
+   ],
+   "sobrou_ms": 128,
+   "tipo": "meio de frase",
+   "entre": "seja, | esse"
+  },
+  {
+   "f0": 2111,
+   "n": 4,
+   "de_ms": 88046,
+   "ate_ms": 88213,
+   "tirou_ms": 167,
+   "silencio_ms": [
+    87980,
+    88250
+   ],
+   "sobrou_ms": 103,
+   "tipo": "meio de frase",
+   "entre": "talvez | seja"
+  },
+  {
+   "f0": 2153,
+   "n": 1,
+   "de_ms": 89798,
+   "ate_ms": 89840,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    89720,
+    89890
+   ],
+   "sobrou_ms": 128,
+   "tipo": "meio de frase",
+   "entre": "em | toda"
+  },
+  {
+   "f0": 2194,
+   "n": 14,
+   "de_ms": 91508,
+   "ate_ms": 92092,
+   "tirou_ms": 584,
+   "silencio_ms": [
+    91460,
+    92140
+   ],
+   "sobrou_ms": 96,
+   "tipo": "meio de frase",
+   "entre": "que | a"
+  },
+  {
+   "f0": 2216,
+   "n": 5,
+   "de_ms": 92426,
+   "ate_ms": 92634,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    92360,
+    92670
+   ],
+   "sobrou_ms": 101,
+   "tipo": "meio de frase",
+   "entre": "a | exportação"
+  },
+  {
+   "f0": 2249,
+   "n": 8,
+   "de_ms": 93802,
+   "ate_ms": 94136,
+   "tirou_ms": 334,
+   "silencio_ms": [
+    93740,
+    94180
+   ],
+   "sobrou_ms": 106,
+   "tipo": "meio de frase",
+   "entre": "é | mais"
+  },
+  {
+   "f0": 2275,
+   "n": 5,
+   "de_ms": 94886,
+   "ate_ms": 95095,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    94850,
+    95160
+   ],
+   "sobrou_ms": 101,
+   "tipo": "meio de frase",
+   "entre": "mais | importante"
+  },
+  {
+   "f0": 2301,
+   "n": 3,
+   "de_ms": 95971,
+   "ate_ms": 96096,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    95910,
+    96150
+   ],
+   "sobrou_ms": 115,
+   "tipo": "meio de frase",
+   "entre": "importante | que"
+  },
+  {
+   "f0": 2327,
+   "n": 6,
+   "de_ms": 97055,
+   "ate_ms": 97306,
+   "tirou_ms": 250,
+   "silencio_ms": [
+    97010,
+    97380
+   ],
+   "sobrou_ms": 120,
+   "tipo": "fim de frase",
+   "entre": "interno. | E"
+  },
+  {
+   "f0": 2337,
+   "n": 7,
+   "de_ms": 97472,
+   "ate_ms": 97764,
+   "tirou_ms": 292,
+   "silencio_ms": [
+    97390,
+    97810
+   ],
+   "sobrou_ms": 128,
+   "tipo": "fim de frase",
+   "entre": "interno. | E"
+  },
+  {
+   "f0": 2355,
+   "n": 5,
+   "de_ms": 98223,
+   "ate_ms": 98432,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    98170,
+    98490
+   ],
+   "sobrou_ms": 111,
+   "tipo": "meio de frase",
+   "entre": "essa | visão"
+  },
+  {
+   "f0": 2405,
+   "n": 11,
+   "de_ms": 100309,
+   "ate_ms": 100767,
+   "tirou_ms": 459,
+   "silencio_ms": [
+    100230,
+    100810
+   ],
+   "sobrou_ms": 121,
+   "tipo": "meio de frase",
+   "entre": "XCMG, | tem"
+  },
+  {
+   "f0": 2468,
+   "n": 18,
+   "de_ms": 102936,
+   "ate_ms": 103687,
+   "tirou_ms": 751,
+   "silencio_ms": [
+    102890,
+    103750
+   ],
+   "sobrou_ms": 109,
+   "tipo": "meio de frase",
+   "entre": "esse | mesmo"
+  },
+  {
+   "f0": 2525,
+   "n": 14,
+   "de_ms": 105314,
+   "ate_ms": 105897,
+   "tirou_ms": 584,
+   "silencio_ms": [
+    105270,
+    105970
+   ],
+   "sobrou_ms": 116,
+   "tipo": "meio de frase",
+   "entre": "e | isso"
+  },
+  {
+   "f0": 2611,
+   "n": 2,
+   "de_ms": 108900,
+   "ate_ms": 108984,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    108840,
+    109030
+   ],
+   "sobrou_ms": 107,
+   "tipo": "meio de frase",
+   "entre": "que | esses"
+  },
+  {
+   "f0": 2655,
+   "n": 1,
+   "de_ms": 110736,
+   "ate_ms": 110777,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    110700,
+    110850
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "em | desenvolver"
+  },
+  {
+   "f0": 2715,
+   "n": 1,
+   "de_ms": 113238,
+   "ate_ms": 113280,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    113160,
+    113340
+   ],
+   "sobrou_ms": 138,
+   "tipo": "fim de frase",
+   "entre": "país. | O"
+  },
+  {
+   "f0": 2721,
+   "n": 2,
+   "de_ms": 113488,
+   "ate_ms": 113572,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    113440,
+    113620
+   ],
+   "sobrou_ms": 97,
+   "tipo": "meio de frase",
+   "entre": "O | quanto"
+  },
+  {
+   "f0": 2741,
+   "n": 2,
+   "de_ms": 114323,
+   "ate_ms": 114406,
+   "tirou_ms": 83,
+   "silencio_ms": [
+    114270,
+    114450
+   ],
+   "sobrou_ms": 97,
+   "tipo": "meio de frase",
+   "entre": "de | mercado"
+  },
+  {
+   "f0": 2785,
+   "n": 6,
+   "de_ms": 116158,
+   "ate_ms": 116408,
+   "tirou_ms": 250,
+   "silencio_ms": [
+    116110,
+    116480
+   ],
+   "sobrou_ms": 120,
+   "tipo": "meio de frase",
+   "entre": "entendem | que"
+  },
+  {
+   "f0": 2798,
+   "n": 1,
+   "de_ms": 116700,
+   "ate_ms": 116742,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    116640,
+    116780
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "aqui | nós"
+  },
+  {
+   "f0": 2805,
+   "n": 1,
+   "de_ms": 116992,
+   "ate_ms": 117034,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    116930,
+    117070
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "nós | podemos"
+  },
+  {
+   "f0": 2865,
+   "n": 5,
+   "de_ms": 119494,
+   "ate_ms": 119703,
+   "tirou_ms": 209,
+   "silencio_ms": [
+    119420,
+    119770
+   ],
+   "sobrou_ms": 141,
+   "tipo": "fim de frase",
+   "entre": "deles. | Aí"
+  },
+  {
+   "f0": 2873,
+   "n": 1,
+   "de_ms": 119828,
+   "ate_ms": 119870,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    119780,
+    119950
+   ],
+   "sobrou_ms": 128,
+   "tipo": "fim de frase",
+   "entre": "deles. | Aí"
+  },
+  {
+   "f0": 2893,
+   "n": 1,
+   "de_ms": 120662,
+   "ate_ms": 120704,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    120600,
+    120750
+   ],
+   "sobrou_ms": 108,
+   "tipo": "meio de frase",
+   "entre": "saber | o"
+  },
+  {
+   "f0": 2956,
+   "n": 1,
+   "de_ms": 123290,
+   "ate_ms": 123332,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    123230,
+    123370
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "e | o"
+  },
+  {
+   "f0": 2959,
+   "n": 1,
+   "de_ms": 123415,
+   "ate_ms": 123457,
+   "tirou_ms": 42,
+   "silencio_ms": [
+    123380,
+    123520
+   ],
+   "sobrou_ms": 98,
+   "tipo": "meio de frase",
+   "entre": "e | o"
+  },
+  {
+   "f0": 3032,
+   "n": 3,
+   "de_ms": 126460,
+   "ate_ms": 126585,
+   "tirou_ms": 125,
+   "silencio_ms": [
+    126410,
+    126650
+   ],
+   "sobrou_ms": 115,
+   "tipo": "fim de frase",
+   "entre": "eles. | "
+  }
+ ],
+ "segmentos_quadros": [
+  [
+   0,
+   56
+  ],
+  [
+   57,
+   78
+  ],
+  [
+   84,
+   152
+  ],
+  [
+   156,
+   159
+  ],
+  [
+   169,
+   223
+  ],
+  [
+   225,
+   233
+  ],
+  [
+   237,
+   304
+  ],
+  [
+   305,
+   414
+  ],
+  [
+   422,
+   448
+  ],
+  [
+   453,
+   474
+  ],
+  [
+   475,
+   519
+  ],
+  [
+   532,
+   572
+  ],
+  [
+   593,
+   615
+  ],
+  [
+   619,
+   696
+  ],
+  [
+   706,
+   720
+  ],
+  [
+   724,
+   730
+  ],
+  [
+   731,
+   769
+  ],
+  [
+   776,
+   879
+  ],
+  [
+   880,
+   884
+  ],
+  [
+   891,
+   957
+  ],
+  [
+   958,
+   970
+  ],
+  [
+   971,
+   974
+  ],
+  [
+   975,
+   1042
+  ],
+  [
+   1046,
+   1110
+  ],
+  [
+   1111,
+   1118
+  ],
+  [
+   1119,
+   1130
+  ],
+  [
+   1134,
+   1175
+  ],
+  [
+   1177,
+   1184
+  ],
+  [
+   1185,
+   1279
+  ],
+  [
+   1280,
+   1345
+  ],
+  [
+   1348,
+   1357
+  ],
+  [
+   1362,
+   1385
+  ],
+  [
+   1392,
+   1469
+  ],
+  [
+   1473,
+   1527
+  ],
+  [
+   1530,
+   1578
+  ],
+  [
+   1588,
+   1691
+  ],
+  [
+   1727,
+   1740
+  ],
+  [
+   1745,
+   1781
+  ],
+  [
+   1799,
+   1817
+  ],
+  [
+   1824,
+   1849
+  ],
+  [
+   1851,
+   1854
+  ],
+  [
+   1855,
+   1857
+  ],
+  [
+   1866,
+   1979
+  ],
+  [
+   1988,
+   2011
+  ],
+  [
+   2016,
+   2052
+  ],
+  [
+   2070,
+   2085
+  ],
+  [
+   2098,
+   2111
+  ],
+  [
+   2115,
+   2153
+  ],
+  [
+   2154,
+   2194
+  ],
+  [
+   2208,
+   2216
+  ],
+  [
+   2221,
+   2249
+  ],
+  [
+   2257,
+   2275
+  ],
+  [
+   2280,
+   2301
+  ],
+  [
+   2304,
+   2327
+  ],
+  [
+   2333,
+   2337
+  ],
+  [
+   2344,
+   2355
+  ],
+  [
+   2360,
+   2405
+  ],
+  [
+   2416,
+   2468
+  ],
+  [
+   2486,
+   2525
+  ],
+  [
+   2539,
+   2611
+  ],
+  [
+   2613,
+   2655
+  ],
+  [
+   2656,
+   2715
+  ],
+  [
+   2716,
+   2721
+  ],
+  [
+   2723,
+   2741
+  ],
+  [
+   2743,
+   2785
+  ],
+  [
+   2791,
+   2798
+  ],
+  [
+   2799,
+   2805
+  ],
+  [
+   2806,
+   2865
+  ],
+  [
+   2870,
+   2873
+  ],
+  [
+   2874,
+   2893
+  ],
+  [
+   2894,
+   2956
+  ],
+  [
+   2957,
+   2959
+  ],
+  [
+   2960,
+   3032
+  ],
+  [
+   3035,
+   3051
+  ]
+ ]
+}

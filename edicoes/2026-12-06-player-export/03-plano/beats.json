@@ -1,0 +1,1041 @@
+{
+ "titulo": "Por que a nossa IA é open source",
+ "clipe": "clipe-painel.mp4",
+ "fonte": "player_export.MP4 (1080x1920, 60 fps, 157,7 s) → corte limpo 1080x1920, 106,9 s, 23,976 fps",
+ "estilo": "Estilo próprio, o mesmo dos dois últimos vídeos",
+ "duracao_ms": 106940,
+ "referencia": {
+  "rosto_pct": [
+   0,
+   100
+  ],
+  "cortes_10s": [
+   0,
+   99
+  ]
+ },
+ "perfil_padrao": "verde",
+ "rodada": 1,
+ "beats": [
+  {
+   "n": 1,
+   "ini": 0,
+   "fim": 2855,
+   "tipo": "gancho",
+   "fala": "Depois do dia de ontem, veio uma galera me perguntando assim",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“VEIO UMA GALERA” em branco e “ME PERGUNTANDO” em destaque, embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “a pergunta que mais recebi” em tela cheia.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ini": 2855,
+   "fim": 7578,
+   "tipo": "pergunta",
+   "fala": "Qual inteligência artificial vocês estão usando?",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "A pergunta em frase grande: “QUAL INTELIGÊNCIA ARTIFICIAL VOCÊS ESTÃO USANDO?”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "A pergunta em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“QUAL IA?” gigante por trás de você.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ini": 7578,
+   "fim": 11464,
+   "tipo": "lista de 3 nomes",
+   "fala": "ChatGPT, Grok, Claude",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com os três nomes entrando um a um, na palavra de cada um: “ChatGPT”, “Grok”, “Claude”, cada um com uma interrogação. Só os nomes escritos, sem logotipo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Os três nomes como título em fundo escuro, um por vez.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ini": 11464,
+   "fim": 17398,
+   "tipo": "anúncio",
+   "fala": "e eu vou explicar o modelo para vocês entenderem o conceito e o porquê",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“O CONCEITO” em branco e “E O PORQUÊ” em destaque, embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “VOU EXPLICAR O MODELO”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ini": 17398,
+   "fim": 20608,
+   "tipo": "decisão (termo novo)",
+   "fala": "Nós tomamos uma decisão de fazê-la open source",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“OPEN SOURCE” gigante por trás de você, em duas linhas.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“a nossa decisão:” pequeno e “OPEN SOURCE” grande.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“OPEN SOURCE” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ini": 20608,
+   "fim": 21293,
+   "tipo": "pergunta curta",
+   "fala": "O que é isso?",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“O QUE É ISSO?” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "A pergunta em frase grande sobre o rosto escurecido.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ini": 21293,
+   "fim": 24873,
+   "tipo": "explicação",
+   "fala": "É uma ferramenta que ao invés de utilizar esse serviço",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com o desenho de um servidor e a etiqueta “SERVIÇO DE TERCEIROS”.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, corredor de data center; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ini": 24873,
+   "fim": 32538,
+   "tipo": "exemplos de donos",
+   "fala": "da estrutura de um Anthropic que é a dona da Claude Desse próprio novo que saiu da meta,",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com dois cartões entrando na palavra de cada um: “Anthropic · dona do Claude” e “Meta”, sob o título “a estrutura é deles”. Só nomes escritos, sem logotipo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, um data center enorme visto de fora (vídeo gerado); você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ini": 32538,
+   "fim": 37203,
+   "tipo": "a nossa escolha",
+   "fala": "eu vou utilizar uma estrutura interna nossa e por isso da VPS",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, o corredor de servidores (reaproveito o clipe do vídeo anterior, sem custo); você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“estrutura interna” pequeno e “VPS” grande.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com um servidor e a etiqueta “NOSSO”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ini": 37203,
+   "fim": 43458,
+   "tipo": "pergunta",
+   "fala": "E o que nós temos de ganho em relação a essa inteligência artificial nossa?",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “O QUE A GENTE GANHA COM ISSO?”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“O QUE A GENTE GANHA?” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "ini": 43458,
+   "fim": 49118,
+   "tipo": "ideia central",
+   "fala": "Primeiro, hoje no mundo da inteligência artificial o que é importante mesmo é o contexto",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“CONTEXTO” gigante por trás de você, entrando na palavra.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“o que importa mesmo:” pequeno e “CONTEXTO” grande.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "ini": 49118,
+   "fim": 56744,
+   "tipo": "mecanismo",
+   "fala": "Porque todas as inteligências sabem conduzir os processos de acordo com uma base de material que ela pega Como se fosse na internet",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara: um bloco “INTERNET” em cima e três caixas iguais de IA embaixo, com as linhas se ligando uma a uma. Título “todas aprendem da mesma base”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, vídeo gerado de uma rede de luzes ligando pontos; você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "ini": 56744,
+   "fim": 60113,
+   "tipo": "virada",
+   "fala": "Mas o contexto da sua empresa só você tem",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “O CONTEXTO DA SUA EMPRESA SÓ VOCÊ TEM”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“SÓ VOCÊ TEM” em texto grande embaixo do rosto.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "ini": 60113,
+   "fim": 71308,
+   "tipo": "risco",
+   "fala": "Imagine só, você passar isso para uma OpenAI ou mesmo para o pessoal da meta São informações muitas vezes importantes",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara: uma pasta “DADOS DA EMPRESA” com setas saindo para duas caixas, “OpenAI” e “Meta”, e o título “informações importantes”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Imagem em preto e branco com um detalhe em cor",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "pb"
+     ],
+     "desc": "Vídeo gerado de arquivos e pastas de escritório em preto e branco, com um detalhe em cor.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "ini": 71308,
+   "fim": 77641,
+   "tipo": "decisão reafirmada",
+   "fala": "E por esse motivo nós tomamos a decisão de fazer ela open source",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“por isso:” pequeno e “OPEN SOURCE” grande.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Palavra grande por trás de você",
+     "cat": "sobre o rosto",
+     "refs": [
+      "atras"
+     ],
+     "desc": "“OPEN SOURCE” gigante por trás de você.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "ini": 77641,
+   "fim": 83228,
+   "tipo": "ponte",
+   "fala": "E esse processo traz para nós uma obrigação diferente",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“UMA OBRIGAÇÃO” em branco e “DIFERENTE” em destaque.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “UMA OBRIGAÇÃO DIFERENTE”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "ini": 83228,
+   "fim": 91371,
+   "tipo": "lista de 2 itens",
+   "fala": "Que é saber configurar Eu vou chamar de configurar a forma de agir e a forma de pensar dessa inteligência artificial",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com o título “CONFIGURAR” e dois itens entrando na palavra de cada um: “a forma de agir” e “a forma de pensar”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "“configurar” como título em fundo escuro, com os dois itens embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Tela dividida: imagem em cima, você embaixo",
+     "cat": "sobre o rosto",
+     "refs": [
+      "dividida"
+     ],
+     "desc": "Em cima, gravação da tela com a configuração do agente (se você me mandar); você embaixo.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "ini": 91371,
+   "fim": 96388,
+   "tipo": "comentário",
+   "fala": "Essa configuração talvez seja uma das coisas mais trabalhosas",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Texto grande sobre o rosto",
+     "cat": "sobre o rosto",
+     "refs": [
+      "texto"
+     ],
+     "desc": "“A PARTE MAIS” em branco e “TRABALHOSA” em destaque.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "overlay",
+     "entrada": "corte",
+     "nome": "Frase grande sobre o rosto escurecido",
+     "cat": "sobre o rosto",
+     "refs": [
+      "frase"
+     ],
+     "desc": "Frase grande: “UMA DAS COISAS MAIS TRABALHOSAS”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "ini": 96388,
+   "fim": 106940,
+   "tipo": "fecho",
+   "fala": "Mas que futuramente com ela já aprendendo o ciclo total Ela começa a ficar cada vez mais próxima Com mais sinergia do meu negócio",
+   "visto": "A miniatura é um quadro de um vídeo seu anterior feito com esta mesma forma; aqui ela recebe o conteúdo descrito.",
+   "opcoes": [
+    {
+     "sug": true,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Cena clara com desenho e título por etapas",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "claro"
+     ],
+     "desc": "Cena clara com uma curva que sobe ao longo da frase e o título “cada vez mais próxima do meu negócio”.",
+     "camera": "",
+     "midia": [],
+     "k": "A"
+    },
+    {
+     "sug": false,
+     "tipo": "rosto",
+     "entrada": "corte",
+     "nome": "Rosto + legenda",
+     "cat": "rosto",
+     "refs": [
+      "rosto"
+     ],
+     "desc": "Fica no rosto, só com a legenda.",
+     "camera": "",
+     "midia": [],
+     "k": "B"
+    },
+    {
+     "sug": false,
+     "tipo": "cena",
+     "entrada": "corte",
+     "nome": "Título em fundo escuro texturizado",
+     "cat": "cena de tela cheia",
+     "refs": [
+      "titulo"
+     ],
+     "desc": "Título “mais sinergia com o meu negócio”.",
+     "camera": "",
+     "midia": [],
+     "k": "C"
+    }
+   ]
+  }
+ ],
+ "perfis": [
+  {
+   "k": "verde",
+   "nome": "Grafite + verde",
+   "resumo": "",
+   "pontos": [
+    "Igual ao seu último vídeo (o do funcionário de IA).",
+    "Mantém a identidade da série sobre o projeto."
+   ],
+   "midia": []
+  },
+  {
+   "k": "amarelo",
+   "nome": "Grafite + amarelo",
+   "resumo": "",
+   "pontos": [
+    "Igual ao vídeo da Bauma.",
+    "Destaque em amarelo, texto creme."
+   ],
+   "midia": []
+  },
+  {
+   "k": "azul",
+   "nome": "Grafite + azul",
+   "resumo": "",
+   "pontos": [
+    "Mesmas formas, com o destaque em azul.",
+    "Sem exemplo pronto: eu mostro um quadro de prova antes do render."
+   ],
+   "midia": []
+  }
+ ]
+}

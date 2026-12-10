@@ -1,0 +1,534 @@
+[
+{
+"f0": 0,
+"n": 30,
+"de_ms": 0,
+"ate_ms": 1251,
+"tirou_ms": 1251,
+"silencio_ms": [
+0,
+1251
+],
+"sobrou_ms": 220,
+"tipo": "cabeça (antes da 1ª fala)",
+"entre": "início | Vê"
+},
+{
+"f0": 87,
+"n": 277,
+"de_ms": 3629,
+"ate_ms": 15182,
+"tirou_ms": 11553,
+"silencio_ms": [
+3629,
+15182
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "você. | Quando"
+},
+{
+"f0": 450,
+"n": 420,
+"de_ms": 18769,
+"ate_ms": 36286,
+"tirou_ms": 17518,
+"silencio_ms": [
+18769,
+36286
+],
+"sobrou_ms": 220,
+"tipo": "frase interrompida",
+"entre": "cliente, | a · “depois…” solto no fim de “…para o seu cliente,” (ele para e vai ler a continuação)"
+},
+{
+"f0": 901,
+"n": 4,
+"de_ms": 37579,
+"ate_ms": 37746,
+"tirou_ms": 167,
+"silencio_ms": [
+37579,
+37746
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "começava | tudo"
+},
+{
+"f0": 952,
+"n": 255,
+"de_ms": 39706,
+"ate_ms": 50342,
+"tirou_ms": 10636,
+"silencio_ms": [
+39706,
+50342
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "banco. | Quem"
+},
+{
+"f0": 1329,
+"n": 1669,
+"de_ms": 55430,
+"ate_ms": 125042,
+"tirou_ms": 69611,
+"silencio_ms": [
+55430,
+125042
+],
+"sobrou_ms": 220,
+"tipo": "tomada repetida",
+"entre": "financiado. | E · 1ª tomada: “E cada banco tem sua regra, sua lista de documento, suas exigências…” / 2ª tomada: “E cada banco tem sua regra, sua lista de documento, suas exigências” (termina olhando para o roteiro) / 3ª tomada, picada: “E cada banco… tem suas regras, seus… documentos e suas exigências” / 4ª tomada: “E cada banco tem suas regras, seus documentos e suas exigências”"
+},
+{
+"f0": 3022,
+"n": 3,
+"de_ms": 126043,
+"ate_ms": 126168,
+"tirou_ms": 125,
+"silencio_ms": [
+126043,
+126168
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "tem | suas"
+},
+{
+"f0": 3046,
+"n": 3,
+"de_ms": 127044,
+"ate_ms": 127169,
+"tirou_ms": 125,
+"silencio_ms": [
+127044,
+127169
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "regras, | seus"
+},
+{
+"f0": 3102,
+"n": 414,
+"de_ms": 129379,
+"ate_ms": 146646,
+"tirou_ms": 17267,
+"silencio_ms": [
+129379,
+146646
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "sistemas. | E"
+},
+{
+"f0": 3531,
+"n": 18,
+"de_ms": 147272,
+"ate_ms": 148023,
+"tirou_ms": 751,
+"silencio_ms": [
+147272,
+148023
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "E | você"
+},
+{
+"f0": 3694,
+"n": 7,
+"de_ms": 154071,
+"ate_ms": 154363,
+"tirou_ms": 292,
+"silencio_ms": [
+154071,
+154363
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "disso, | caso"
+},
+{
+"f0": 3744,
+"n": 15,
+"de_ms": 156156,
+"ate_ms": 156782,
+"tirou_ms": 626,
+"silencio_ms": [
+156156,
+156782
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "não, | você"
+},
+{
+"f0": 3818,
+"n": 15,
+"de_ms": 159242,
+"ate_ms": 159868,
+"tirou_ms": 626,
+"silencio_ms": [
+159242,
+159868
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "novamente | pra"
+},
+{
+"f0": 3887,
+"n": 373,
+"de_ms": 162120,
+"ate_ms": 177678,
+"tirou_ms": 15557,
+"silencio_ms": [
+162120,
+177678
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "financeira. | E"
+},
+{
+"f0": 4283,
+"n": 4,
+"de_ms": 178637,
+"ate_ms": 178804,
+"tirou_ms": 167,
+"silencio_ms": [
+178637,
+178804
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "cliente | esperando."
+},
+{
+"f0": 4306,
+"n": 282,
+"de_ms": 179596,
+"ate_ms": 191358,
+"tirou_ms": 11762,
+"silencio_ms": [
+179596,
+191358
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "esperando. | E"
+},
+{
+"f0": 4674,
+"n": 3,
+"de_ms": 194945,
+"ate_ms": 195070,
+"tirou_ms": 125,
+"silencio_ms": [
+194945,
+195070
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "inteligência | artificial"
+},
+{
+"f0": 4692,
+"n": 6,
+"de_ms": 195696,
+"ate_ms": 195946,
+"tirou_ms": 250,
+"silencio_ms": [
+195696,
+195946
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "artificial | junto"
+},
+{
+"f0": 4760,
+"n": 249,
+"de_ms": 198532,
+"ate_ms": 208917,
+"tirou_ms": 10385,
+"silencio_ms": [
+198532,
+208917
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "multibancos. | O"
+},
+{
+"f0": 5082,
+"n": 3,
+"de_ms": 211962,
+"ate_ms": 212087,
+"tirou_ms": 125,
+"silencio_ms": [
+211962,
+212087
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "vez | e"
+},
+{
+"f0": 5140,
+"n": 6,
+"de_ms": 214381,
+"ate_ms": 214631,
+"tirou_ms": 250,
+"silencio_ms": [
+214381,
+214631
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "bancos | que"
+},
+{
+"f0": 5162,
+"n": 5,
+"de_ms": 215298,
+"ate_ms": 215507,
+"tirou_ms": 209,
+"silencio_ms": [
+215298,
+215507
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "têm | sinergia"
+},
+{
+"f0": 5236,
+"n": 197,
+"de_ms": 218385,
+"ate_ms": 226601,
+"tirou_ms": 8217,
+"silencio_ms": [
+218385,
+226601
+],
+"sobrou_ms": 220,
+"tipo": "frase interrompida",
+"entre": "cliente. | E · “E…” solto antes de “E tudo isso ao mesmo tempo”"
+},
+{
+"f0": 5489,
+"n": 589,
+"de_ms": 228937,
+"ate_ms": 253503,
+"tirou_ms": 24566,
+"silencio_ms": [
+228937,
+253503
+],
+"sobrou_ms": 220,
+"tipo": "pedido de corte",
+"entre": "tempo. | E · “E o acompanhamento é lógico, é contínuo. A gente consegue analisar banco a banco como que estão essas respostas através de um… agenciamento” / “Corta essa parte” (o pedido dele para tirar o trecho acima)"
+},
+{
+"f0": 6157,
+"n": 241,
+"de_ms": 256798,
+"ate_ms": 266850,
+"tirou_ms": 10052,
+"silencio_ms": [
+256798,
+266850
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "fim. | Primeiro,"
+},
+{
+"f0": 6471,
+"n": 7,
+"de_ms": 269895,
+"ate_ms": 270187,
+"tirou_ms": 292,
+"silencio_ms": [
+269895,
+270187
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "passo | com"
+},
+{
+"f0": 6676,
+"n": 8,
+"de_ms": 278445,
+"ate_ms": 278778,
+"tirou_ms": 334,
+"silencio_ms": [
+278445,
+278778
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "documentos | para"
+},
+{
+"f0": 6731,
+"n": 152,
+"de_ms": 280739,
+"ate_ms": 287078,
+"tirou_ms": 6340,
+"silencio_ms": [
+280739,
+287078
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "comercial. | Durante,"
+},
+{
+"f0": 6902,
+"n": 3,
+"de_ms": 287871,
+"ate_ms": 287996,
+"tirou_ms": 125,
+"silencio_ms": [
+287871,
+287996
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "Durante, | a"
+},
+{
+"f0": 7007,
+"n": 739,
+"de_ms": 292250,
+"ate_ms": 323073,
+"tirou_ms": 30822,
+"silencio_ms": [
+292250,
+323073
+],
+"sobrou_ms": 220,
+"tipo": "tomada repetida",
+"entre": "proposta. | E · 1ª tomada: “E toda sexta-feira…” (parou) / 2ª tomada: “E toda sexta-feira ela monta um projeto com a equipe. Não.”"
+},
+{
+"f0": 7929,
+"n": 292,
+"de_ms": 330705,
+"ate_ms": 342884,
+"tirou_ms": 12179,
+"silencio_ms": [
+330705,
+342884
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "atrasou. | Quem"
+},
+{
+"f0": 8278,
+"n": 2,
+"de_ms": 345262,
+"ate_ms": 345345,
+"tirou_ms": 83,
+"silencio_ms": [
+345262,
+345345
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "banco. | Nós"
+},
+{
+"f0": 8349,
+"n": 302,
+"de_ms": 348223,
+"ate_ms": 360819,
+"tirou_ms": 12596,
+"silencio_ms": [
+348223,
+360819
+],
+"sobrou_ms": 220,
+"tipo": "ruído + fora do roteiro",
+"entre": "processo. | Nós · estalo forte logo depois de “processo” / “Vamos parar?” (olhando para fora da câmera)"
+},
+{
+"f0": 8691,
+"n": 9,
+"de_ms": 362487,
+"ate_ms": 362862,
+"tirou_ms": 375,
+"silencio_ms": [
+362487,
+362862
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "piloto | desse"
+},
+{
+"f0": 8725,
+"n": 9,
+"de_ms": 363905,
+"ate_ms": 364281,
+"tirou_ms": 375,
+"silencio_ms": [
+363905,
+364281
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "modelo. | Mas"
+},
+{
+"f0": 8750,
+"n": 6,
+"de_ms": 364948,
+"ate_ms": 365198,
+"tirou_ms": 250,
+"silencio_ms": [
+364948,
+365198
+],
+"sobrou_ms": 220,
+"tipo": "pausa",
+"entre": "aí, | faz"
+},
+{
+"f0": 8830,
+"n": 228,
+"de_ms": 368285,
+"ate_ms": 377794,
+"tirou_ms": 9510,
+"silencio_ms": [
+368285,
+377794
+],
+"sobrou_ms": 220,
+"tipo": "leitura do roteiro",
+"entre": "distribuidor? | E"
+},
+{
+"f0": 9152,
+"n": 42,
+"de_ms": 381715,
+"ate_ms": 383466,
+"tirou_ms": 1752,
+"silencio_ms": [
+381715,
+383466
+],
+"sobrou_ms": 220,
+"tipo": "fim da gravação",
+"entre": "banco? | fim · ruído da ida até a câmera para parar de gravar"
+}
+]

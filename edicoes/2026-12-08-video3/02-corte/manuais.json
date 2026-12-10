@@ -1,0 +1,548 @@
+[
+{
+"f0": 0,
+"n": 30,
+"de_ms": 0,
+"ate_ms": 1251,
+"tirou_ms": 1251,
+"silencio_ms": [
+0,
+1400
+],
+"sobrou_ms": 130,
+"tipo": "cabeça (preparação antes da fala)",
+"entre": "início | Na"
+},
+{
+"f0": 127,
+"n": 8,
+"de_ms": 5297,
+"ate_ms": 5631,
+"tirou_ms": 334,
+"silencio_ms": [
+5270,
+5630
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "E | cada"
+},
+{
+"f0": 174,
+"n": 91,
+"de_ms": 7257,
+"ate_ms": 11053,
+"tirou_ms": 3795,
+"silencio_ms": [
+7257,
+11053
+],
+"sobrou_ms": 120,
+"tipo": "emenda de tomada",
+"entre": "função | Quando · vai até a câmera e volta"
+},
+{
+"f0": 399,
+"n": 7,
+"de_ms": 16642,
+"ate_ms": 16934,
+"tirou_ms": 292,
+"silencio_ms": [
+16620,
+16930
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "dono, | o"
+},
+{
+"f0": 469,
+"n": 6,
+"de_ms": 19561,
+"ate_ms": 19811,
+"tirou_ms": 250,
+"silencio_ms": [
+19550,
+19830
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "O | outro"
+},
+{
+"f0": 513,
+"n": 10,
+"de_ms": 21396,
+"ate_ms": 21813,
+"tirou_ms": 417,
+"silencio_ms": [
+21390,
+21830
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Com | a"
+},
+{
+"f0": 608,
+"n": 97,
+"de_ms": 25359,
+"ate_ms": 29404,
+"tirou_ms": 4046,
+"silencio_ms": [
+25359,
+29404
+],
+"sobrou_ms": 120,
+"tipo": "emenda de tomada",
+"entre": "forma | O · vai até a câmera e volta"
+},
+{
+"f0": 782,
+"n": 4,
+"de_ms": 32616,
+"ate_ms": 32783,
+"tirou_ms": 167,
+"silencio_ms": [
+32590,
+32770
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "artificial | Ele"
+},
+{
+"f0": 795,
+"n": 8,
+"de_ms": 33158,
+"ate_ms": 33492,
+"tirou_ms": 334,
+"silencio_ms": [
+33150,
+33490
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Ele | é"
+},
+{
+"f0": 855,
+"n": 4,
+"de_ms": 35661,
+"ate_ms": 35827,
+"tirou_ms": 167,
+"silencio_ms": [
+35650,
+35830
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Hoje | ele"
+},
+{
+"f0": 1070,
+"n": 6,
+"de_ms": 44628,
+"ate_ms": 44878,
+"tirou_ms": 250,
+"silencio_ms": [
+44620,
+44910
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Então, | toda"
+},
+{
+"f0": 1168,
+"n": 4,
+"de_ms": 48715,
+"ate_ms": 48882,
+"tirou_ms": 167,
+"silencio_ms": [
+48730,
+48900
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Através | da"
+},
+{
+"f0": 1265,
+"n": 5,
+"de_ms": 52761,
+"ate_ms": 52970,
+"tirou_ms": 209,
+"silencio_ms": [
+52740,
+52980
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "ele | Porém,"
+},
+{
+"f0": 1310,
+"n": 56,
+"de_ms": 54638,
+"ate_ms": 56974,
+"tirou_ms": 2336,
+"silencio_ms": [
+54638,
+56974
+],
+"sobrou_ms": 120,
+"tipo": "emenda de tomada",
+"entre": "comigo | O · vai até a câmera e volta"
+},
+{
+"f0": 1432,
+"n": 7,
+"de_ms": 59726,
+"ate_ms": 60018,
+"tirou_ms": 292,
+"silencio_ms": [
+59690,
+60020
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Grande | E"
+},
+{
+"f0": 1470,
+"n": 6,
+"de_ms": 61311,
+"ate_ms": 61562,
+"tirou_ms": 250,
+"silencio_ms": [
+61320,
+61590
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "exclusivo | pra"
+},
+{
+"f0": 1524,
+"n": 6,
+"de_ms": 63564,
+"ate_ms": 63814,
+"tirou_ms": 250,
+"silencio_ms": [
+63540,
+63820
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Hoje, | a"
+},
+{
+"f0": 1709,
+"n": 7,
+"de_ms": 71280,
+"ate_ms": 71572,
+"tirou_ms": 292,
+"silencio_ms": [
+71270,
+71600
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Então, | a"
+},
+{
+"f0": 1770,
+"n": 5,
+"de_ms": 73824,
+"ate_ms": 74032,
+"tirou_ms": 209,
+"silencio_ms": [
+73800,
+74020
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "de | todas"
+},
+{
+"f0": 1828,
+"n": 4,
+"de_ms": 76243,
+"ate_ms": 76410,
+"tirou_ms": 167,
+"silencio_ms": [
+76230,
+76400
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "E | fazer"
+},
+{
+"f0": 1870,
+"n": 6,
+"de_ms": 77995,
+"ate_ms": 78245,
+"tirou_ms": 250,
+"silencio_ms": [
+78000,
+78270
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "dessa | reunião"
+},
+{
+"f0": 2038,
+"n": 18,
+"de_ms": 85002,
+"ate_ms": 85752,
+"tirou_ms": 751,
+"silencio_ms": [
+84980,
+85740
+],
+"sobrou_ms": 111,
+"tipo": "meio de frase",
+"entre": "reunião | Além"
+},
+{
+"f0": 2175,
+"n": 8,
+"de_ms": 90716,
+"ate_ms": 91049,
+"tirou_ms": 334,
+"silencio_ms": [
+90710,
+91080
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "O | desenvolvimento"
+},
+{
+"f0": 2231,
+"n": 5,
+"de_ms": 93051,
+"ate_ms": 93260,
+"tirou_ms": 209,
+"silencio_ms": [
+93040,
+93280
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Então, | basicamente,"
+},
+{
+"f0": 2285,
+"n": 4,
+"de_ms": 95304,
+"ate_ms": 95470,
+"tirou_ms": 167,
+"silencio_ms": [
+95310,
+95480
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "é | deixar"
+},
+{
+"f0": 2395,
+"n": 6,
+"de_ms": 99891,
+"ate_ms": 100142,
+"tirou_ms": 250,
+"silencio_ms": [
+99870,
+100150
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "no | âmbito"
+},
+{
+"f0": 2454,
+"n": 9,
+"de_ms": 102352,
+"ate_ms": 102728,
+"tirou_ms": 375,
+"silencio_ms": [
+102360,
+102740
+],
+"sobrou_ms": 100,
+"tipo": "meio de frase",
+"entre": "liderança | seja"
+},
+{
+"f0": 2492,
+"n": 44,
+"de_ms": 103937,
+"ate_ms": 105772,
+"tirou_ms": 1835,
+"silencio_ms": [
+103937,
+105772
+],
+"sobrou_ms": 90,
+"tipo": "erro de gravação",
+"entre": "empresa | E · “E aí” solto e pausa antes de “E uma coisa muito importante pra esses dois”"
+},
+{
+"f0": 2591,
+"n": 7,
+"de_ms": 108066,
+"ate_ms": 108358,
+"tirou_ms": 292,
+"silencio_ms": [
+108060,
+108380
+],
+"sobrou_ms": 121,
+"tipo": "meio de frase",
+"entre": "dois | é"
+},
+{
+"f0": 2685,
+"n": 12,
+"de_ms": 111987,
+"ate_ms": 112487,
+"tirou_ms": 500,
+"silencio_ms": [
+111990,
+112500
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "eles | Inclusive,"
+},
+{
+"f0": 2745,
+"n": 3,
+"de_ms": 114489,
+"ate_ms": 114614,
+"tirou_ms": 125,
+"silencio_ms": [
+114480,
+114630
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "claras | do"
+},
+{
+"f0": 2772,
+"n": 16,
+"de_ms": 115616,
+"ate_ms": 116283,
+"tirou_ms": 667,
+"silencio_ms": [
+115610,
+116283
+],
+"sobrou_ms": 101,
+"tipo": "meio de frase",
+"entre": "fazer | Não"
+},
+{
+"f0": 2866,
+"n": 11,
+"de_ms": 119536,
+"ate_ms": 119995,
+"tirou_ms": 459,
+"silencio_ms": [
+119520,
+120010
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Não | mandar"
+},
+{
+"f0": 2918,
+"n": 8,
+"de_ms": 121705,
+"ate_ms": 122039,
+"tirou_ms": 334,
+"silencio_ms": [
+121670,
+122040
+],
+"sobrou_ms": 111,
+"tipo": "meio de frase",
+"entre": "mensagens | sem"
+},
+{
+"f0": 2962,
+"n": 13,
+"de_ms": 123540,
+"ate_ms": 124082,
+"tirou_ms": 542,
+"silencio_ms": [
+123520,
+124080
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "Então, | um"
+},
+{
+"f0": 2988,
+"n": 6,
+"de_ms": 124624,
+"ate_ms": 124875,
+"tirou_ms": 250,
+"silencio_ms": [
+124630,
+124880
+],
+"sobrou_ms": 91,
+"tipo": "meio de frase",
+"entre": "Então, | um"
+},
+{
+"f0": 3067,
+"n": 3,
+"de_ms": 127919,
+"ate_ms": 128045,
+"tirou_ms": 125,
+"silencio_ms": [
+127920,
+128080
+],
+"sobrou_ms": 180,
+"tipo": "pausa (envelope)",
+"entre": "em | no"
+},
+{
+"f0": 3107,
+"n": 53,
+"de_ms": 129588,
+"ate_ms": 131798,
+"tirou_ms": 2211,
+"silencio_ms": [
+129588,
+131798
+],
+"sobrou_ms": 120,
+"tipo": "emenda de tomada",
+"entre": "fazer | No · vai até a câmera e volta"
+},
+{
+"f0": 3287,
+"n": 8,
+"de_ms": 137095,
+"ate_ms": 137429,
+"tirou_ms": 334,
+"silencio_ms": [
+137070,
+137430
+],
+"sobrou_ms": 110,
+"tipo": "meio de frase",
+"entre": "Alexandre | Vai"
+}
+]
