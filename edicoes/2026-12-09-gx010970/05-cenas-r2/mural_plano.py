@@ -71,7 +71,7 @@ def monta(Q, Qf, NW, NQ):
     for k, ((x, y, r), w) in enumerate(zip(B, (41, 42, 43))): Bp.append(foto(f'banco-{k + 1}', x, y, r, max(t0 + 6, q(w)) + 3 * k, seed=7 + k))
     for (x, y, r, t, w, sd) in ((1380, 4090, -4, 'regras', 45, 1), (1450, 4730, 3, 'documentos', 47, 2), (1370, 5360, -3, 'sistemas', 50, 3)):
         peca(mu.postit(t, 330, seed=sd), x, y, r, q(w), 'pop', 5)
-    m.tomada(a, b, [(a, 2560, 1560, 0.86), (q(33) + 6, 2683, 2030, 0.67, q(33) + 2 - a), (t0 + 7, 1880, 4620, 0.73, 13), (q(50), 1880, 4800, 0.66, q(50) - t0 - 9)])
+    m.tomada(a, b, [(a, 2450, 1500, 0.86), (q(33) + 6, 2683, 2030, 0.67, q(33) + 2 - a), (t0 + 7, 1880, 4880, 0.66, 13), (q(50), 1880, 4880, 0.69, q(50) - t0 - 9)])
 
     # ===== M3 · NÃO → tudo de novo em outra instituição; e o cliente esperando =====
     a, b = Qf(72), Qf(85); L = [lado(x, y, r, 356, 0) for x, y, r in B]                        # alfinetes do lado direito de cada banco
@@ -101,7 +101,7 @@ def monta(Q, Qf, NW, NQ):
     for k in range(3): pino((L[k][0] + 4, L[k][1] + 44), q(111), mu.P_VERDE)
     for k in range(3): fio(po, (L[k][0] + 4, L[k][1] + 44), q(111), 13, mu.VERDE_M, 0.05, som='fio' if k == 0 else '')
     for k, (x, y, r) in enumerate(B): marc(mu.visto(x + 150, y - 30, 96), q(116) + 5 * k, 6, mu.VERDE_M, 20)
-    m.tomada(a, b, [(a, 2950, 4520, 0.80), (q(113), 2330, 4700, 0.44, q(113) - a - 6)])
+    m.tomada(a, b, [(a, 3115, 4420, 0.98), (q(113), 2330, 4700, 0.44, q(113) - a - 6)])
 
     # ===== passos da solução (fileira de baixo) =====
     def cabeca(n, t, x, f0):
