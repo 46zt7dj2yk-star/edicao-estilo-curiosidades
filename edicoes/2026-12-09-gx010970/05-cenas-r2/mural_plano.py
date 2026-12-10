@@ -79,12 +79,12 @@ def monta(Q, Qf, NW, NQ):
     peca(mu.carimbo('NÃO', 230, seed=3), B[0][0] - 20, B[0][1] + 20, -11, a + 2, 'carimbo', 4)
     pino(L[0], a + 2); pino(L[1], a + 2)
     fio(L[0], L[1], q(73), 14, barriga=0.02)
-    peca(mu.postit(['tudo', 'de novo'], 310, seed=4), 2200, 4425, 4, q(74), 'pop', 5)
-    marc(mu.elipse_mao(B[1][0], B[1][1], 440, 345, 2), q(78), 11, esp=13)
+    peca(mu.postit(['tudo', 'de novo'], 310, seed=4), 2400, 4290, 4, q(74), 'pop', 5)
+    marc(mu.elipse_mao(B[1][0], B[1][1], 400, 320, 2), q(78), 11, esp=13)
     peca(mu.tira('outra instituição', 46, seed=7), 1800, 4462, -4, q(79), 'pop', 4)
     t1 = Qf(81); foto('cliente', 620, 4010, -3, t1 - 6, 620, 827, parado=True, seed=11)
     peca(mu.postit('esperando…', 360, seed=5, smax=70), 900, 4490, 5, q(84), 'pop', 5)
-    m.tomada(a, b, [(a, 1960, 4800, 0.74), (t1 + 8, 620, 4410, 0.90, 12)])
+    m.tomada(a, b, [(a, 1900, 5020, 0.74), (t1 + 8, 610, 4410, 0.90, 12)])
 
     # ===== M4 · a central =====
     a, b = Qf(95), Qf(101); hx, hy, hr = 3080, 4330, 2
@@ -101,7 +101,7 @@ def monta(Q, Qf, NW, NQ):
     for k in range(3): pino((L[k][0] + 4, L[k][1] + 44), q(111), mu.P_VERDE)
     for k in range(3): fio(po, (L[k][0] + 4, L[k][1] + 44), q(111), 13, mu.VERDE_M, 0.05, som='fio' if k == 0 else '')
     for k, (x, y, r) in enumerate(B): marc(mu.visto(x + 150, y - 30, 96), q(116) + 5 * k, 6, mu.VERDE_M, 20)
-    m.tomada(a, b, [(a, 2950, 4520, 0.80), (q(113), 2370, 4700, 0.46, q(113) - a - 6)])
+    m.tomada(a, b, [(a, 2950, 4520, 0.80), (q(113), 2330, 4700, 0.44, q(113) - a - 6)])
 
     # ===== passos da solução (fileira de baixo) =====
     def cabeca(n, t, x, f0):
@@ -130,10 +130,10 @@ def monta(Q, Qf, NW, NQ):
 
     # ===== M8 · o mural inteiro → a pergunta =====
     a = Qf(244)
-    foto('ampulheta', 430, 5000, -4, a, 400, 533, parado=True, seed=15)
-    fixo(mu.postit(['quanto tempo', 'você já', 'esperou?'], 560, seed=11, smax=96), 890, 5120, 3, a)
-    marc(mu.elipse_mao(884, 5262, 236, 84, 7), q(252) + 4, 9, esp=12)
-    m.tomada(a, NQ + 1, [(a, 1850, 4000, 0.292), (q(250), 620, 4920, 0.92, q(250) - q(248) + 4)])
+    foto('ampulheta', 380, 5000, -4, a, 400, 533, parado=True, seed=15)
+    fixo(mu.postit(['quanto tempo', 'você já', 'esperou?'], 560, seed=11, smax=96), 840, 5120, 3, a)
+    marc(mu.elipse_mao(834, 5274, 236, 76, 7), q(252) + 4, 9, esp=12)
+    m.tomada(a, NQ + 1, [(a, 1850, 3765, 0.292), (q(250), 620, 4920, 0.94, q(250) - q(248) + 4)])
     m.fecha(); return m
 
 def calendario(w=640, h=330, seed=3):
