@@ -4,8 +4,10 @@ O apoio deste vídeo é um **mural de investigação** (quadro de cortiça escur
 recado), desenhado pelo motor em `05-cenas-r2/mural.py` e `mural_plano.py`. O Higgsfield entra só com as **12 fotos** que ficam
 presas no quadro. Os sete clipes de vídeo da versão anterior deste arquivo (245 créditos) **não foram gerados** e saíram do plano.
 
-Modelo: `auto` (gpt_image_2_6), qualidade alta, 2k. Cotação medida em 09/12/2026: 2 créditos por foto, **24 créditos** no total
-(saldo medido no mesmo dia: 403,66).
+Modelo: `auto` (gpt_image_2_6), qualidade alta, 2k. **Geradas em 10/12/2026**, depois do "pode" do usuário: 2 créditos por foto,
+**24 créditos** no total (saldo medido antes: 403,66; depois: 379,66). Conferidas uma a uma e em recorte ampliado de trator,
+máquina, caminhão e tablet: nenhuma marca, emblema, placa, texto legível ou rosto. Os originais (2336 x 1744 px) ficam em
+`05-imagens/mural/originais/` e as cópias de 1600 px que o motor usa, em `05-imagens/mural/` (pastas fora do git).
 
 Nome do arquivo = como salvar em `05-imagens/mural/` para o motor encaixar sozinho (sem a foto, entra um retângulo cinza com o nome).
 
